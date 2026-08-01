@@ -1,0 +1,19 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-14_21-35-56",
+            "content": "@@ -22,21 +22,8 @@\n a%22%5D%0A\n-print(lista)%0A\n def \n",
+            "lines": "4"
+        },
+        {
+            "label": "2026-01-14_21-36-22",
+            "content": "@@ -6,18 +6,36 @@\n  = %5B\n-1, 3, 44%5D%0A\n+%22bolo%22, %22maca%22%5D%0Aprint(lista)\n %0Adef\n@@ -59,20 +59,13 @@\n     \n-    if valor\n+for i\n  in \n@@ -83,78 +83,12 @@\n     \n-    \n print(\n-%22true%22)%0A        else:%0A            print(%22false%22)%0A        %0Atem(2\n+i\n )\n",
+            "lines": "5"
+        },
+        {
+            "label": "2026-01-14_21-41-29",
+            "content": "lista = [1, 3, 44]\n\ndef tem(valor:int):\n        if valor in lista:\n            print(\"true\")\n        else:\n            print(\"false\")\n        \ntem(2)",
+            "lines": "9"
+        }
+    ]
+}

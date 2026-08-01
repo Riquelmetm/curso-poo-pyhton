@@ -1,0 +1,39 @@
+2026-01-07 17:06:28, MOVE, v:1, k:poo@animal, mode:PICK
+2026-01-07 17:06:29, EXEC, v:1, k:poo@animal, mode:FULL, rate:0, size:5
+2026-01-07 17:06:30, MOVE, v:1, k:poo@animal, mode:BACK
+2026-01-07 17:37:00, MOVE, v:1, k:poo@animal, mode:PICK
+2026-01-07 17:37:00, EXEC, v:1, k:poo@animal, mode:FULL, rate:0, size:22
+2026-01-07 17:37:00, EXEC, v:1, k:poo@animal, mode:FULL, rate:0, size:22
+2026-01-07 17:37:02, MOVE, v:1, k:poo@animal, mode:BACK
+2026-01-07 17:45:18, MOVE, v:1, k:poo@animal, mode:PICK
+2026-01-07 17:45:19, EXEC, v:1, k:poo@animal, mode:FULL, rate:0, size:39
+2026-01-07 17:45:29, EXEC, v:1, k:poo@animal, mode:FULL, rate:0, size:40
+2026-01-07 17:45:31, EXEC, v:1, k:poo@animal, mode:FULL, rate:0
+2026-01-07 17:45:35, MOVE, v:1, k:poo@animal, mode:BACK
+2026-01-07 17:45:55, MOVE, v:1, k:poo@animal, mode:PICK
+2026-01-07 17:45:56, EXEC, v:1, k:poo@animal, mode:FULL, rate:0
+2026-01-07 17:46:09, EXEC, v:1, k:poo@animal, mode:FULL, rate:0, size:39
+2026-01-07 17:46:26, EXEC, v:1, k:poo@animal, mode:FULL, rate:0, size:39
+2026-01-07 17:46:27, MOVE, v:1, k:poo@animal, mode:BACK
+2026-01-07 17:46:29, MOVE, v:1, k:poo@animal, mode:PICK
+2026-01-07 17:46:30, EXEC, v:1, k:poo@animal, mode:FULL, rate:0
+2026-01-07 17:47:54, EXEC, v:1, k:poo@animal, mode:FULL, rate:0, size:43
+2026-01-07 17:56:13, EXEC, v:1, k:poo@animal, mode:FULL, rate:0, size:46
+2026-01-07 17:56:22, EXEC, v:1, k:poo@animal, mode:FULL, rate:25, size:46
+2026-01-07 17:57:10, MOVE, v:1, k:poo@animal, mode:BACK
+2026-01-07 17:57:11, MOVE, v:1, k:poo@animal, mode:PICK
+2026-01-07 17:57:35, EXEC, v:1, k:poo@animal, mode:FULL, rate:25
+2026-01-07 17:58:21, EXEC, v:1, k:poo@animal, mode:FULL, rate:50, size:48
+2026-01-07 17:59:02, EXEC, v:1, k:poo@animal, mode:FULL, rate:50, size:49
+2026-01-07 17:59:45, EXEC, v:1, k:poo@animal, mode:FULL, rate:50, size:48
+2026-01-07 18:00:29, EXEC, v:1, k:poo@animal, mode:FULL, rate:50, size:48
+2026-01-07 18:00:49, EXEC, v:1, k:poo@animal, mode:FULL, rate:50, size:48
+2026-01-07 18:01:52, EXEC, v:1, k:poo@animal, mode:FULL, rate:50, size:48
+2026-01-07 18:02:22, EXEC, v:1, k:poo@animal, mode:FULL, rate:50, size:48
+2026-01-07 18:03:41, EXEC, v:1, k:poo@animal, mode:FULL, rate:50, size:48
+2026-01-07 18:04:44, EXEC, v:1, k:poo@animal, mode:FULL, rate:50, size:48
+2026-01-07 18:04:55, EXEC, v:1, k:poo@animal, mode:FULL, rate:50
+2026-01-07 18:05:49, EXEC, v:1, k:poo@animal, mode:FULL, rate:100, size:48
+2026-01-07 18:06:09, EXEC, v:1, k:poo@animal, mode:FULL, rate:100
+2026-01-07 18:06:10, MOVE, v:1, k:poo@animal, mode:BACK
+2026-01-07 18:06:38, SELF, v:1, k:poo@animal, rate:100, alone:10, study:75

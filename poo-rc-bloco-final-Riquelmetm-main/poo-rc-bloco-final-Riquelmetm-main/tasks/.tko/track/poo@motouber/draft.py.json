@@ -1,0 +1,154 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-17_00-30-31",
+            "content": "@@ -1,686 +0,0 @@\n-class Pessoa:%0A    def __init__(self, nome:str, din:int):%0A        self.nome = nome%0A        self.dinheiro = din%0A%0A    def __str__(self) -%3E str:%0A        return f%22%7Bself.nome%7D: %7Bself.dinheiro%7D%22%0A%0A%0Aclass Moto:%0A    def __init__(self):%0A        self.custo = 0%0A        self.motorista: Pessoa %7C None = None%0A        self.passageiro: Pessoa %7C None = None%0A%0A%0A    def __str__(self) -%3E str:%0A        return f%22Cost: %7Bself.custo%7D, Driver: %7Bself.motorista%7D, Passenger: %7Bself.passageiro%7D%22%0A    %0A%0A%0Adriver = Pessoa(%22%22, 0)%0Apess = Pessoa(%22%22, 0)%0Amoto = Moto() %0Awhile True:%0A    a = input()%0A    print (%22$%22 + a)%0A    b = a.split(%22 %22)%0A%0A    if b%5B0%5D == %22show%22:%0A        print(moto)%0A    %0A    elif b%5B0%5D == %22end%22:%0A        break\n",
+            "lines": "0"
+        },
+        {
+            "label": "2026-01-17_00-41-04",
+            "content": "@@ -337,125 +337,8 @@\n one%0A\n-    %0A    def subirmoto(self, nome:str, cost:int):%0A        driver = Pessoa(nome, cost)%0A        self.motorista = driver\n %0A%0A  \n@@ -683,115 +683,4 @@\n reak\n-%0A%0A    elif b%5B0%5D == %22setDriver%22:%0A        nome = b%5B1%5D%0A        cost = int(b%5B2%5D)%0A        moto.subirmoto(nome, cost)\n",
+            "lines": "34"
+        },
+        {
+            "label": "2026-01-17_00-44-08",
+            "content": "@@ -526,16 +526,17 @@\n  Driver:\n+ \n %7Bself.mo\n@@ -555,16 +555,17 @@\n ssenger:\n+ \n %7Bself.pa\n",
+            "lines": "42"
+        },
+        {
+            "label": "2026-01-17_00-44-26",
+            "content": "@@ -526,17 +526,16 @@\n  Driver:\n- \n %7Bself.mo\n",
+            "lines": "42"
+        },
+        {
+            "label": "2026-01-17_00-44-55",
+            "content": "@@ -555,17 +555,16 @@\n ssenger:\n- \n %7Bself.pa\n",
+            "lines": "42"
+        },
+        {
+            "label": "2026-01-17_00-45-06",
+            "content": "@@ -526,16 +526,17 @@\n  Driver:\n+ \n %7Bself.mo\n",
+            "lines": "42"
+        },
+        {
+            "label": "2026-01-17_00-45-24",
+            "content": "@@ -526,17 +526,16 @@\n  Driver:\n- \n %7Bself.mo\n",
+            "lines": "42"
+        },
+        {
+            "label": "2026-01-17_00-45-32",
+            "content": "@@ -486,47 +486,8 @@\n tr:%0A\n-        if self.motorista is None:%0A    \n     \n@@ -583,158 +583,8 @@\n     \n-    %0A        elif self.motorista is not None:%0A            return f%22Cost: %7Bself.custo%7D, Driver:%7Bself.motorista%7D, Passenger: %7Bself.passageiro%7D%22%0A        \n %0A%0A%0Ad\n",
+            "lines": "42"
+        },
+        {
+            "label": "2026-01-17_00-47-19",
+            "content": "@@ -704,33 +704,32 @@\n .custo%7D, Driver:\n- \n %7Bself.motorista%7D\n",
+            "lines": "46"
+        },
+        {
+            "label": "2026-01-17_00-47-32",
+            "content": "@@ -163,16 +163,17 @@\n f.nome%7D:\n+ \n %7Bself.di\n@@ -474,32 +474,71 @@\n _(self) -%3E str:%0A\n+        if self.motorista is None:%0A    \n         return f\n@@ -618,16 +618,167 @@\n o%7D%22%0A    \n+    %0A        elif self.motorista is not None:%0A            return f%22Cost: %7Bself.custo%7D, Driver: %7Bself.motorista%7D, Passenger: %7Bself.passageiro%7D%22%0A        \n %0A%0A%0Adrive\n",
+            "lines": "46"
+        },
+        {
+            "label": "2026-01-17_00-48-02",
+            "content": "@@ -453,126 +453,8 @@\n iver\n-%0A    %0A    def subirmotopa (self, nome:str, cost:int):%0A        pess = Pessoa(nome, cost)%0A        self.passageiro = pess\n %0A%0A  \n@@ -910,122 +910,4 @@\n ost)\n-%0A%0A    elif b%5B0%5D == %22setDriver%22:%0A        nome = b%5B1%5D%0A        cost = int(b%5B2%5D)%0A        moto.subirmotopa(nome, cost)%0A    \n",
+            "lines": "42"
+        },
+        {
+            "label": "2026-01-17_00-49-22",
+            "content": "@@ -1047,20 +1047,22 @@\n  == %22set\n-Pass\n+Driver\n %22:%0A     \n",
+            "lines": "52"
+        },
+        {
+            "label": "2026-01-17_00-50-00",
+            "content": "@@ -573,131 +573,8 @@\n ss%0A%0A\n-    def dirigir(self, din:int):%0A        self.custo += din%0A        self.passageiro.dinheiro -= self.custo%0A        return%0A%0A%0A%0A\n     \n@@ -1144,86 +1144,4 @@\n     \n-%0A    elif b%5B0%5D == %22drive%22:%0A        din = int(b%5B1%5D)%0A        moto.dirigir(din)%0A%0A    \n",
+            "lines": "52"
+        },
+        {
+            "label": "2026-01-17_00-55-30",
+            "content": "@@ -106,73 +106,8 @@\n  din\n-%0A    %0A    def gastar(self, din:int):%0A        self.dinheiro -= din\n %0A%0A  \n@@ -655,15 +655,20 @@\n iro.\n-gastar(\n+dinheiro -= \n self\n@@ -673,17 +673,16 @@\n lf.custo\n-)\n %0A       \n",
+            "lines": "64"
+        },
+        {
+            "label": "2026-01-17_00-57-13",
+            "content": "@@ -688,24 +688,67 @@\n usto += din%0A\n+        self.passageiro.gastar(self.custo)%0A\n         retu\n",
+            "lines": "67"
+        },
+        {
+            "label": "2026-01-17_00-58-32",
+            "content": "@@ -712,102 +712,8 @@\n rn%0A%0A\n-    def descerpass (self):%0A        print(f%22%7Bself.passageiro%7D%22)%0A        self.passageiro = None%0A\n %0A%0A  \n@@ -1367,34 +1367,4 @@\n     \n-elif b%5B0%5D == %22leavePass%22%0A%0A    \n",
+            "lines": "66"
+        },
+        {
+            "label": "2026-01-17_01-01-32",
+            "content": "@@ -1485,35 +1485,8 @@\n ass%22\n-:%0A        moto.descerpass()\n %0A%0A  \n",
+            "lines": "71"
+        },
+        {
+            "label": "2026-01-17_01-01-46",
+            "content": "@@ -739,55 +739,8 @@\n f):%0A\n-        self.passageiro.dinheiro -= self.custo%0A\n     \n",
+            "lines": "72"
+        },
+        {
+            "label": "2026-01-17_01-04-00",
+            "content": "@@ -819,13 +819,8 @@\n iro%7D\n- left\n %22)%0A \n",
+            "lines": "73"
+        },
+        {
+            "label": "2026-01-17_01-04-22",
+            "content": "@@ -782,39 +782,16 @@\n f.custo%0A\n-        self.custo = 0%0A\n         \n",
+            "lines": "73"
+        },
+        {
+            "label": "2026-01-17_01-05-28",
+            "content": "@@ -786,54 +786,8 @@\n sto%0A\n-        self.motorista.dinheiro += self.custo%0A\n     \n",
+            "lines": "74"
+        },
+        {
+            "label": "2026-01-17_01-07-14",
+            "content": "@@ -786,230 +786,8 @@\n sto%0A\n-        if self.passageiro.dinheiro %3C self.custo:%0A            print(%22fail: Passenger does not have enough money%22)%0A            self.passageiro.dinheiro = 0%0A            print(f%22%7Bself.passageiro%7D left%22)%0A            return%0A%0A%0A%0A\n     \n@@ -923,31 +923,16 @@\n  = None%0A\n-        return%0A\n %0A%0A    de\n",
+            "lines": "75"
+        },
+        {
+            "label": "2026-01-17_01-10-37",
+            "content": "@@ -986,85 +986,8 @@\n t%22)%0A\n-            self.motorista.dinheiro += self.custo%0A            self.custo = 0%0A\n     \n",
+            "lines": "84"
+        },
+        {
+            "label": "2026-01-17_01-11-13",
+            "content": "@@ -1084,32 +1084,17 @@\n n%0A%0A%0A\n-        else:%0A  \n+%0A\n         \n   se\n@@ -1081,34 +1081,32 @@\n turn%0A%0A%0A%0A        \n-  \n self.motorista.d\n@@ -1127,36 +1127,32 @@\n f.custo%0A        \n-    \n self.custo = 0%0A \n@@ -1150,36 +1150,32 @@\n sto = 0%0A        \n- \n-   \n print(f%22%7Bself.pa\n@@ -1183,36 +1183,32 @@\n sageiro%7D left%22)%0A\n-    \n         self.pas\n",
+            "lines": "86"
+        },
+        {
+            "label": "2026-01-17_01-12-03",
+            "content": "@@ -1251,36 +1251,32 @@\n  = None%0A        \n-    \n return%0A%0A%0A    def\n",
+            "lines": "86"
+        },
+        {
+            "label": "2026-01-17_01-12-45",
+            "content": "@@ -935,17 +935,17 @@\n heiro = \n-2\n+0\n %0A       \n",
+            "lines": "86"
+        },
+        {
+            "label": "2026-01-17_01-13-35",
+            "content": "@@ -935,16 +935,17 @@\n heiro = \n+2\n %0A       \n",
+            "lines": "86"
+        },
+        {
+            "label": "2026-01-17_01-13-47",
+            "content": "@@ -931,25 +931,24 @@\n .dinheiro = \n-0\n %0A           \n",
+            "lines": "86"
+        },
+        {
+            "label": "2026-01-17_01-13-50",
+            "content": "@@ -1063,43 +1063,8 @@\n = 0%0A\n-            self.passageiro = None%0A\n     \n",
+            "lines": "86"
+        },
+        {
+            "label": "2026-01-17_01-14-02",
+            "content": "class Pessoa:\n    def __init__(self, nome:str, din:int):\n        self.nome = nome\n        self.dinheiro = din\n    \n    def gastar(self, din:int):\n        self.dinheiro -= din\n\n    def __str__(self) -> str:\n        return f\"{self.nome}:{self.dinheiro}\"\n\n\nclass Moto:\n    def __init__(self):\n        self.custo = 0\n        self.motorista: Pessoa | None = None\n        self.passageiro: Pessoa | None = None\n    \n    def subirmoto(self, nome:str, cost:int):\n        driver = Pessoa(nome, cost)\n        self.motorista = driver\n    \n    def subirmotopa (self, nome:str, cost:int):\n        pess = Pessoa(nome, cost)\n        self.passageiro = pess\n\n    def dirigir(self, din:int):\n        self.custo += din\n        return\n\n    def descerpass (self):\n        self.passageiro.dinheiro -= self.custo\n        if self.passageiro.dinheiro < self.custo:\n            print(\"fail: Passenger does not have enough money\")\n            self.passageiro.dinheiro = 0\n            print(f\"{self.passageiro} left\")\n            self.motorista.dinheiro += self.custo\n            self.custo = 0\n            self.passageiro = None\n            return\n\n\n        else:\n            self.motorista.dinheiro += self.custo\n            self.custo = 0\n            print(f\"{self.passageiro} left\")\n            self.passageiro = None\n            return\n\n\n    def __str__(self) -> str:\n        return f\"Cost: {self.custo}, Driver: {self.motorista}, Passenger: {self.passageiro}\"\n    \n\n\ndriver = Pessoa(\"\", 0)\npess = Pessoa(\"\", 0)\nmoto = Moto() \nwhile True:\n    a = input()\n    print (\"$\" + a)\n    b = a.split(\" \")\n\n    if b[0] == \"show\":\n        print(moto)\n    \n    elif b[0] == \"end\":\n        break\n\n    elif b[0] == \"setDriver\":\n        nome = b[1]\n        cost = int(b[2])\n        moto.subirmoto(nome, cost)\n\n    elif b[0] == \"setPass\":\n        nome = b[1]\n        cost = int(b[2])\n        moto.subirmotopa(nome, cost)\n    \n    elif b[0] == \"drive\":\n        din = int(b[1])\n        moto.dirigir(din)\n\n    elif b[0] == \"leavePass\":\n        moto.descerpass()\n\n    ",
+            "lines": "87"
+        }
+    ]
+}

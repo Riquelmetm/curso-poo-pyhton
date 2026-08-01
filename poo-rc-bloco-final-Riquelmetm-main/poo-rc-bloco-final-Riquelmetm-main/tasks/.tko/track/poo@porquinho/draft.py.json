@@ -1,0 +1,339 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-25_00-14-53",
+            "content": "@@ -56,17 +56,8 @@\n nt, \n-label:str\n ):%0A \n@@ -77,16 +77,8 @@\n alue\n- = value\n %0A   \n@@ -97,243 +97,5 @@\n lume\n- = volume%0A        self.label = label%0A    C10 = None%0A    C25 = None%0A    C50 = None%0A    C100 = None%0A%0A%0ACoin.C10  = Coin(0.10, 1, %22C10%22)  %0ACoin.C25  = Coin(0.25, 2, %22C25%22)  %0ACoin.C50  = Coin(0.50, 3, %22C50%22)  %0ACoin.C100 = Coin(1.0, 4, %22C100%22)  \n+%0A\n",
+            "lines": "4"
+        },
+        {
+            "label": "2026-01-25_00-21-40",
+            "content": "@@ -9,70 +9,8 @@\n in:%0A\n-    C10 = None%0A    C25 = None%0A    C50 = None%0A    C100 = None%0A%0A\n     \n@@ -151,80 +151,69 @@\n bel%0A\n-%0A\n     \n-def __str__(self):%0A        return f%22%7Bself.value:.2f%7D:%7Bself.volume%7D%22\n+C10 = None%0A    C25 = None%0A    C50 = None%0A    C100 = None%0A\n %0A%0ACo\n@@ -353,267 +353,4 @@\n %22)  \n-%0A%0Aclass Item:%0A    def __init__(self):%0A        self.label = %22%22%0A        self.volume = 0%0A    %0A    def setvolume(self, volume) -%3E float:%0A        self.volume = volume%0A        return%0A    %0A    def setlabel(self, label) -%3E str:%0A        self.label = label%0A        return%0A%0A\n",
+            "lines": "15"
+        },
+        {
+            "label": "2026-01-25_01-08-22",
+            "content": "@@ -689,1016 +689,4 @@\n rn%0A%0A\n-    def __str__(self):%0A        return f%22%7Bself.label%7D:%7Bself.volume%7D%22%0A    %0A%0Aclass Pig:%0A    def __init__(self, volume:int):%0A        self.items: list%5BItem%5D = %5B%5D%0A        self.coins: list%5BCoin%5D = %5B%5D%0A        self.volumemax = volume%0A        self.broke = False%0A    %0A    def addcoin(self, coin:Coin) -%3E bool:%0A        if self.broke:%0A            print(%22fail: the pig is broken%22)%0A            return False%0A        %0A        self.coins.append(coin)%0A        return True%0A%0A    def getvolume(self):%0A        if self.broke:%0A            print(%22fail: the pig is broken%22)%0A            return  0%0A%0A        volume = 0%0A        for item in self.items:%0A            volume += item.volume%0A        %0A        for coin in self.coins:%0A            volume += coin.volume%0A%0A        return volume%0A    %0A    def getvalue(self):%0A        %0A%0A    def additem(self, item:Item) -%3E bool:%0A        if self.broke:%0A            print(%22fail: the pig is broken%22)%0A            return False%0A        %0A        self.items.append(item)%0A        return True%0A    %0A%0A        %0A        %0A\n",
+            "lines": "32"
+        },
+        {
+            "label": "2026-01-25_02-02-45",
+            "content": "@@ -1479,790 +1479,8 @@\n     \n-value = 0%0A        for coin in self.coins:%0A            value += coin.value%0A        return value%0A%0A    def breakpig(self) -%3E bool:%0A        if self.broke:%0A            print(%22fail: the pig is already broken%22)%0A            return False%0A        %0A        self.broke = True%0A        return True%0A    %0A    def extractitems(self):%0A        if self.broke:%0A            print(%22fail: you must break the pig first%22)%0A%0A        itens = %5B%5D%0A%0A        for item in self.items:%0A            itens.append(item)%0A            self.items.remove(item)%0A        return itens%0A    %0A    def __str__(self):%0A            %0A        moedas = %22%22%0A        for coin in self.coins:%0A            moedas += str(coin)%0A%0A        state = f%22%7B'intact' if not self.broke else 'broken'%7D%22%0A        return f%22state=%7Bstate%7D : coins=%7Bmoedas%7D%22%0A%0A       \n %0A%0A  \n@@ -1692,132 +1692,12 @@\n    %0A\n-pig = Pig(10)%0Awhile True:%0A    a= input()%0A    print(%22$%22 + a)%0A    b = a.split(%22 %22)%0A%0A    if b%5B0%5D == %22show%22:%0A        print(pig)%0A\n+    \n     \n",
+            "lines": "79"
+        },
+        {
+            "label": "2026-01-25_02-28-07",
+            "content": "@@ -2077,79 +2077,8 @@\n  %22%22%0A\n-        if not self.coins:%0A            moedas = %22%5B%5D%22%0A        else:%0A    \n     \n@@ -2097,36 +2097,32 @@\n  in self.coins:%0A\n-    \n             moed\n",
+            "lines": "120"
+        },
+        {
+            "label": "2026-01-25_02-29-43",
+            "content": "@@ -2542,17 +2542,19 @@\n %0A%0A      \n+  \n %0A\n-\n pig = Pi\n@@ -2627,17 +2627,16 @@\n t(%22 %22)%0A%0A\n-%0A\n     if b\n@@ -2673,64 +2673,9 @@\n ig)%0A\n+\n     %0A\n-    elif b%5B0%5D == %22init%22:%0A        pig = Pig(int(b%5B1%5D))%0A%0A\n",
+            "lines": "123"
+        },
+        {
+            "label": "2026-01-25_02-32-48",
+            "content": "@@ -2215,158 +2215,8 @@\n oin)\n-%0A        %0A        if not self.items():%0A            itenss = %22%5B%5D%22%0A        else:%0A            for item in self.items:%0A                itenss += str(coin)\n %0A%0A  \n@@ -2326,19 +2326,8 @@\n das%7D\n- : %7Bitenss%7D\n %22%0A%0A \n",
+            "lines": "127"
+        },
+        {
+            "label": "2026-01-25_02-33-59",
+            "content": "@@ -2722,22 +2722,8 @@\n 10)%0A\n-item = Item()%0A\n whil\n",
+            "lines": "133"
+        },
+        {
+            "label": "2026-01-25_02-34-19",
+            "content": "@@ -2238,32 +2238,34 @@\n f not self.items\n+()\n :%0A            it\n",
+            "lines": "134"
+        },
+        {
+            "label": "2026-01-25_02-34-30",
+            "content": "@@ -2905,41 +2905,4 @@\n ))%0A%0A\n-    elif b%5B0%5D == %22end%22:%0A        break\n",
+            "lines": "134"
+        },
+        {
+            "label": "2026-01-25_02-34-57",
+            "content": "@@ -2477,14 +2477,8 @@\n %7D : \n-items=\n %7Bite\n",
+            "lines": "136"
+        },
+        {
+            "label": "2026-01-25_02-35-21",
+            "content": "@@ -2358,15 +2358,13 @@\n str(\n-item)%0A%0A\n+coin)\n %0A%0A  \n",
+            "lines": "136"
+        },
+        {
+            "label": "2026-01-25_02-37-49",
+            "content": "@@ -1089,484 +1089,60 @@\n     \n-if self.getvalue() %3E self.volumemax:%0A            print(%22fail: the pig is full%22)%0A            return False%0A        %0A        self.coins.append(coin)%0A        return True%0A%0A    def additem(self, item:Item) -%3E bool:%0A        if self.broke:%0A            print(%22fail: the pig is broken%22)%0A            return False%0A        if self.getvalue() %3E self.volumemax:%0A            print(%22fail: the pig is full%22)%0A            return False%0A        %0A        self.items.append(item)%0A        return True%0A\n+%0A        self.coins.append(coin)%0A        return True\n %0A%0A  \n@@ -2364,23 +2364,8 @@\n em)%0A\n-        %0A%0A    %0A\n %0A%0A%0A \n@@ -2493,83 +2493,8 @@\n nss%7D\n- : value=%7Bself.getvalue():.2f%7D : volume=%7Bself.getvolume()%7D/%7Bself.volumemax%7D\n %22%0A%0A \n",
+            "lines": "138"
+        },
+        {
+            "label": "2026-01-25_02-42-58",
+            "content": "@@ -461,31 +461,8 @@\n self\n-, label:str, volume:int\n ):%0A \n@@ -477,18 +477,16 @@\n elf.\n-__\n label = \n labe\n@@ -473,37 +473,34 @@\n    self.label = \n-label\n+%22%22\n %0A        self.__\n@@ -497,18 +497,16 @@\n    self.\n-__\n volume =\n@@ -502,30 +502,25 @@\n lf.volume = \n-volume\n+0\n %0A    %0A    de\n@@ -3464,396 +3464,4 @@\n reak\n-%0A%0A    elif b%5B0%5D == %22addcoin%22:%0A        if b%5B1%5D == %2210%22:%0A            pig.addcoin(Coin.C10)%0A        elif b%5B1%5D == %2225%22:%0A            pig.addcoin(Coin.C25)%0A        elif b%5B1%5D == %2250%22:%0A            pig.addcoin(Coin.C50)%0A        elif b%5B1%5D == %22100%22:%0A            pig.addcoin(Coin.C100)%0A    elif b%5B0%5D == %22additem%22:%0A        item.setlabel(b%5B1%5D)%0A        item.setvolume(int(b%5B2%5D))%0A        pig.additem%0A%0A%0A%0A    %0A\n",
+            "lines": "156"
+        },
+        {
+            "label": "2026-01-25_02-46-57",
+            "content": "@@ -453,24 +453,47 @@\n _init__(self\n+, label:str, volume:int\n ):%0A        s\n@@ -506,18 +506,21 @@\n label = \n-%22%22\n+label\n %0A       \n@@ -532,25 +532,30 @@\n .__volume = \n-0\n+volume\n %0A    %0A    de\n@@ -3878,22 +3878,16 @@\n .additem\n-(item)\n %0A%0A%0A%0A    \n",
+            "lines": "174"
+        },
+        {
+            "label": "2026-01-25_02-47-39",
+            "content": "@@ -465,32 +465,34 @@\n ):%0A        self.\n+__\n label = %22%22%0A     \n@@ -491,32 +491,34 @@\n %22%22%0A        self.\n+__\n volume = 0%0A    %0A\n",
+            "lines": "174"
+        },
+        {
+            "label": "2026-01-25_02-54-06",
+            "content": "@@ -2476,122 +2476,231 @@\n     \n-state = %22broken%22 if self.broke else %22intact%22%0A        coins_str = %22%5B%22 + %22, %22.join(%5Bstr(c) for c in self.coins%5D) +\n+    %0A        moedas = %22%22%0A        if not self.coins:%0A            moedas = %22%5B%5D%22%0A        else:%0A            for coin in self.coins:%0A                moedas += str(coin)%0A        %0A        if not self.items:%0A            itenss =\n  %22\n+%5B\n %5D%22%0A \n@@ -2710,70 +2710,164 @@\n     \n-items_str = %22%5B%22 + %22, %22.join(%5Bstr(i) for i in self.items%5D) + %22%5D\n+else:%0A            for item in self.items:%0A                itenss += str(item)%0A        %0A%0A    %0A%0A%0A%0A        state = f%22%7B'intact' if not self.broke else 'broken'%7D\n %22%0A  \n@@ -2908,17 +2908,14 @@\n ns=%7B\n-coins_str\n+moedas\n %7D : \n@@ -2928,14 +2928,11 @@\n %7Bite\n-ms_str\n+nss\n %7D : \n",
+            "lines": "174"
+        },
+        {
+            "label": "2026-01-25_02-54-43",
+            "content": "@@ -1108,18 +1108,8 @@\n e() \n-+ self.get\n %3E se\n@@ -2476,118 +2476,70 @@\n     \n-    %0A        moedas = %22%22%0A        if not self.coins:%0A            moedas = %22%5B%5D%22%0A        else:%0A            moedas\n+state = %22broken%22 if self.broke else %22intact%22%0A        coins_str\n  = %22\n@@ -2563,21 +2563,15 @@\n tr(c\n-oin\n ) for c\n-oin\n  in \n@@ -2601,94 +2601,17 @@\n     \n-%0A        if not self.items:%0A            itenss = %22%5B%5D%22%0A        else:%0A            itenss\n+items_str\n  = %22\n@@ -2635,21 +2635,15 @@\n tr(i\n-tem\n ) for i\n-tem\n  in \n@@ -2665,77 +2665,8 @@\n %22%5D%22%0A\n-    %0A%0A        state = f%22%7B'intact' if not self.broke else 'broken'%7D%22%0A%0A\n     \n@@ -2705,14 +2705,17 @@\n ns=%7B\n-moedas\n+coins_str\n %7D : \n@@ -2728,11 +2728,14 @@\n %7Bite\n-nss\n+ms_str\n %7D : \n",
+            "lines": "157"
+        },
+        {
+            "label": "2026-01-25_02-58-05",
+            "content": "@@ -3496,17 +3496,17 @@\n  == %22add\n-C\n+c\n oin%22:%0A  \n",
+            "lines": "169"
+        },
+        {
+            "label": "2026-01-25_03-00-30",
+            "content": "@@ -1114,23 +1114,16 @@\n self.get\n-value()\n %3E self.v\n",
+            "lines": "169"
+        },
+        {
+            "label": "2026-01-25_03-01-14",
+            "content": "@@ -3875,127 +3875,8 @@\n m)%0A%0A\n-    elif b%5B0%5D == %22addItem%22:%0A        item.setlabel(b%5B1%5D)%0A        item.setvolume(int(b%5B2%5D))%0A        pig.additem(item)%0A%0A%0A%0A\n %0A%0A  \n",
+            "lines": "169"
+        },
+        {
+            "label": "2026-01-25_03-02-33",
+            "content": "@@ -1434,27 +1434,8 @@\n ue()\n- + self.getvolume()\n  %3E s\n",
+            "lines": "176"
+        },
+        {
+            "label": "2026-01-25_03-03-20",
+            "content": "@@ -3773,29 +3773,16 @@\n n.C100)%0A\n-            %0A\n     elif\n@@ -3801,16 +3801,16 @@\n ditem%22:%0A\n+\n         \n@@ -3890,16 +3890,131 @@\n (item)%0A%0A\n+    elif b%5B0%5D == %22addItem%22:%0A        item.setlabel(b%5B1%5D)%0A        item.setvolume(int(b%5B2%5D))%0A        pig.additem(item)\n %0A%0A%0A%0A%0A%0A  \n",
+            "lines": "176"
+        },
+        {
+            "label": "2026-01-25_03-04-16",
+            "content": "@@ -3773,16 +3773,28 @@\n n.C100)%0A\n+            \n %0A    eli\n@@ -3807,17 +3807,17 @@\n  == %22add\n-I\n+i\n tem%22:%0A  \n@@ -3907,13 +3907,15 @@\n m)%0A%0A%0A%0A%0A%0A\n+%0A%0A\n     %0A\n",
+            "lines": "174"
+        },
+        {
+            "label": "2026-01-25_03-04-33",
+            "content": "@@ -3814,38 +3814,8 @@\n     \n-novoitem = Item()%0A        novo\n item\n@@ -3838,20 +3838,16 @@\n         \n-novo\n item.set\n@@ -3888,12 +3888,8 @@\n tem(\n-novo\n item\n",
+            "lines": "172"
+        },
+        {
+            "label": "2026-01-25_03-05-19",
+            "content": "@@ -3932,81 +3932,8 @@\n em)%0A\n-    %0A    elif b%5B0%5D == %22extractItems%22:%0A        pig.extractitems()%0A        \n %0A%0A%0A%0A\n",
+            "lines": "173"
+        },
+        {
+            "label": "2026-01-25_03-06-28",
+            "content": "@@ -2259,28 +2259,24 @@\n %0A        if \n-not \n self.broke:%0A\n@@ -3993,16 +3993,24 @@\n items()%0A\n+        \n %0A%0A%0A%0A%0A   \n",
+            "lines": "176"
+        },
+        {
+            "label": "2026-01-25_03-06-57",
+            "content": "@@ -2480,264 +2480,8 @@\n ens%0A\n-%0A%0A    def extractcoins(self):%0A        if not self.coins:%0A            print(%22fail: you must break the pig first%22)%0A%0A        coins = %5B%5D%0A%0A        for item in self.items:%0A            coins.append(item)%0A            self.items.remove(item)%0A        return coins%0A  \n     \n@@ -4002,60 +4002,8 @@\n ()%0A%0A\n-    elif b%5B0%5D == %22extractCoins%22:%0A        pig.extra%0A%0A\n %0A%0A%0A%0A\n",
+            "lines": "176"
+        },
+        {
+            "label": "2026-01-25_03-08-42",
+            "content": "@@ -4308,17 +4308,8 @@\n xtra\n-ctcoins()\n %0A%0A%0A%0A\n",
+            "lines": "191"
+        },
+        {
+            "label": "2026-01-25_03-08-54",
+            "content": "@@ -2627,36 +2627,36 @@\n or item in self.\n-coin\n+item\n s:%0A            c\n",
+            "lines": "191"
+        },
+        {
+            "label": "2026-01-25_03-09-39",
+            "content": "@@ -2690,20 +2690,20 @@\n    self.\n-coin\n+item\n s.remove\n",
+            "lines": "191"
+        },
+        {
+            "label": "2026-01-25_03-10-31",
+            "content": "@@ -2334,35 +2334,16 @@\n  first%22)\n-%0A            return\n %0A%0A      \n@@ -2351,24 +2351,25 @@\n  itens = %5B%5D%0A\n+%0A\n         for \n@@ -2588,35 +2588,16 @@\n  first%22)\n-%0A            return\n %0A%0A      \n",
+            "lines": "191"
+        },
+        {
+            "label": "2026-01-25_03-11-58",
+            "content": "@@ -2629,14 +2629,8 @@\n turn\n- f%22%5B%5D%22\n %0A%0A  \n",
+            "lines": "192"
+        },
+        {
+            "label": "2026-01-25_03-12-19",
+            "content": "@@ -2256,27 +2256,8 @@\n f):%0A\n-        itens = %5B%5D%0A\n     \n@@ -2349,32 +2349,44 @@\n       return\n+%0A%0A       \n  itens\n-%0A%0A\n+ = %5B%5D\n %0A        for\n@@ -2626,21 +2626,21 @@\n  return \n-coins\n+f%22%5B%5D%22\n %0A%0A      \n",
+            "lines": "192"
+        },
+        {
+            "label": "2026-01-25_03-12-53",
+            "content": "@@ -2370,38 +2370,20 @@\n     \n-print(%22%5B%5D%22)%0A            \n return\n+ itens\n %0A%0A%0A \n@@ -2630,38 +2630,20 @@\n     \n-print(%22%5B%5D%22)%0A            \n return\n+ coins\n %0A%0A  \n",
+            "lines": "193"
+        },
+        {
+            "label": "2026-01-25_03-13-25",
+            "content": "@@ -2561,37 +2561,37 @@\n     if not self.\n-broke\n+coins\n :%0A            pr\n",
+            "lines": "195"
+        },
+        {
+            "label": "2026-01-25_03-14-23",
+            "content": "@@ -4404,59 +4404,8 @@\n s()%0A\n-    %0A    elif b%5B0%5D == %22break%22:%0A        pig.broke()%0A\n %0A%0A%0A%0A\n",
+            "lines": "195"
+        },
+        {
+            "label": "2026-01-25_03-14-56",
+            "content": "@@ -4445,22 +4445,19 @@\n   pig.br\n-eakpig\n+oke\n ()%0A%0A%0A%0A%0A%0A\n",
+            "lines": "198"
+        },
+        {
+            "label": "2026-01-25_03-15-26",
+            "content": "@@ -2850,627 +2850,8 @@\n f):%0A\n-        if self.broke():%0A            if not self.coins:%0A                moedas = %22%5B%5D%22%0A            else:%0A                moedas = %22%5B%22 + %22, %22.join(%5Bstr(coin) for coin in self.coins%5D) + %22%5D%22%0A            %0A            if not self.items:%0A                itenss = %22%5B%5D%22%0A            else:%0A                itenss = %22%5B%22 + %22, %22.join(%5Bstr(item) for item in self.items%5D) + %22%5D%22%0A        %0A%0A            state = f%22%7B'intact' if not self.broke else 'broken'%7D%22%0A%0A            return f%22fail: the pig is broken%5Cnstate=%7Bstate%7D : coins=%7Bmoedas%7D : items=%7Bitenss%7D : value=%7Bself.getvalue():.2f%7D : volume=%7Bself.getvolume()%7D/%7Bself.volumemax%7D%22%0A        %0A%0A\n     \n",
+            "lines": "198"
+        },
+        {
+            "label": "2026-01-25_03-18-43",
+            "content": "@@ -2859,32 +2859,34 @@\n    if self.broke\n+()\n :%0A            if\n",
+            "lines": "215"
+        },
+        {
+            "label": "2026-01-25_03-19-05",
+            "content": "@@ -2066,36 +2066,32 @@\n ool:%0A        if \n-not \n self.broke:%0A    \n@@ -2845,16 +2845,634 @@\n _(self):\n+%0A        if self.broke:%0A            if not self.coins:%0A                moedas = %22%5B%5D%22%0A            else:%0A                moedas = %22%5B%22 + %22, %22.join(%5Bstr(coin) for coin in self.coins%5D) + %22%5D%22%0A            %0A            if not self.items:%0A                itenss = %22%5B%5D%22%0A            else:%0A                itenss = %22%5B%22 + %22, %22.join(%5Bstr(item) for item in self.items%5D) + %22%5D%22%0A        %0A%0A            state = f%22%7B'intact' if not self.broke else 'broken'%7D%22%0A%0A            return f%22fail: the pig is broken%5Cnstate=%7Bstate%7D : coins=%7Bmoedas%7D : items=%7Bitenss%7D : value=%7Bself.getvalue():.2f%7D : volume=%7Bself.getvolume()%7D/%7Bself.volumemax%7D%22%0A        %0A%0A\n         \n",
+            "lines": "215"
+        },
+        {
+            "label": "2026-01-25_03-20-18",
+            "content": "@@ -2075,12 +2075,14 @@\n     \n-# \n if\n+ not\n  sel\n@@ -2093,26 +2093,24 @@\n oke:%0A       \n- #\n      print(%22\n@@ -2154,10 +2154,8 @@\n     \n- #\n     \n@@ -2198,29 +2198,19 @@\n broke = \n-not self.brok\n+Tru\n e%0A      \n",
+            "lines": "197"
+        },
+        {
+            "label": "2026-01-25_03-21-27",
+            "content": "@@ -999,32 +999,77 @@\n  if self.broke:%0A\n+            print(%22fail: the pig is broken%22)%0A\n             retu\n@@ -1069,32 +1069,32 @@\n    return False%0A\n-\n         if self.\n@@ -1326,32 +1326,77 @@\n  if self.broke:%0A\n+            print(%22fail: the pig is broken%22)%0A\n             retu\n@@ -1616,32 +1616,32 @@\n etvolume(self):%0A\n-\n         if self.\n@@ -1639,32 +1639,77 @@\n  if self.broke:%0A\n+            print(%22fail: the pig is broken%22)%0A\n             retu\n@@ -3472,32 +3472,77 @@\n  if self.broke:%0A\n+            print(%22fail: the pig is broken%22)%0A\n             retu\n",
+            "lines": "197"
+        },
+        {
+            "label": "2026-01-25_03-23-12",
+            "content": "@@ -2383,29 +2383,8 @@\n em)%0A\n-        print(itens)%0A\n     \n",
+            "lines": "193"
+        },
+        {
+            "label": "2026-01-25_03-24-22",
+            "content": "@@ -2391,57 +2391,19 @@\n     \n-for i in itens:%0A            print(%22%5B %22,str(i),%22%5D%22\n+print(itens\n )%0A  \n@@ -2410,24 +2410,30 @@\n       return\n+ itens\n %0A%0A%0A    def e\n",
+            "lines": "194"
+        },
+        {
+            "label": "2026-01-25_03-26-45",
+            "content": "@@ -2343,17 +2343,20 @@\n d(item)%0A\n-%0A\n+    \n         \n@@ -2370,14 +2370,19 @@\n ems.\n-clear(\n+remove(item\n )%0A  \n@@ -2423,16 +2423,17 @@\n print(%22%5B\n+ \n %22,str(i)\n@@ -2438,29 +2438,16 @@\n i),%22%5D%22)%0A\n-            %0A\n         \n",
+            "lines": "195"
+        },
+        {
+            "label": "2026-01-25_03-28-39",
+            "content": "@@ -2278,24 +2278,17 @@\n  return%0A\n-        \n+%0A\n %0A       \n@@ -2335,32 +2335,33 @@\n ns.append(item)%0A\n+%0A\n         self.ite\n@@ -2383,80 +2383,70 @@\n     \n-    %0A        itensimpri = %22%5B%22 + %22, %22.join(%5Bstr(i) for i in itens%5D) + %22%5D%22\n+for i in itens:%0A            print(%22%5B%22,str(i),%22%5D%22)%0A            \n %0A   \n",
+            "lines": "197"
+        },
+        {
+            "label": "2026-01-25_03-31-04",
+            "content": "@@ -2472,27 +2472,16 @@\n   return\n- itensimpri\n %0A%0A%0A    d\n",
+            "lines": "194"
+        },
+        {
+            "label": "2026-01-25_03-31-34",
+            "content": "@@ -2473,19 +2473,16 @@\n  return \n-f%22%7B\n itensimp\n@@ -2483,18 +2483,16 @@\n ensimpri\n-%7D%22\n %0A%0A%0A    d\n",
+            "lines": "194"
+        },
+        {
+            "label": "2026-01-25_03-31-50",
+            "content": "@@ -2470,40 +2470,30 @@\n     \n-print(itensimpri)%0A        return\n+return f%22%7Bitensimpri%7D%22\n %0A%0A%0A \n",
+            "lines": "194"
+        },
+        {
+            "label": "2026-01-25_03-33-00",
+            "content": "@@ -2739,32 +2739,36 @@\n d(item)%0A        \n+    \n self.coins.clear\n@@ -2766,109 +2766,19 @@\n ins.\n-clear()%0A%0A        coinsimpri = %22%5B%22 + %22, %22.join(%5Bstr(i) for i in coins%5D) + %22%5D%22%0A        print(coinsimpri\n+remove(item\n )%0A  \n@@ -2785,24 +2785,30 @@\n       return\n+ coins\n %0A      %0A    \n",
+            "lines": "195"
+        },
+        {
+            "label": "2026-01-25_03-34-13",
+            "content": "@@ -1011,53 +1011,8 @@\n ke:%0A\n-            print(%22fail: the pig is broken%22)%0A\n     \n",
+            "lines": "198"
+        },
+        {
+            "label": "2026-01-25_03-35-28",
+            "content": "@@ -1338,53 +1338,8 @@\n ke:%0A\n-            print(%22fail: the pig is broken%22)%0A\n     \n",
+            "lines": "199"
+        },
+        {
+            "label": "2026-01-25_03-35-54",
+            "content": "@@ -4256,93 +4256,8 @@\n m%22:%0A\n-        if pig.broke:%0A            print(%22fail: the pig is broken%22)%0A        else:%0A    \n     \n@@ -4278,36 +4278,32 @@\n  Item()%0A        \n-    \n novoitem.setlabe\n@@ -4310,20 +4310,16 @@\n l(b%5B1%5D)%0A\n-    \n         \n@@ -4348,20 +4348,16 @@\n (b%5B2%5D))%0A\n-    \n         \n",
+            "lines": "200"
+        },
+        {
+            "label": "2026-01-25_03-38-17",
+            "content": "@@ -1106,21 +1106,24 @@\n lue() + \n-coin.\n+self.get\n value()%3E\n",
+            "lines": "203"
+        },
+        {
+            "label": "2026-01-25_03-40-56",
+            "content": "@@ -2468,33 +2468,32 @@\n r()%0A            \n- \n %0A        itensim\n",
+            "lines": "203"
+        },
+        {
+            "label": "2026-01-25_03-49-14",
+            "content": "@@ -1106,29 +1106,25 @@\n lue() + \n-self.getvo\n+coin.va\n lu\n-m\n e()%3E sel\n",
+            "lines": "203"
+        },
+        {
+            "label": "2026-01-25_03-49-58",
+            "content": "@@ -1081,22 +1081,8 @@\n lse%0A\n-    %0A        %0A\n     \n@@ -1106,21 +1106,24 @@\n lue() + \n-coin.\n+self.get\n volume()\n",
+            "lines": "203"
+        },
+        {
+            "label": "2026-01-25_03-53-44",
+            "content": "@@ -1131,16 +1131,18 @@\n n.volume\n+()\n %3E self.v\n",
+            "lines": "205"
+        },
+        {
+            "label": "2026-01-25_03-54-29",
+            "content": "@@ -941,403 +941,8 @@\n lse%0A\n-        %0A    def getvolume(self):%0A        if self.broke:%0A            return  0%0A%0A        volume = 0%0A        for item in self.items:%0A            volume += item.volume%0A        %0A        for coin in self.coins:%0A            volume += coin.volume%0A%0A        return volume%0A    %0A    def getvalue(self):%0A        value = 0%0A        for coin in self.coins:%0A            value += coin.value%0A        return value%0A\n     \n@@ -1069,32 +1069,37 @@\n    return False%0A\n+    %0A\n         %0A       \n@@ -1131,17 +1131,16 @@\n n.volume\n- \n %3E self.v\n@@ -1609,16 +1609,401 @@\n  True%0A%0A%0A\n+    def getvolume(self):%0A        if self.broke:%0A            return  0%0A%0A        volume = 0%0A        for item in self.items:%0A            volume += item.volume%0A        %0A        for coin in self.coins:%0A            volume += coin.volume%0A%0A        return volume%0A    %0A    def getvalue(self):%0A        value = 0%0A        for coin in self.coins:%0A            value += coin.value%0A        return value\n %0A%0A    de\n",
+            "lines": "205"
+        },
+        {
+            "label": "2026-01-25_03-56-36",
+            "content": "@@ -1510,20 +1510,20 @@\n lue() + \n-item\n+coin\n .volume \n",
+            "lines": "206"
+        },
+        {
+            "label": "2026-01-25_04-03-30",
+            "content": "@@ -1505,22 +1505,21 @@\n getv\n-o\n+a\n lu\n-m\n e() + \n-coin\n+item\n .vol\n@@ -2026,32 +2026,139 @@\n (self) -%3E bool:%0A\n+        # if self.broke:%0A        #     print(%22fail: the pig is already broken%22)%0A        #     return False%0A\n         %0A       \n",
+            "lines": "206"
+        },
+        {
+            "label": "2026-01-25_04-07-17",
+            "content": "@@ -1835,21 +1835,24 @@\n lue() + \n-item.\n+self.get\n volume()\n",
+            "lines": "203"
+        },
+        {
+            "label": "2026-01-25_04-08-13",
+            "content": "@@ -3453,24 +3453,181 @@\n %22%0A%0A       %0A%0A\n+    def additem(self, item:Item) -%3E bool:%0A        if self.broke:%0A            return False%0A        %0A        self.items.append(item)%0A        return True%0A    %0A%0A\n       %0Apig =\n",
+            "lines": "203"
+        },
+        {
+            "label": "2026-01-25_04-10-01",
+            "content": "@@ -1842,24 +1842,26 @@\n  item.volume\n+()\n  %3E self.volu\n",
+            "lines": "195"
+        },
+        {
+            "label": "2026-01-25_04-13-23",
+            "content": "@@ -1822,28 +1822,27 @@\n if self.getv\n-o\n+a\n lu\n-m\n e() + item.v\n",
+            "lines": "195"
+        },
+        {
+            "label": "2026-01-25_04-13-56",
+            "content": "class Coin:\n    C10 = None\n    C25 = None\n    C50 = None\n    C100 = None\n\n    def __init__(self,value:float, volume:int, label:str):\n        self.value = value\n        self.volume = volume\n        self.label = label\n\n    def __str__(self):\n        return f\"{self.value:.2f}:{self.volume}\"\n\nCoin.C10  = Coin(0.10, 1, \"C10\")  \nCoin.C25  = Coin(0.25, 2, \"C25\")  \nCoin.C50  = Coin(0.50, 3, \"C50\")  \nCoin.C100 = Coin(1.0, 4, \"C100\")  \n\nclass Item:\n    def __init__(self):\n        self.label = \"\"\n        self.volume = 0\n    \n    def setvolume(self, volume) -> float:\n        self.volume = volume\n        return\n    \n    def setlabel(self, label) -> str:\n        self.label = label\n        return\n\n    def __str__(self):\n        return f\"{self.label}:{self.volume}\"\n    \n\nclass Pig:\n    def __init__(self, volume:int):\n        self.items: list[Item] = []\n        self.coins: list[Coin] = []\n        self.volumemax = volume\n        self.broke = False\n        \n    def getvolume(self):\n        if self.broke:\n            return  0\n\n        volume = 0\n        for item in self.items:\n            volume += item.volume\n        \n        for coin in self.coins:\n            volume += coin.volume\n\n        return volume\n    \n    def getvalue(self):\n        value = 0\n        for coin in self.coins:\n            value += coin.value\n        return value\n    \n    def addcoin(self, coin:Coin) -> bool:\n        if self.broke:\n            print(\"fail: the pig is broken\")\n            return False\n        \n        if self.getvolume() + coin.volume > self.volumemax:\n            print(\"fail: the pig is full\")\n            return False\n        \n        self.coins.append(coin)\n        return True\n\n    def additem(self, item:Item) -> bool:\n        if self.broke:\n            print(\"fail: the pig is broken\")\n            return False\n        if self.getvolume() + item.volume > self.volumemax:\n            print(\"fail: the pig is full\")\n            return False\n        \n        self.items.append(item)\n        return True\n\n\n\n\n    def breakpig(self) -> bool:\n        \n        self.broke = not self.broke\n        return True\n    \n    def extractitems(self):\n        itens = []\n        if not self.broke:\n            print(\"fail: you must break the pig first\")\n            print(\"[]\")\n            return\n        \n        for item in self.items:\n            itens.append(item)\n        self.items.clear()\n             \n        itensimpri = \"[\" + \", \".join([str(i) for i in itens]) + \"]\"\n        print(itensimpri)\n        return\n\n\n    def extractcoins(self):\n        if not self.broke:\n            print(\"fail: you must break the pig first\")\n            print(\"[]\")\n            return\n\n        coins = []\n\n        for item in self.coins:\n            coins.append(item)\n        self.coins.clear()\n\n        coinsimpri = \"[\" + \", \".join([str(i) for i in coins]) + \"]\"\n        print(coinsimpri)\n        return\n      \n    def __str__(self):            \n        moedas = \"\"\n        if not self.coins:\n            moedas = \"[]\"\n        else:\n            moedas = \"[\" + \", \".join([str(coin) for coin in self.coins]) + \"]\"\n        \n        if not self.items:\n            itenss = \"[]\"\n        else:\n            itenss = \"[\" + \", \".join([str(item) for item in self.items]) + \"]\"\n    \n\n        state = f\"{'intact' if not self.broke else 'broken'}\"\n\n        return f\"state={state} : coins={moedas} : items={itenss} : value={self.getvalue():.2f} : volume={self.getvolume()}/{self.volumemax}\"\n\n       \n\n      \npig = Pig(10)\nitem = Item()\nwhile True:\n    a= input()\n    print(\"$\" + a)\n    b = a.split(\" \")\n\n\n    if b[0] == \"show\":\n        print(pig)\n    \n    elif b[0] == \"init\":\n        pig = Pig(int(b[1]))\n\n    elif b[0] == \"end\":\n        break\n\n    elif b[0] == \"addCoin\":\n        if b[1] == \"10\":\n            pig.addcoin(Coin.C10)\n        elif b[1] == \"25\":\n            pig.addcoin(Coin.C25)\n        elif b[1] == \"50\":\n            pig.addcoin(Coin.C50)\n        elif b[1] == \"100\":\n            pig.addcoin(Coin.C100)\n\n    elif b[0] == \"addItem\":\n        if pig.broke:\n            print(\"fail: the pig is broken\")\n        else:\n            novoitem = Item()\n            novoitem.setlabel(b[1])\n            novoitem.setvolume(int(b[2]))\n            pig.additem(novoitem)\n    \n    elif b[0] == \"extractItems\":\n        pig.extractitems()\n\n    elif b[0] == \"extractCoins\":\n        pig.extractcoins()\n    \n    elif b[0] == \"break\":\n        pig.breakpig()\n\n\n\n\n\n    \n",
+            "lines": "195"
+        }
+    ]
+}

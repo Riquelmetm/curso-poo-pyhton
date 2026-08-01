@@ -1,0 +1,244 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-25_19-59-25",
+            "content": "@@ -29,944 +29,16 @@\n self\n-, idd:str, especie:str):%0A         self.idpet = idd%0A         self.especie = especie%0A    %0A    def __str__(self):%0A        return f%22%7Bself.idpet%7D:%7Bself.especie%7D%22%0A%0A%0Aclass Service:%0A    def __init__(self, idservice:str, price:float):%0A        self.idservice = idservice%0A        self.price = price%0A    %0A    def __str__(self):%0A        return f%22%7Bself.idservice%7D:%7Bself.price%7D%22%0A    %0A%0Aclass Cliente:%0A    def __init__(self, cliente:str):%0A        self.idcliente = cliente%0A        self.pets: list%5BPet%5D = %5B%5D%0A    %0A    def addpet(self, pet:Pet):%0A        for i in self.pets:%0A            if i.idpet == pet.idpet:%0A                print(%22fail: animal rex ja existe%22)%0A                return%0A        self.pets.append(pet)%0A    %0A    def __str__(self):%0A        saida_pets = %22%22%0A        for p in self.pets:%0A            saida_pets += f%22%5B%7Bstr(p)%7D%5D%22 %0A        %0A        return f%22%7Bself.id_cliente%7D:%7Bself.nome%7D %7Bsaida_pets%7D%22%0A    %0A%0Aclass Sale:%0A    def __init__(self):%0A        pass\n+):%0A         \n",
+            "lines": "3"
+        },
+        {
+            "label": "2026-01-25_20-57-14",
+            "content": "@@ -954,387 +954,19 @@\n self\n-, sale:int, cliente:str, pet:str, service:str):%0A        self.idsale = sale%0A        self.idcliente = cliente%0A        self.idpet = pet%0A        self.idservice = service%0A%0Aclass Clinica:%0A    def __init__(self):%0A        self.clientes: list%5BCliente%5D = %5B%5D%0A        self.pets: list%5BPet%5D = %5B%5D%0A        self.services: list%5BService%5D = %5B%5D%0A        self.sales: list%5BSale%5D = %5B%5D%0A        self.nextid = 0\n+):%0A        pass\n",
+            "lines": "41"
+        },
+        {
+            "label": "2026-01-25_21-47-02",
+            "content": "@@ -1337,1438 +1337,4 @@\n  = 0\n-%0A%0A    def adicionarcliente(self, nome:str):%0A        for i in self.clientes:%0A            if i == nome:%0A                print(%22fail: cliente ja existe%22)%0A                return%0A        self.clientes.append(Cliente(nome))%0A%0A    def addpet(self, cliente:str, pet:str):%0A        for i in self.clientes:%0A            if i.idcliente == cliente:%0A                i.addpet(Pet(pet))%0A    %0A    def venda(self, cliente:str, pet:str, service:str):%0A        for i in self.clientes:%0A            if i.idcliente == cliente:%0A                for j in i.pets:%0A                    if j.idpet == pet:%0A                        servico = Sale(self.nextid, cliente, pet, service)%0A                        for k in self.services:%0A                            if k.idservice == servico:%0A                                self.sales.append(servico)%0A                                self.nextid += 1%0A                                return%0A                        print(%22fail: servico nao existe%22)%0A                        return%0A                print(%22fail: pet nao existe%22)%0A                return%0A        print(%22fail: cliente nao existe%22)%0A        return%0A%0A%0A    def saldo(self):%0A        pass%0A%0A%0A%0A%0Acliente = Cliente(%22%22)%0Apet = Pet(%22%22,%22%22)%0Aservice = Service(%22%22, %22%22)%0Asale = Sale(%22%22,%22%22,%22%22,%22%22)%0Aclinica = Clinica()%0Awhile True:%0A    a = input()%0A    print(%22$%22 + a)%0A    b = a.split(%22 %22)%0A%0A    if b%5B0%5D == %22end%22:%0A        break%0A%0A    elif b%5B0%5D == %22addcli%22:%0A        clinica.adicionarcliente(b%5B1%5D)\n",
+            "lines": "52"
+        },
+        {
+            "label": "2026-01-25_22-32-42",
+            "content": "@@ -440,37 +440,27 @@\n  cliente:str\n-, nome:str\n ):%0A\n+\n         self\n@@ -484,33 +484,8 @@\n nte%0A\n-        self.nome = nome%0A\n     \n@@ -1369,19 +1369,8 @@\n elf,\n- idcli:str,\n  nom\n@@ -1429,18 +1429,20 @@\n if i == \n-id\n+nome\n :%0A      \n@@ -1548,14 +1548,8 @@\n nte(\n-idcli,\n nome\n@@ -2733,41 +2733,8 @@\n i%22:%0A\n-        nome = b%5B2%5D + %22 %22 + b%5B3%5D%0A\n     \n@@ -2766,15 +2766,9 @@\n nte(b%5B1%5D\n-, nome\n )\n",
+            "lines": "105"
+        },
+        {
+            "label": "2026-01-25_22-57-06",
+            "content": "@@ -2556,19 +2556,16 @@\n iente(%22%22\n-,%22%22\n )%0Apet = \n",
+            "lines": "107"
+        },
+        {
+            "label": "2026-01-25_22-57-15",
+            "content": "@@ -1475,27 +1475,14 @@\n if i\n-.idcliente\n  == id\n-cli\n :%0A  \n",
+            "lines": "107"
+        },
+        {
+            "label": "2026-01-25_22-58-35",
+            "content": "@@ -1514,17 +1514,16 @@\n   print(\n-f\n %22fail: c\n@@ -1533,29 +1533,17 @@\n nte \n-%7Bidcli%7D ja cadastrada\n+ja existe\n %22)%0A \n",
+            "lines": "107"
+        },
+        {
+            "label": "2026-01-25_22-59-55",
+            "content": "@@ -1550,17 +1550,17 @@\n adastrad\n-o\n+a\n %22)%0A     \n",
+            "lines": "107"
+        },
+        {
+            "label": "2026-01-25_23-00-08",
+            "content": "@@ -2889,133 +2889,4 @@\n ome)\n-%0A%0A    elif b%5B0%5D == %22getcli%22:%0A        for i in clinica.clientes:%0A            if i.idcliente == b%5B1%5D:%0A                print(i)%0A    \n",
+            "lines": "107"
+        },
+        {
+            "label": "2026-01-25_23-00-48",
+            "content": "@@ -3008,24 +3008,14 @@\n  print(i\n-.idcliente\n )%0A    \n",
+            "lines": "113"
+        },
+        {
+            "label": "2026-01-25_23-01-00",
+            "content": "@@ -3009,18 +3009,23 @@\n print(i.\n-nom\n+idclient\n e)%0A    \n",
+            "lines": "113"
+        },
+        {
+            "label": "2026-01-25_23-01-14",
+            "content": "@@ -1,3367 +1,81 @@\n-class Pet:%0A    def __init__(self, idd:str, especie:str):%0A         self.idpet = idd%0A         self.especie = especie%0A    %0A    def __str__(self):%0A        return f%22%7Bself.idpet%7D:%7Bself.especie%7D%22%0A%0A%0Aclass Service:%0A    def __init__(self, idservice:str, price:float):%0A        self.idservice = idservice%0A        self.price = price%0A    %0A    def __str__(self):%0A        return f%22%7Bself.idservice%7D:%7Bself.price%7D%22%0A    %0A%0Aclass Cliente:%0A    def __init__(self, cliente:str, nome:str):%0A        self.idcliente = cliente%0A        self.nome = nome%0A        self.pets: list%5BPet%5D = %5B%5D%0A    %0A    def addpet(self, pet:Pet):%0A        for i in self.pets:%0A            if i.idpet == pet.idpet:%0A                print(%22fail: animal rex ja existe%22)%0A                return%0A        self.pets.append(pet)%0A    %0A    def __str__(self):%0A        saida_pets = %22%22%0A        for p in self.pets:%0A            saida_pets += f%22%5B%7Bstr(p)%7D%5D%22 %0A        %0A        return f%22%7Bself.id_cliente%7D:%7Bself.nome%7D %7Bsaida_pets%7D%22%0A    %0A%0Aclass Sale:%0A    def __init__(self, sale:int, cliente:str, pet:str, service:str):%0A        self.idsale = sale%0A        self.idcliente = cliente%0A        self.idpet = pet%0A        self.idservice = service%0A%0Aclass Clinica:%0A    def __init__(self):%0A        self.clientes: list%5BCliente%5D = %5B%5D%0A        self.pets: list%5BPet%5D = %5B%5D%0A        self.services: list%5BService%5D = %5B%5D%0A        self.sales: list%5BSale%5D = %5B%5D%0A        self.nextid = 0%0A%0A    def adicionarcliente(self, idcli:str, nome:str):%0A        for i in self.clientes:%0A            if i.idcliente == idcli:%0A                print(f%22fail: cliente %7Bidcli%7D ja cadastrado%22)%0A                return%0A        self.clientes.append(Cliente(idcli,nome))%0A%0A    def addpet(self, cliente:str, pet:str):%0A        for i in self.clientes:%0A            if i.idcliente == cliente:%0A                i.addpet(Pet(pet))%0A    %0A    def venda(self, cliente:str, pet:str, service:str):%0A        for i in self.clientes:%0A            if i.idcliente == cliente:%0A                for j in i.pets:%0A                    if j.idpet == pet:%0A                        servico = Sale(self.nextid, cliente, pet, service)%0A                        for k in self.services:%0A                            if k.idservice == servico:%0A                                self.sales.append(servico)%0A                                self.nextid += 1%0A                                return%0A                        print(%22fail: servico nao existe%22)%0A                        return%0A                print(%22fail: pet nao existe%22)%0A                return%0A        print(%22fail: cliente nao existe%22)%0A        return%0A%0A%0A    def saldo(self):%0A        pass%0A%0A    %0A    def __str__(self):%0A        idclientesstr = %22%22%0A        clientenome = %22%22%0A        for i in self.clientes:%0A            idclientesstr = %22%5Cn%22.join(str(i.idcliente))%0A            clientenome = %22%5Cn%22.join(str(i.nome))%0A        return f%22%7Bidclientesstr%7D:%7Bclientenome%7D%22%0A%0A        %0A%0A%0Acliente = Cliente(%22%22,%22%22)%0Apet = Pet(%22%22,%22%22)%0Aservice = Service(%22%22, %22%22)%0Asale = Sale(%22%22,%22%22,%22%22,%22%22)%0Aclinica = Clinica()%0Awhile True:%0A    a = input()%0A    print(%22$%22 + a)%0A    b = a.split(%22 %22)%0A%0A    if b%5B0%5D == %22end%22:%0A        break%0A%0A    elif b%5B0%5D == %22addcli%22:%0A        nome = b%5B2%5D + %22 %22 + b%5B3%5D%0A        clinica.adicionarcliente(b%5B1%5D, nome)%0A%0A    elif b%5B0%5D == %22getcli%22:%0A        for i in clinica.clientes:%0A            if i.idcliente == b%5B1%5D:%0A                print(f%22%7Bi.idcliente%7D:%7Bi.nome%7D%22)%0A    %0A    elif b%5B0%5D == %22show%22:%0A        print(clinica)\n+@@ -3011,33 +3011,14 @@%0A int(%0A-f%2522%257Bi.idcliente%257D:%257B%0A i.nome%0A-%257D%2522%0A )%250A  %0A\n",
+            "lines": "6"
+        },
+        {
+            "label": "2026-01-25_23-12-06",
+            "content": "@@ -2616,24 +2616,42 @@\n  = %22\n-%5Cn%22.join(%5Bstr(i)\n+%22%0A        clientenome = %22%22%0A       \n  for\n@@ -2673,19 +2673,19 @@\n ntes\n-%5D)%0A\n+:%0A \n         \n clie\n@@ -2684,63 +2684,103 @@\n     \n+   id\n cliente\n-nome\n+sstr\n  = %22\n+%5Cn\n %22.join(\n-%5B\n str(i\n-) for i in self.clientes%5D)%0A\n+.idcliente))%0A            clientenome = %22%5Cn%22.join(str(i.nome))\n %0A   \n",
+            "lines": "124"
+        },
+        {
+            "label": "2026-01-25_23-14-39",
+            "content": "@@ -2627,26 +2627,16 @@\n n(%5Bstr(i\n-.idcliente\n ) for i \n@@ -2690,21 +2690,16 @@\n n(%5Bstr(i\n-.nome\n ) for i \n",
+            "lines": "122"
+        },
+        {
+            "label": "2026-01-25_23-16-59",
+            "content": "@@ -2611,16 +2611,26 @@\n esstr = \n+%22%5Cn%22.join(\n %5Bstr(i.i\n@@ -2666,18 +2666,8 @@\n tes%5D\n-.join(%22%5Cn%22\n )%0A  \n",
+            "lines": "122"
+        },
+        {
+            "label": "2026-01-25_23-18-57",
+            "content": "@@ -2615,18 +2615,8 @@\n r = \n-%22%5Cn%22.join(\n %5Bstr\n@@ -2652,16 +2652,26 @@\n lientes%5D\n+.join(%22%5Cn%22\n )%0A      \n",
+            "lines": "122"
+        },
+        {
+            "label": "2026-01-25_23-20-56",
+            "content": "@@ -2567,18 +2567,16 @@\n     %0A   \n- #\n  def __s\n@@ -2586,26 +2586,24 @@\n _(self):%0A   \n- #\n      idclien\n@@ -2611,19 +2611,27 @@\n esstr = \n-f%22%7B\n+%22%5Cn%22.join(%5B\n str(i.id\n@@ -2665,16 +2665,14 @@\n ntes\n-%7D%22\n+%5D)\n %0A   \n- #\n     \n@@ -2741,14 +2741,12 @@\n     \n-#\n     \n- \n retu\n@@ -2790,101 +2790,8 @@\n     \n-def __str__(self):%0A       %0A        return %22%5Cn%22.join(%5Bstr(c) for c in self.clientes.values()%5D)\n     \n",
+            "lines": "122"
+        },
+        {
+            "label": "2026-01-25_23-25-03",
+            "content": "@@ -2559,32 +2559,34 @@\n   pass%0A%0A    %0A   \n+ #\n  def __str__(sel\n@@ -2588,24 +2588,26 @@\n _(self):%0A   \n+ #\n      idclien\n@@ -2619,19 +2619,11 @@\n r = \n-%22%5Cn%22.join(%5B\n+f%22%7B\n str(\n@@ -2661,14 +2661,16 @@\n ntes\n-%5D)\n+%7D%22\n %0A   \n+ #\n     \n@@ -2731,28 +2731,30 @@\n ntes%5D)%0A%0A    \n+#\n     \n+ \n return f%22%7Bid\n@@ -2782,24 +2782,117 @@\n nome%7D%22%0A%0A    \n+def __str__(self):%0A       %0A        return %22%5Cn%22.join(%5Bstr(c) for c in self.clientes.values()%5D)\n     %0A%0A%0Aclien\n",
+            "lines": "124"
+        },
+        {
+            "label": "2026-01-25_23-25-26",
+            "content": "@@ -2667,13 +2667,32 @@\n es%5D)\n- +\n+%0A        clientenome =\n  %22\n-:\n %22.jo\n@@ -2733,17 +2733,16 @@\n ntes%5D)%0A%0A\n-%0A\n         \n@@ -2765,16 +2765,30 @@\n ntesstr%7D\n+:%7Bclientenome%7D\n %22%0A%0A     \n",
+            "lines": "122"
+        },
+        {
+            "label": "2026-01-25_23-26-07",
+            "content": "@@ -2599,73 +2599,126 @@\n     \n-for i in self.clientes:%0A           imprimirid += str(i.id\n+idclientesstr = %22%5Cn%22.join(%5Bstr(i.idcliente) for i in self.clientes%5D) + %22:%22.join(%5Bstr(i.nome) for i in self.\n cliente\n-)\n+s%5D)%0A\n %0A%0A  \n@@ -2734,22 +2734,24 @@\n urn \n- \n f%22%7Bi\n-mprimirid\n+dclientesstr\n %7D%22%0A%0A\n",
+            "lines": "122"
+        },
+        {
+            "label": "2026-01-25_23-33-18",
+            "content": "@@ -2599,14 +2599,16 @@\n     \n-if not\n+for i in\n  sel\n@@ -2634,76 +2634,72 @@\n     \n- return %22%22%0A        return %22%5Cn%22.join(%5Bstr(c) for c in self.clientes%5D)\n+imprimirid += str(i.idcliente)%0A%0A        return  f%22%7Bimprimirid%7D%22%0A\n %0A   \n",
+            "lines": "122"
+        },
+        {
+            "label": "2026-01-25_23-38-14",
+            "content": "@@ -906,24 +906,25 @@\n n f%22%7Bself.id\n+_\n cliente%7D:%7Bse\n",
+            "lines": "120"
+        },
+        {
+            "label": "2026-01-25_23-40-56",
+            "content": "@@ -2562,183 +2562,8 @@\n ss%0A%0A\n-    def removercliente(self,  cliente):%0A        for i in self.clientes:%0A            if i.idcliente == cliente:%0A                self.clientes.remove(i)%0A                return%0A%0A\n     \n@@ -3235,73 +3235,4 @@\n ica)\n-%0A    %0A    elif b%5B0%5D == %22delcli%22:%0A        clinica.removercliente(b%5B1%5D)\n",
+            "lines": "120"
+        },
+        {
+            "label": "2026-01-25_23-42-32",
+            "content": "@@ -1550,17 +1550,16 @@\n dastrado\n-.\n %22)%0A     \n",
+            "lines": "129"
+        },
+        {
+            "label": "2026-01-25_23-43-07",
+            "content": "@@ -930,16 +930,17 @@\n lf.nome%7D\n+ \n %7Bsaida_p\n",
+            "lines": "129"
+        },
+        {
+            "label": "2026-01-25_23-44-24",
+            "content": "@@ -3479,67 +3479,4 @@\n %5B1%5D)\n-%0A%0A    elif b%5B0%5D == %22addpet%22:%0A        clinica.addpet(b%5B1%5D, b%5B2%5D)\n",
+            "lines": "129"
+        },
+        {
+            "label": "2026-01-25_23-45-21",
+            "content": "@@ -568,17 +568,16 @@\n f addpet\n-i\n (self, p\n@@ -1766,17 +1766,16 @@\n i.addpet\n-i\n (Pet(pet\n",
+            "lines": "132"
+        },
+        {
+            "label": "2026-01-25_23-45-55",
+            "content": "@@ -1747,42 +1747,8 @@\n te:%0A\n-                animal = Pet(pet)%0A\n     \n@@ -1769,22 +1769,24 @@\n addpeti(\n-animal\n+Pet(pet)\n )%0A    %0A \n",
+            "lines": "132"
+        },
+        {
+            "label": "2026-01-25_23-46-28",
+            "content": "@@ -1666,30 +1666,15 @@\n tr, \n-id\n pet:str\n-, especie:str\n ):%0A \n@@ -1763,38 +1763,25 @@\n     \n-i.addpeti(\n+animal = \n Pet(\n-id\n pet)\n-, especie)\n %0A   \n@@ -1797,72 +1797,30 @@\n     \n-return%0A        print(%22fail: cliente nao existe%22)%0A        return%0A\n+i.addpeti(animal)%0A    \n %0A   \n",
+            "lines": "133"
+        },
+        {
+            "label": "2026-01-25_23-48-03",
+            "content": "@@ -3645,11 +3645,5 @@\n b%5B2%5D\n-, b%5B3%5D\n )\n",
+            "lines": "135"
+        },
+        {
+            "label": "2026-01-25_23-48-22",
+            "content": "@@ -1793,16 +1793,17 @@\n et(idpet\n+)\n , especi\n@@ -1804,17 +1804,16 @@\n especie)\n-)\n %0A       \n",
+            "lines": "135"
+        },
+        {
+            "label": "2026-01-25_23-49-14",
+            "content": "@@ -931,17 +931,16 @@\n lf.nome%7D\n- \n %7Bsaida_p\n",
+            "lines": "135"
+        },
+        {
+            "label": "2026-01-25_23-50-24",
+            "content": "@@ -931,16 +931,17 @@\n lf.nome%7D\n+ \n %7Bsaida_p\n",
+            "lines": "135"
+        },
+        {
+            "label": "2026-01-25_23-50-32",
+            "content": "@@ -889,30 +889,9 @@\n     \n-if not self.pets:%0A    \n+%0A\n     \n@@ -935,74 +935,8 @@\n ome%7D\n-%22%0A        else:%0A            return f%22%7Bself.idcliente%7D:%7Bself.nome%7D:\n %7Bsai\n",
+            "lines": "135"
+        },
+        {
+            "label": "2026-01-25_23-51-18",
+            "content": "@@ -989,17 +989,16 @@\n eturn f%22\n- \n %7Bself.id\n@@ -1017,17 +1017,17 @@\n lf.nome%7D\n- \n+:\n %7Bsaida_p\n",
+            "lines": "137"
+        },
+        {
+            "label": "2026-01-25_23-51-49",
+            "content": "@@ -981,32 +981,33 @@\n        return f%22\n+ \n %7Bself.idcliente%7D\n",
+            "lines": "137"
+        },
+        {
+            "label": "2026-01-25_23-51-59",
+            "content": "@@ -1006,17 +1006,16 @@\n liente%7D:\n- \n %7Bself.no\n",
+            "lines": "137"
+        },
+        {
+            "label": "2026-01-25_23-52-20",
+            "content": "@@ -112,31 +112,8 @@\n cie%0A\n-         self.nume = 0%0A\n     \n@@ -756,25 +756,16 @@\n nd(pet)%0A\n-        %0A\n     %0A   \n",
+            "lines": "137"
+        },
+        {
+            "label": "2026-01-25_23-55-36",
+            "content": "@@ -3219,18 +3219,16 @@\n inica()%0A\n-%0A%0A\n while Tr\n@@ -3768,11 +3768,8 @@\n %5D, b%5B3%5D)\n-%0A%0A%0A\n",
+            "lines": "139"
+        },
+        {
+            "label": "2026-01-26_15-08-56",
+            "content": "@@ -391,19 +391,8 @@\n elf.\n-nume%7D%7Bself.\n idse\n",
+            "lines": "143"
+        },
+        {
+            "label": "2026-01-26_15-12-07",
+            "content": "@@ -186,19 +186,8 @@\n elf.\n-nume%7D%7Bself.\n idpe\n@@ -383,24 +383,35 @@\n urn f%22%7Bself.\n+nume%7D%7Bself.\n idservice%7D:%7B\n",
+            "lines": "143"
+        },
+        {
+            "label": "2026-01-26_15-17-41",
+            "content": "@@ -764,46 +764,8 @@\n urn%0A\n-        pet.nume = len(self.pets) + 1%0A\n     \n",
+            "lines": "143"
+        },
+        {
+            "label": "2026-01-26_15-18-44",
+            "content": "@@ -187,17 +187,16 @@\n lf.nume%7D\n-:\n %7Bself.id\n",
+            "lines": "144"
+        },
+        {
+            "label": "2026-01-26_15-18-56",
+            "content": "@@ -3010,273 +3010,8 @@\n urn%0A\n-    %0A    def adicionarservico(self, idservice:str, price:float):%0A        for i in self.services:%0A            if i.idservice == idservice:%0A                print(%22fail: servico ja existe%22)%0A                return%0A        self.services.append(Service(idservice, price))\n %0A   \n",
+            "lines": "144"
+        },
+        {
+            "label": "2026-01-28_16-35-07",
+            "content": "@@ -3281,92 +3281,8 @@\n    %0A\n-    def listarservico(self):%0A        for i in self.services:%0A            print(i)%0A%0A%0A\n     \n@@ -4092,143 +4092,4 @@\n )%0A%0A%0A\n-    elif b%5B0%5D == %22addser%22:%0A        clinica.adicionarservico(b%5B1%5D, float(b%5B2%5D))%0A%0A    elif b%5B0%5D == %22listser%22:%0A        clinica.listarservico()\n",
+            "lines": "150"
+        },
+        {
+            "label": "2026-01-28_16-38-54",
+            "content": "@@ -1324,119 +1324,8 @@\n ice%0A\n-    %0A    def __str__(self):%0A        return f%22%7Bself.idsale%7D:%7Bself.idcliente%7D:%7Bself.idpet%7D:%7Bself.idservice%7D%22%0A    \n %0Acla\n",
+            "lines": "160"
+        },
+        {
+            "label": "2026-01-28_21-04-59",
+            "content": "@@ -704,25 +704,24 @@\n       print(\n-f\n %22fail: anima\n@@ -726,19 +726,11 @@\n mal \n-%7Bpet.idpet%7D\n+rex\n  ja \n",
+            "lines": "163"
+        },
+        {
+            "label": "2026-01-28_21-10-23",
+            "content": "class Pet:\n    def __init__(self, idd:str, especie:str):\n         self.idpet = idd\n         self.especie = especie\n         self.nume = 0\n    \n    def __str__(self):\n        return f\"{self.nume}:{self.idpet}:{self.especie}\"\n\n\nclass Service:\n    def __init__(self, idservice:str, price:float):\n        self.idservice = idservice\n        self.price = price\n    \n    def __str__(self):\n        return f\"{self.idservice}:{self.price}\"\n    \n\nclass Cliente:\n    def __init__(self, cliente:str, nome:str):\n        self.idcliente = cliente\n        self.nome = nome\n        self.pets: list[Pet] = []\n    \n    def addpeti(self, pet:Pet):\n        for i in self.pets:\n            if i.idpet == pet.idpet:\n                print(f\"fail: animal {pet.idpet} ja existe\")\n                return\n        pet.nume = len(self.pets) + 1\n        self.pets.append(pet)\n        \n    \n    def __str__(self):\n        saida_pets = \"\"\n        for p in self.pets:\n            saida_pets += f\"[{str(p)}]\" \n        if not self.pets:\n            return f\"{self.idcliente}:{self.nome}\"\n        else:\n            return f\"{self.idcliente}: {self.nome} {saida_pets}\"\n    \n\nclass Sale:\n    def __init__(self, sale:int, cliente:str, pet:str, service:str):\n        self.idsale = sale\n        self.idcliente = cliente\n        self.idpet = pet\n        self.idservice = service\n    \n    def __str__(self):\n        return f\"{self.idsale}:{self.idcliente}:{self.idpet}:{self.idservice}\"\n    \nclass Clinica:\n    def __init__(self):\n        self.clientes: list[Cliente] = []\n        self.pets: list[Pet] = []\n        self.services: list[Service] = []\n        self.sales: list[Sale] = []\n        self.nextid = 0\n\n    def adicionarcliente(self, idcli:str, nome:str):\n        for i in self.clientes:\n            if i.idcliente == idcli:\n                print(f\"fail: cliente {idcli} ja cadastrado.\")\n                return\n        self.clientes.append(Cliente(idcli,nome))\n\n    def addpet(self, cliente:str, idpet:str, especie:str):\n        for i in self.clientes:\n            if i.idcliente == cliente:\n                i.addpeti(Pet(idpet, especie))\n                return\n        print(\"fail: cliente nao existe\")\n        return\n\n    def venda(self, cliente:str, pet:str, service:str):\n        for i in self.clientes:\n            if i.idcliente == cliente:\n                for j in i.pets:\n                    if j.idpet == pet:\n                        servico = Sale(self.nextid, cliente, pet, service)\n                        for k in self.services:\n                            if k.idservice == servico:\n                                self.sales.append(servico)\n                                self.nextid += 1\n                                return\n                        print(\"fail: servico nao existe\")\n                        return\n                print(\"fail: pet nao existe\")\n                return\n        print(\"fail: cliente nao existe\")\n        return\n\n\n    def saldo(self):\n        pass\n\n    def removercliente(self,  cliente):\n        for i in self.clientes:\n            if i.idcliente == cliente:\n                self.clientes.remove(i)\n                return\n    \n    def adicionarservico(self, idservice:str, price:float):\n        for i in self.services:\n            if i.idservice == idservice:\n                print(\"fail: servico ja existe\")\n                return\n        self.services.append(Service(idservice, price))\n    \n    def listarservico(self):\n        for i in self.services:\n            print(i)\n\n\n    def __str__(self):\n        if not self.clientes:\n            return \"\"\n        return \"\\n\".join([str(c) for c in self.clientes])\n        \n\n\ncliente = Cliente(\"\",\"\")\npet = Pet(\"\",\"\")\nservice = Service(\"\", \"\")\nsale = Sale(\"\",\"\",\"\",\"\")\nclinica = Clinica()\n\n\nwhile True:\n    a = input()\n    print(\"$\" + a)\n    b = a.split(\" \")\n\n    if b[0] == \"end\":\n        break\n\n    elif b[0] == \"addcli\":\n        nome = b[2] + \" \" + b[3]\n        clinica.adicionarcliente(b[1], nome)\n\n    elif b[0] == \"getcli\":\n        for i in clinica.clientes:\n            if i.idcliente == b[1]:\n                print(f\"{i.idcliente}:{i.nome}\")\n    \n    elif b[0] == \"show\":\n        print(clinica)\n    \n    elif b[0] == \"delcli\":\n        clinica.removercliente(b[1])\n\n    elif b[0] == \"addpet\":\n        clinica.addpet(b[1], b[2], b[3])\n\n\n    elif b[0] == \"addser\":\n        clinica.adicionarservico(b[1], float(b[2]))\n\n    elif b[0] == \"listser\":\n        clinica.listarservico()",
+            "lines": "163"
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-25_00-21-18",
+            "content": "@@ -1,62 +0,0 @@\n-from abc import ABC, abstractmethod%0Aclass Pagamento(ABC):%0A    \n",
+            "lines": "0"
+        },
+        {
+            "label": "2026-01-25_18-30-04",
+            "content": "from abc import ABC, abstractmethod\nclass Pagamento(ABC):\n    ",
+            "lines": "3"
+        }
+    ]
+}

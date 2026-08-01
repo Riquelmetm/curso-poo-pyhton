@@ -1,0 +1,24 @@
+2026-01-28 12:32:19, MOVE, v:1, k:poo@petshop, mode:PICK
+2026-01-28 12:32:19, EXEC, v:1, k:poo@petshop, mode:FULL, rate:50
+2026-01-28 12:34:39, EXEC, v:1, k:poo@petshop, mode:FULL, rate:50
+2026-01-28 12:34:42, EXEC, v:1, k:poo@petshop, mode:FULL, rate:50
+2026-01-28 15:56:49, MOVE, v:1, k:poo@petshop, mode:PICK
+2026-01-28 15:56:50, EXEC, v:1, k:poo@petshop, mode:FULL, rate:50
+2026-01-28 16:35:07, EXEC, v:1, k:poo@petshop, mode:FULL, rate:50, size:150
+2026-01-28 16:36:21, MOVE, v:1, k:poo@petshop, mode:BACK
+2026-01-28 16:38:52, MOVE, v:1, k:poo@petshop, mode:PICK
+2026-01-28 16:38:54, EXEC, v:1, k:poo@petshop, mode:FULL, rate:75, size:160
+2026-01-28 16:40:23, EXEC, v:1, k:poo@petshop, mode:FULL, rate:75
+2026-01-28 16:40:38, MOVE, v:1, k:poo@petshop, mode:BACK
+2026-01-28 20:50:59, MOVE, v:1, k:poo@petshop, mode:PICK
+2026-01-28 20:51:00, EXEC, v:1, k:poo@petshop, mode:FULL, rate:75
+2026-01-28 21:04:59, EXEC, v:1, k:poo@petshop, mode:FULL, rate:75, size:163
+2026-01-28 21:09:07, MOVE, v:1, k:poo@petshop, mode:BACK
+2026-01-28 21:10:22, MOVE, v:1, k:poo@petshop, mode:PICK
+2026-01-28 21:10:23, EXEC, v:1, k:poo@petshop, mode:FULL, rate:75, size:163
+2026-01-28 21:10:40, EXEC, v:1, k:poo@petshop, mode:FULL, rate:75
+2026-01-28 21:12:10, EXEC, v:1, k:poo@petshop, mode:FULL, rate:75
+2026-01-28 21:14:37, MOVE, v:1, k:poo@petshop, mode:BACK
+2026-01-28 21:20:32, MOVE, v:1, k:poo@petshop, mode:PICK
+2026-01-28 21:20:33, EXEC, v:1, k:poo@petshop, mode:FULL, rate:75
+2026-01-28 21:23:01, MOVE, v:1, k:poo@petshop, mode:BACK

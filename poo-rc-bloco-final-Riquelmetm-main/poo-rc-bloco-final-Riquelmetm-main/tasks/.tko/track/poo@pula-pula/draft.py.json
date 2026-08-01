@@ -1,0 +1,219 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-22_17-58-46",
+            "content": "@@ -1 +0,0 @@\n-%0A\n",
+            "lines": "0"
+        },
+        {
+            "label": "2026-01-23_16-25-36",
+            "content": "@@ -1,297 +1 @@\n-class Pessoa:%0A    def __init__(self, name, age):%0A        self.name = name%0A        self.age = age%0A%0A    def __str__ (self):%0A        return f%22name:%7Bself.name%7D, age:%7Bself.age%7D%22%0A%0Aclass Pula:%0A    def __init__(self, name, age):%0A        self.playing: list%5BPessoa %7C None%5D = %5B%5D%0A        self.age = %0A%0A        \n+%0A\n",
+            "lines": "1"
+        },
+        {
+            "label": "2026-01-23_16-47-17",
+            "content": "@@ -278,294 +278,20 @@\n elf.\n-waiting: list%5BPessoa %7C None%5D\n+age\n  = \n-%5B%5D\n %0A%0A    \n-def __str__(self):%0A        return f%22%5B%7Bself.waiting%7D =%3E %7Bself.playing%7D%5D %22%0A%0Apula = Pula()%0Ap = Pessoa()%0Awhile True:%0A    a = input()%0A    print(%22$%22 + a)%0A    b = a.split(%22 %22)%0A%0A    if b%5B0%5D == %22end%22:%0A        break%0A%0A    elif b%5B0%5D == %22show%22:%0A        print(pula)\n+    \n",
+            "lines": "14"
+        },
+        {
+            "label": "2026-01-23_17-01-27",
+            "content": "@@ -196,24 +196,35 @@\n _init__(self\n+, name, age\n ):%0A        s\n",
+            "lines": "28"
+        },
+        {
+            "label": "2026-01-23_17-01-54",
+            "content": "@@ -557,14 +557,4 @@\n ula)\n-%0A    %0A    \n",
+            "lines": "28"
+        },
+        {
+            "label": "2026-01-23_17-06-43",
+            "content": "@@ -558,21 +558,13 @@\n la)%0A\n-%0A\n     \n-elif b\n %0A    \n-%0A\n",
+            "lines": "30"
+        },
+        {
+            "label": "2026-01-23_17-08-35",
+            "content": "@@ -38,21 +38,13 @@\n name\n-:str\n , age\n-:int\n ):%0A \n@@ -301,91 +301,8 @@\n  %5B%5D%0A\n-    %0A    def adicionar(self, p:Pessoa%7CNone):%0A        self.waiting.append(p)%0A%0A    %0A%0A\n %0A   \n@@ -405,12 +405,8 @@\n soa(\n-%22%22,0\n )%0Awh\n@@ -555,16 +555,16 @@\n (pula)%0A%0A\n+\n     elif\n@@ -569,85 +569,8 @@\n if b\n-%5B0%5D == %22arrive%22:%0A        p = Pessoa(b%5B1%5D, b%5B2%5D)%0A        pula.adicionar(p)%0A%0A%0A%0A\n %0A   \n",
+            "lines": "31"
+        },
+        {
+            "label": "2026-01-23_17-14-47",
+            "content": "@@ -424,164 +424,49 @@\n     \n-ppula = %5B%5D%0A        for i in self.waiting:%0A            pfila = %5Bi%5D%0A        for i in self.playing:%0A            ppula = %5Bi%5D%0A        return f%22%5B%7Bpfila%7D =%3E %7Bppula\n+return f%22%5B%7Bself.waiting%7D =%3E %7Bself.playing\n %7D%5D %22\n",
+            "lines": "43"
+        },
+        {
+            "label": "2026-01-23_19-16-16",
+            "content": "@@ -480,29 +480,24 @@\n   pfila = %5Bi\n-.name\n %5D%0A        fo\n@@ -539,21 +539,16 @@\n ula = %5Bi\n-.name\n %5D%0A      \n",
+            "lines": "48"
+        },
+        {
+            "label": "2026-01-23_19-17-07",
+            "content": "@@ -435,27 +435,8 @@\n  %5B%5D%0A\n-        pfila = %5B%5D%0A\n     \n",
+            "lines": "48"
+        },
+        {
+            "label": "2026-01-23_19-17-44",
+            "content": "@@ -416,68 +416,201 @@\n f):%0A\n-%0A        return f%22%5B%7Bself.waiting.name%7D =%3E %7Bself.playing.name\n+        ppula = %5B%5D%0A        pfila = %5B%5D%0A        for i in self.waiting:%0A            pfila = %5Bi.name%5D%0A        for i in self.playing:%0A            ppula = %5Bi.name%5D%0A        return f%22%5B%7Bpfila%7D =%3E %7Bppula\n %7D%5D %22\n",
+            "lines": "49"
+        },
+        {
+            "label": "2026-01-23_19-18-32",
+            "content": "@@ -412,24 +412,25 @@\n (self):%0A\n+%0A\n         \n nomefila\n@@ -425,241 +425,62 @@\n     \n-nomefila = %5B%22%22 if p is None else f%22%7Bp.name%7D:%7Bp.age%7D%22 for p in self.waiting%5D%0A        nomeplaying = %5B%22%22 if p is None else f%22%7Bp.name%7D:%7Bp.age%7D%22 for p in self.playing%5D%0A        return f%22%5B%7B', '.join(nomefila)%7D%5D =%3E %5B%7B', '.join(nomeplaying)%7D%5D\n+return f%22%5B%7Bself.waiting.name%7D =%3E %7Bself.playing.name%7D%5D \n %22%0A%0Ap\n@@ -688,16 +688,16 @@\n rrive%22:%0A\n+\n         \n@@ -723,44 +723,8 @@\n 2%5D)%0A\n-        p = Pessoa(b%5B1%5D, int(b%5B2%5D))%0A\n     \n",
+            "lines": "44"
+        },
+        {
+            "label": "2026-01-23_19-22-51",
+            "content": "@@ -897,16 +897,52 @@\n , b%5B2%5D)%0A\n+        p = Pessoa(b%5B1%5D, int(b%5B2%5D))%0A\n         \n",
+            "lines": "46"
+        },
+        {
+            "label": "2026-01-23_19-23-05",
+            "content": "@@ -386,160 +386,13 @@\n p)%0A%0A\n-    def ordenar(self):%0A        # Ordena por nome. Para ordenar por idade, use: key=lambda p: p.age%0A        self.waiting.sort(key=lambda p: p.name)%0A\n     %0A\n+\n %0A%0A  \n@@ -587,59 +587,8 @@\n ng%5D%0A\n-        nomefila.sort()%0A        nomeplaying.sort()%0A\n     \n@@ -910,108 +910,23 @@\n    p\n- = Pessoa(b%5B1%5D, int(b%5B2%5D))%0A        pula.adicionar(p)%0A%0A    elif b%5B0%5D == %22sort%22:%0A        pula.ordenar(\n+ula.adicionar(p\n )%0A%0A%0A\n",
+            "lines": "45"
+        },
+        {
+            "label": "2026-01-23_19-26-28",
+            "content": "@@ -386,19 +386,166 @@\n p)%0A%0A    \n+def ordenar(self):%0A        # Ordena por nome. Para ordenar por idade, use: key=lambda p: p.age%0A        self.waiting.sort(key=lambda p: p.name)%0A    %0A\n %0A%0A\n-%0A\n     def \n@@ -726,24 +726,75 @@\n lf.playing%5D%0A\n+        nomefila.sort()%0A        nomeplaying.sort()%0A\n         retu\n@@ -1108,23 +1108,108 @@\n    p\n-ula.adicionar(p\n+ = Pessoa(b%5B1%5D, int(b%5B2%5D))%0A        pula.adicionar(p)%0A%0A    elif b%5B0%5D == %22sort%22:%0A        pula.ordenar(\n )%0A%0A%0A\n",
+            "lines": "54"
+        },
+        {
+            "label": "2026-01-23_19-27-03",
+            "content": "@@ -385,54 +385,13 @@\n (p)%0A\n+%0A\n     \n-    self.waiting.sort(key=lambda x: x.age)\n %0A%0A%0A \n",
+            "lines": "45"
+        },
+        {
+            "label": "2026-01-23_19-28-03",
+            "content": "@@ -432,99 +432,8 @@\n ge)%0A\n-    %0A    def adicionarpula(self):%0A        self.playing.append(self.waiting.pop(0))%0A       %0A\n %0A%0A  \n@@ -968,40 +968,8 @@\n (p)%0A\n-    %0A    elif b%5B0%5D == %22enter%22:%0A%0A\n %0A%0A%0A%0A\n",
+            "lines": "44"
+        },
+        {
+            "label": "2026-01-23_19-38-13",
+            "content": "@@ -1090,36 +1090,8 @@\n r%22:%0A\n-        pula.adicionarpula()\n %0A%0A%0A%0A\n",
+            "lines": "51"
+        },
+        {
+            "label": "2026-01-23_19-38-47",
+            "content": "@@ -377,24 +377,71 @@\n g.append(p)%0A\n+        self.waiting.sort(key=lambda x: x.age)%0A\n     %0A    def\n@@ -719,50 +719,8 @@\n ng%5D%0A\n-        nome.fila.sort(k=lambda x: x.age)%0A\n     \n",
+            "lines": "51"
+        },
+        {
+            "label": "2026-01-23_19-40-12",
+            "content": "@@ -676,24 +676,25 @@\n         nome\n+.\n fila.sort(k=\n",
+            "lines": "51"
+        },
+        {
+            "label": "2026-01-23_19-40-22",
+            "content": "@@ -690,16 +690,18 @@\n la.sort(\n+k=\n lambda x\n",
+            "lines": "51"
+        },
+        {
+            "label": "2026-01-23_19-40-30",
+            "content": "@@ -694,12 +694,8 @@\n ort(\n-key=\n lamb\n",
+            "lines": "51"
+        },
+        {
+            "label": "2026-01-23_19-41-03",
+            "content": "@@ -385,60 +385,13 @@\n (p)%0A\n-        self.waiting.sort(key=lambda x: x.age)%0A\n     %0A\n+\n     \n@@ -664,24 +664,67 @@\n lf.playing%5D%0A\n+        nomefila.sort(key=lambda x: x.age)%0A\n         retu\n@@ -1023,18 +1023,13 @@\n 1%5D, \n-int(\n b%5B2%5D)\n-)\n %0A   \n",
+            "lines": "51"
+        },
+        {
+            "label": "2026-01-23_19-46-02",
+            "content": "@@ -511,10 +511,9 @@\n pop(\n--1\n+0\n ))%0A \n",
+            "lines": "51"
+        },
+        {
+            "label": "2026-01-23_19-47-37",
+            "content": "@@ -516,55 +516,8 @@\n 1))%0A\n-        self.playing.sort(key=lambda x: x.age)%0A\n     \n",
+            "lines": "51"
+        },
+        {
+            "label": "2026-01-23_19-47-57",
+            "content": "@@ -563,62 +563,8 @@\n ge)%0A\n-    %0A    def sair(self):%0A        self.playing.pop(-1)%0A\n     \n@@ -1173,53 +1173,9 @@\n ()%0A%0A\n-    elif b%5B0%5D == %22leave%22:%0A        pula.sair()\n+%0A\n %0A%0A  \n",
+            "lines": "52"
+        },
+        {
+            "label": "2026-01-23_19-48-46",
+            "content": "@@ -609,17 +609,18 @@\n ing.pop(\n-0\n+-1\n )%0A      \n",
+            "lines": "55"
+        },
+        {
+            "label": "2026-01-23_19-49-30",
+            "content": "@@ -820,90 +820,8 @@\n ng%5D%0A\n-        inverterfila = nomefila%5B::-1%5D%0A        inverterplaying = nomeplaying%5B::-1%5D%0A\n     \n@@ -841,32 +841,28 @@\n %5B%7B', '.join(\n-inverter\n+nome\n fila)%7D%5D =%3E %5B\n@@ -876,20 +876,19 @@\n oin(\n-inverterfila\n+nomeplaying\n )%7D%5D%22\n",
+            "lines": "55"
+        },
+        {
+            "label": "2026-01-23_19-55-34",
+            "content": "@@ -966,23 +966,20 @@\n inverter\n-playing\n+fila\n )%7D%5D%22%0A%0Apu\n",
+            "lines": "57"
+        },
+        {
+            "label": "2026-01-23_19-56-06",
+            "content": "@@ -377,24 +377,71 @@\n g.append(p)%0A\n+        self.waiting.sort(key=lambda x: x.age)%0A\n     %0A    def\n@@ -512,16 +512,63 @@\n op(-1))%0A\n+        self.playing.sort(key=lambda x: x.age)%0A\n     %0A   \n",
+            "lines": "57"
+        },
+        {
+            "label": "2026-01-23_19-59-12",
+            "content": "@@ -460,17 +460,18 @@\n ing.pop(\n-0\n+-1\n ))%0A    %0A\n",
+            "lines": "55"
+        },
+        {
+            "label": "2026-01-23_19-59-27",
+            "content": "@@ -493,53 +493,8 @@\n f):%0A\n-        self.waiting.append(self.playing%5B0%5D)%0A\n     \n",
+            "lines": "55"
+        },
+        {
+            "label": "2026-01-23_20-01-43",
+            "content": "@@ -570,68 +570,11 @@\n     \n-%0A\n    \n- def remover(self,x:str):%0A        self.waiting.remove(x)\n %0A%0A%0A \n",
+            "lines": "56"
+        },
+        {
+            "label": "2026-01-23_20-03-35",
+            "content": "@@ -1369,66 +1369,8 @@\n r()%0A\n-    %0A    elif b%5B0%5D == %22remove%22:%0A        pula.remover(b%5B1%5D)\n %0A   \n",
+            "lines": "58"
+        },
+        {
+            "label": "2026-01-23_20-04-14",
+            "content": "@@ -608,120 +608,30 @@\n     \n-for i in self.waiting:%0A            if i.name == x:%0A                self.waiting.remove(i)%0A                return\n+self.waiting.remove(x)\n %0A%0A%0A \n",
+            "lines": "60"
+        },
+        {
+            "label": "2026-01-23_20-06-07",
+            "content": "@@ -309,60 +309,8 @@\n  %5B%5D%0A\n-        self.pessoas = %5Bself.playing, self.waiting%5D%0A\n     \n@@ -618,23 +618,23 @@\n in self.\n-pessoas\n+waiting\n :%0A      \n@@ -680,15 +680,15 @@\n elf.\n-pessoas\n+waiting\n .rem\n",
+            "lines": "63"
+        },
+        {
+            "label": "2026-01-23_20-07-11",
+            "content": "@@ -301,24 +301,76 @@\n  None%5D = %5B%5D%0A\n+        self.pessoas = %5Bself.playing, self.waiting%5D%0A\n     %0A    def\n@@ -670,23 +670,23 @@\n in self.\n-waiting\n+pessoas\n :%0A      \n@@ -732,186 +732,23 @@\n elf.\n-waiting.remove(i)%0A                return%0A            else:%0A                for k in self.playing:%0A                    if k.name == x:%0A                        self.playing\n+pessoas\n .remove(\n k)%0A \n@@ -747,19 +747,11 @@\n ove(\n-k\n+i\n )%0A\n-        \n     \n",
+            "lines": "64"
+        },
+        {
+            "label": "2026-01-23_20-08-57",
+            "content": "@@ -717,16 +717,42 @@\n  return%0A\n+            else:%0A        \n         \n@@ -786,16 +786,24 @@\n         \n+        \n if k.nam\n@@ -818,32 +818,40 @@\n                 \n+    \n+    \n self.playing.rem\n@@ -857,16 +857,24 @@\n move(k)%0A\n+        \n         \n",
+            "lines": "68"
+        },
+        {
+            "label": "2026-01-23_20-10-21",
+            "content": "@@ -493,42 +493,8 @@\n f):%0A\n-        menino = self.playing%5B0%5D%0A%0A\n     \n@@ -521,14 +521,23 @@\n end(\n-menino\n+self.playing%5B0%5D\n )%0A  \n",
+            "lines": "67"
+        },
+        {
+            "label": "2026-01-23_20-11-28",
+            "content": "@@ -501,14 +501,16 @@\n     \n-if not\n+menino =\n  sel\n@@ -522,28 +522,12 @@\n ying\n-:%0A            return\n+%5B0%5D%0A\n %0A   \n@@ -551,31 +551,22 @@\n .append(\n-self.playing%5B0%5D\n+menino\n )%0A      \n@@ -587,31 +587,16 @@\n .pop(0)%0A\n-        return%0A\n     %0A   \n@@ -867,51 +867,8 @@\n urn%0A\n-        return f%22%7Bx%7D nao esta no pula-pula%22\n %0A%0A  \n",
+            "lines": "69"
+        },
+        {
+            "label": "2026-01-23_20-21-16",
+            "content": "@@ -909,22 +909,23 @@\n         \n-print(\n+return \n f%22%7Bx%7D na\n@@ -944,32 +944,16 @@\n la-pula%22\n-)%0A        return\n %0A%0A    de\n",
+            "lines": "70"
+        },
+        {
+            "label": "2026-01-23_20-22-05",
+            "content": "@@ -921,14 +921,8 @@\n t(f%22\n-fail: \n %7Bx%7D \n",
+            "lines": "71"
+        },
+        {
+            "label": "2026-01-23_20-22-19",
+            "content": "class Pessoa:\n    def __init__(self, name:str, age:int):\n        self.name = name\n        self.age = age\n\n    def __str__ (self):\n        return f\"name:{self.name}, age:{self.age}\"\n\nclass Pula:\n    def __init__(self):\n        self.playing: list[Pessoa | None] = []\n        self.waiting: list[Pessoa | None] = []\n    \n    def adicionar(self, p:Pessoa|None):\n        self.waiting.append(p)\n    \n    def adicionarpula(self):\n        self.playing.append(self.waiting.pop(0))\n    \n    def sair(self):\n        if not self.playing:\n            return\n        self.waiting.append(self.playing[0])\n        self.playing.pop(0)\n        return\n    \n    def remover(self,x:str):\n        for i in self.waiting:\n            if i.name == x:\n                self.waiting.remove(i)\n                return\n        for k in self.playing:\n            if k.name == x:\n                self.playing.remove(k)\n                return\n        print(f\"fail: {x} nao esta no pula-pula\")\n        return\n\n    def __str__(self):\n        nomefila = [\"\" if p is None else f\"{p.name}:{p.age}\" for p in self.waiting]\n        nomeplaying = [\"\" if p is None else f\"{p.name}:{p.age}\" for p in self.playing]\n        inverterfila = nomefila[::-1]\n        inverterplaying = nomeplaying[::-1]\n        return f\"[{', '.join(inverterfila)}] => [{', '.join(inverterplaying)}]\"\n\npula = Pula()\np = Pessoa(\"\",0)\nwhile True:\n    a = input()\n    print(\"$\" + a)\n    b = a.split(\" \")\n\n    if b[0] == \"end\":\n        break\n\n    elif b[0] == \"show\":\n        print(pula)\n\n    elif b[0] == \"arrive\":\n        p = Pessoa(b[1], int(b[2]))\n        pula.adicionar(p)\n    \n    elif b[0] == \"enter\":\n        pula.adicionarpula()\n\n    elif b[0] == \"leave\":\n        pula.sair()\n    \n    elif b[0] == \"remove\":\n        pula.remover(b[1])\n    \n",
+            "lines": "71"
+        }
+    ]
+}

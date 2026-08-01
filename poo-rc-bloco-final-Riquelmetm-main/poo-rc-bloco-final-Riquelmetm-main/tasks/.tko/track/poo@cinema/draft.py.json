@@ -1,0 +1,174 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-23_15-37-38",
+            "content": "@@ -1,477 +0,0 @@\n-class clinte:%0A    def __init__(self, id:str, fone:int):%0A        self.id = id%0A        self.fone = fone%0A%0A    def __str__(self):%0A        return f%22%7Bself.id%7D:%7Bself.fone%7D%22%0A%0Aclass sala:%0A    def __init__(self):%0A        self.seats: list%5Bclinte %7C None%5D = %5B%5D%0A    %0A    def __str__(self):%0A        return f%22%7Bself.seats%7D%22%0A    %0A%0Asal = sala()%0A %0Awhile True:%0A    a = input()%0A    print(%22$%22 + a)%0A    b = a.split(%22 %22)%0A%0A    if b%5B0%5D == %22end%22:%0A        break%0A%0A    elif b%5B0%5D == %22show%22:%0A        print(sal)\n",
+            "lines": "0"
+        },
+        {
+            "label": "2026-01-23_21-02-23",
+            "content": "@@ -286,17 +286,16 @@\n eturn f%22\n-%5B\n %7Bself.se\n@@ -298,17 +298,16 @@\n f.seats%7D\n-%5D\n %22%0A    %0A%0A\n",
+            "lines": "28"
+        },
+        {
+            "label": "2026-01-23_21-02-38",
+            "content": "@@ -197,19 +197,8 @@\n self\n-, seats:int\n ):%0A \n@@ -243,26 +243,10 @@\n  = %5B\n-None%5D * seats%0A    \n+%5D%0A\n     \n@@ -281,109 +281,29 @@\n     \n-assento = %5B%22-%22 if i is None else f%22%7Bi.nome%7D:%7Bi.fone%7D%22 for i in self.seats%5D%0A        return f%22%5B%7Bassento\n+return f%22%5B%7Bself.seats\n %7D%5D%22%0A\n",
+            "lines": "28"
+        },
+        {
+            "label": "2026-01-23_21-08-13",
+            "content": "@@ -430,9 +430,8 @@\n ala(\n-5\n )%0A %0A\n",
+            "lines": "29"
+        },
+        {
+            "label": "2026-01-23_21-08-24",
+            "content": "@@ -402,25 +402,15 @@\n f%22%5B%7B\n-%22 %22.join(\n assento\n-)\n %7D%5D%22%0A\n",
+            "lines": "29"
+        },
+        {
+            "label": "2026-01-23_21-09-14",
+            "content": "@@ -551,73 +551,8 @@\n ak%0A%0A\n-    elif b%5B0%5D == %22init%22:%0A        sal = sala(int(b%5B1%5D))%0A        %0A%0A\n     \n",
+            "lines": "29"
+        },
+        {
+            "label": "2026-01-23_21-10-38",
+            "content": "@@ -425,16 +425,30 @@\n %22%0A    %0A%0A\n+sal = sala(5)%0A\n  %0Awhile \n",
+            "lines": "33"
+        },
+        {
+            "label": "2026-01-23_21-10-54",
+            "content": "@@ -425,16 +425,17 @@\n %22%0A    %0A%0A\n+ \n %0Awhile T\n",
+            "lines": "32"
+        },
+        {
+            "label": "2026-01-23_21-11-08",
+            "content": "@@ -429,22 +429,8 @@\n   %0A%0A\n-sal = sala(0)%0A\n %0Awhi\n",
+            "lines": "32"
+        },
+        {
+            "label": "2026-01-23_21-12-04",
+            "content": "@@ -1,18 +1,17 @@\n class \n-C\n+c\n li\n-e\n nte:%0A   \n@@ -232,20 +232,19 @@\n s: list%5B\n-C\n+c\n li\n-e\n nte %7C No\n@@ -428,161 +428,20 @@\n    %0A\n-    def reserva(self, cliente:Cliente, assento:int):%0A        self.seats%5Bassento%5D = cliente%0A        return %0A    %0A    %0A%0Asal = sala(0)%0Acliente = Cliente(%22%22,\n+%0Asal = sala(\n 0)%0A%0A\n@@ -658,120 +658,4 @@\n sal)\n-%0A    %0A    elif b%5B0%5D == %22reserve%22:%0A        cliente = Cliente(b%5B1%5D, int(b%5B2%5D))%0A        sal.reserva(cliente, int(b%5B3%5D))\n",
+            "lines": "33"
+        },
+        {
+            "label": "2026-01-23_21-24-55",
+            "content": "@@ -344,18 +344,20 @@\n se f%22%7Bi.\n-id\n+nome\n %7D:%7Bi.fon\n",
+            "lines": "43"
+        },
+        {
+            "label": "2026-01-23_21-25-11",
+            "content": "@@ -481,103 +481,8 @@\n t):%0A\n-        if self.seats%5Bassento%5D is not None:%0A            print(%22fail: cadeira ja esta ocupada%22)%0A\n     \n",
+            "lines": "43"
+        },
+        {
+            "label": "2026-01-23_21-26-39",
+            "content": "@@ -576,27 +576,8 @@\n a%22)%0A\n-            return%0A\n     \n",
+            "lines": "45"
+        },
+        {
+            "label": "2026-01-23_21-26-52",
+            "content": "@@ -481,112 +481,8 @@\n t):%0A\n-        if cliente in self.seats:%0A            print(%22fail: cliente ja esta na sala%22)%0A            return%0A\n     \n",
+            "lines": "46"
+        },
+        {
+            "label": "2026-01-23_21-28-03",
+            "content": "@@ -589,18 +589,16 @@\n         \n-el\n if self.\n",
+            "lines": "49"
+        },
+        {
+            "label": "2026-01-23_21-28-27",
+            "content": "@@ -495,19 +495,16 @@\n  cliente\n-.id\n  in self\n",
+            "lines": "49"
+        },
+        {
+            "label": "2026-01-23_21-28-55",
+            "content": "@@ -95,21 +95,16 @@\n e = fone\n-%0A    \n %0A%0A    de\n",
+            "lines": "49"
+        },
+        {
+            "label": "2026-01-23_21-29-49",
+            "content": "@@ -96,16 +96,20 @@\n  = fone%0A\n+    \n %0A%0A    de\n@@ -585,33 +585,24 @@\n      return%0A\n-        %0A\n         elif\n@@ -705,25 +705,16 @@\n  return%0A\n-        %0A\n         \n",
+            "lines": "50"
+        },
+        {
+            "label": "2026-01-23_21-30-32",
+            "content": "@@ -101,55 +101,8 @@\n ne%0A%0A\n-    def retornar(self):%0A        return self.id%0A\n %0A   \n@@ -501,18 +501,10 @@\n nte.\n-retornar()\n+id\n  in \n",
+            "lines": "52"
+        },
+        {
+            "label": "2026-01-23_21-31-42",
+            "content": "@@ -568,19 +568,16 @@\n lf.seats\n-.id\n :%0A      \n@@ -633,360 +633,38 @@\n     \n-for pessoa in self.seats:%0A            if pessoa is not None and pessoa.id == cliente.id:%0A                print(%22fail: cliente ja esta no cinema%22)%0A                return%0A%0A        if assento %3C 0 or assento %3E= len(self.seats):%0A            print(%22fail: cadeira nao existe%22)%0A            return%0A        %0A        elif self.seats%5Bassento%5D is not None:%0A        \n+    return%0A        %0A        el\n if s\n",
+            "lines": "54"
+        },
+        {
+            "label": "2026-01-23_21-35-03",
+            "content": "@@ -537,50 +537,180 @@\n     \n-for i in self.seats:%0A            if i.nome\n+if cliente.retornar() in self.seats.id:%0A            print(%22fail: cliente ja esta na sala%22)%0A        for pessoa in self.seats:%0A            if pessoa is not None and pessoa.id\n  == \n@@ -721,12 +721,10 @@\n nte.\n-nome\n+id\n :%0A  \n@@ -771,48 +771,216 @@\n ta n\n-a sala%22)%0A                return%0A        \n+o cinema%22)%0A                return%0A%0A        if assento %3C 0 or assento %3E= len(self.seats):%0A            print(%22fail: cadeira nao existe%22)%0A            return%0A        %0A        elif self.seats%5Bassento%5D is not None:\n %0A   \n",
+            "lines": "62"
+        },
+        {
+            "label": "2026-01-23_21-38-04",
+            "content": "@@ -571,18 +571,20 @@\n    if i.\n-id\n+nome\n  == clie\n@@ -587,18 +587,20 @@\n cliente.\n-id\n+nome\n :%0A      \n",
+            "lines": "55"
+        },
+        {
+            "label": "2026-01-23_21-38-18",
+            "content": "@@ -571,26 +571,18 @@\n    if i.\n-retornar()\n+id\n  == clie\n@@ -589,18 +589,10 @@\n nte.\n-retornar()\n+id\n :%0A  \n",
+            "lines": "55"
+        },
+        {
+            "label": "2026-01-23_21-38-38",
+            "content": "@@ -571,18 +571,26 @@\n    if i.\n-id\n+retornar()\n  == clie\n@@ -593,18 +593,26 @@\n cliente.\n-id\n+retornar()\n :%0A      \n",
+            "lines": "55"
+        },
+        {
+            "label": "2026-01-23_21-51-52",
+            "content": "@@ -573,23 +573,23 @@\n  if \n-cliente.id == i\n+i.id == cliente\n .id:\n",
+            "lines": "55"
+        },
+        {
+            "label": "2026-01-23_21-52-54",
+            "content": "@@ -521,24 +521,166 @@\n sento:int):%0A\n+        for i in self.seats:%0A            if cliente.id == i.id:%0A                print(%22fail: cliente ja esta na sala%22)%0A                return%0A\n         %0A   \n@@ -668,32 +668,32 @@\n return%0A        %0A\n-\n         if self.\n@@ -856,278 +856,8 @@\n urn \n-%0A%0A    def cancelar(self, id_cliente: str):%0A        for i in range(len(self.seats)):%0A            if self.seats%5Bi%5D is not None and self.seats%5Bi%5D.id == id_cliente:%0A                self.seats%5Bi%5D = None%0A                return%0A        print(%22fail: cliente nao esta no cinema%22)\n %0A   \n@@ -1190,24 +1190,24 @@\n  int(b%5B2%5D))%0A\n+\n         sal.\n@@ -1237,59 +1237,4 @@\n 3%5D))\n-%0A%0A    elif b%5B0%5D == %22cancel%22:%0A        sal.cancelar(b%5B1%5D)\n",
+            "lines": "55"
+        },
+        {
+            "label": "2026-01-23_21-53-59",
+            "content": "@@ -525,16 +525,24 @@\n o:int):%0A\n+        \n %0A       \n@@ -542,24 +542,18 @@\n         \n-for i in\n+if\n  self.se\n@@ -559,84 +559,138 @@\n eats\n-:%0A            if i is None:%0A                continue%0A            elif i.id =\n+%5Bassento%5D is not None:%0A            print(%22fail: cadeira ja esta ocupada%22)%0A            return%0A        %0A        self.seats%5Bassento%5D \n = cl\n@@ -698,12 +698,8 @@\n ente\n-.id:\n %0A   \n@@ -707,77 +707,98 @@\n     \n-        print(%22fail: cliente ja esta na sala%22)%0A                return\n+return %0A%0A    def cancelar(self, id_cliente: str):%0A        for i in range(len(self.seats)):\n %0A   \n@@ -798,33 +798,28 @@\n )):%0A        \n-%0A   \n     \n- \n if self.seat\n@@ -812,39 +812,33 @@\n   if self.seats%5B\n-assento\n+i\n %5D is not None:%0A \n@@ -826,32 +826,67 @@\n s%5Bi%5D is not None\n+ and self.seats%5Bi%5D.id == id_cliente\n :%0A            pr\n@@ -887,46 +887,32 @@\n     \n-print(%22fail: cadeira ja esta ocupada%22)\n+    self.seats%5Bi%5D = None\n %0A   \n@@ -912,32 +912,36 @@\n one%0A            \n+    \n return%0A        %0A\n@@ -943,62 +943,49 @@\n     \n-%0A        self.seats%5Bassento%5D = cliente%0A        return \n+print(%22fail: cliente nao esta no cinema%22)\n %0A   \n@@ -1358,12 +1358,66 @@\n  int(b%5B3%5D))%0A\n+%0A    elif b%5B0%5D == %22cancel%22:%0A        sal.cancelar(b%5B1%5D)\n",
+            "lines": "61"
+        },
+        {
+            "label": "2026-01-23_21-55-05",
+            "content": "@@ -693,15 +693,13 @@\n ta n\n-o cinem\n+a sal\n a%22)%0A\n",
+            "lines": "58"
+        },
+        {
+            "label": "2026-01-23_21-55-14",
+            "content": "@@ -529,133 +529,8 @@\n t):%0A\n-        quant = len(self.seats)%0A        if assento %3E quant:%0A            print(%22fail: assento invalido%22)%0A            return %0A%0A\n %0A   \n",
+            "lines": "58"
+        },
+        {
+            "label": "2026-01-23_21-56-23",
+            "content": "@@ -614,26 +614,24 @@\n il: \n-cadeira nao existe\n+assento invalido\n %22)%0A \n",
+            "lines": "63"
+        },
+        {
+            "label": "2026-01-23_21-56-33",
+            "content": "@@ -1045,238 +1045,8 @@\n    %0A\n-    def cancel(self, indice:str):%0A        for i in self.seats:%0A            if i is None:%0A                continue%0A            elif i.id == indice:%0A                self.seats%5Bself.seats.index(i)%5D = None%0A                return%0A    %0A\n     \n@@ -1421,37 +1421,4 @@\n %5D))%0A\n-    %0A    elif b%5B0%5D == %22cancel%22:%0A%0A\n",
+            "lines": "63"
+        },
+        {
+            "label": "2026-01-23_22-03-20",
+            "content": "@@ -1682,31 +1682,6 @@\n el%22:\n-%0A        sal.cancel(b%5B1%5D)\n %0A%0A\n",
+            "lines": "74"
+        },
+        {
+            "label": "2026-01-23_22-03-51",
+            "content": "@@ -1270,108 +1270,8 @@\n urn%0A\n-            %0A        else:%0A            print(%22fail: cliente nao esta no cinema%22)%0A            return%0A\n     \n",
+            "lines": "75"
+        },
+        {
+            "label": "2026-01-23_22-09-23",
+            "content": "class Cliente:\n    def __init__(self, id:str, fone:int):\n        self.id = id\n        self.fone = fone\n\n    def retornar(self):\n        return self.id\n\n    def __str__(self):\n        return f\"{self.id}:{self.fone}\"\n\nclass sala:\n    def __init__(self, seats:int):\n        self.seats: list[Cliente | None] = [None] * seats\n        \n    def __str__(self):\n        assento = [\"-\" if i is None else f\"{i.id}:{i.fone}\" for i in self.seats]\n        return f\"[{\" \".join(assento)}]\"\n    \n    def reserva(self, cliente:Cliente, assento:int):\n        quant = len(self.seats)\n        if assento > quant:\n            print(\"fail: cadeira nao existe\")\n            return \n\n\n        for i in self.seats:\n            if i is None:\n                continue\n            elif i.id == cliente.id:\n                print(\"fail: cliente ja esta no cinema\")\n                return\n        \n        if self.seats[assento] is not None:\n            print(\"fail: cadeira ja esta ocupada\")\n            return\n        \n        self.seats[assento] = cliente\n        return \n    \n    def cancel(self, indice:str):\n        for i in self.seats:\n            if i is None:\n                continue\n            elif i.id == indice:\n                self.seats[self.seats.index(i)] = None\n                return\n            \n        else:\n            print(\"fail: cliente nao esta no cinema\")\n            return\n    \n    \n\nsal = sala(0)\ncliente = Cliente(\"\",0)\n\nwhile True:\n    a = input()\n    print(\"$\" + a)\n    b = a.split(\" \")\n\n    if b[0] == \"end\":\n        break\n\n    elif b[0] == \"init\":\n        sal = sala(int(b[1]))\n        \n\n    elif b[0] == \"show\":\n        print(sal)\n    \n    elif b[0] == \"reserve\":\n        cliente = Cliente(b[1], int(b[2]))\n        sal.reserva(cliente, int(b[3]))\n    \n    elif b[0] == \"cancel\":\n        sal.cancel(b[1])\n\n",
+            "lines": "79"
+        }
+    ]
+}

@@ -1,0 +1,269 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-23_15-37-50",
+            "content": "@@ -1,115 +0,0 @@\n-class Slot:%0A    def __init__(self):%0A        self.nome = %22%22%0A        self.preco:float = 0%0A        self.quantidade = 0\n",
+            "lines": "0"
+        },
+        {
+            "label": "2026-01-23_22-59-20",
+            "content": "@@ -30,47 +30,8 @@\n self\n-, nome:str, preco:float, quantidade:int\n ):%0A \n@@ -49,20 +49,18 @@\n .nome = \n-nome\n+%22%22\n %0A       \n@@ -83,612 +83,33 @@\n t = \n-preco%0A        self.quantidade:int = quantidade%0A    %0A    def __str__(self):%0A        return f%22%7Bself.nome%7D : %7Bself.quantidade%7D U : %7Bself.preco%7D RS%22%0A%0Aclass Maquina:%0A    def __init__(self):%0A        self.slots: list%5BSlot%5D = %5B%5D%0A        self.profit = 0%0A        self.cash = 0%0A        self.capacity = 0%0A    %0Amaquina = Maquina()%0Awhile True:%0A    a = input()%0A    print(%22$%22 + a)%0A    b = a.split()%0A    %0A    if b%5B0%5D == %22end%22:%0A        break%0A    %0A    elif b%5B0%5D == %22show%22:%0A        print(maquina)%0A    %0A    elif b%5B0%5D == %22init%22:%0A        slot = Slot(b%5B1%5D, float(b%5B2%5D), int(b%5B3%5D))%0A        maquina.slots.append(slot)%0A        %0A    %0A%0A%0A\n+0%0A        self.quantidade = 0\n",
+            "lines": "5"
+        },
+        {
+            "label": "2026-01-23_23-27-50",
+            "content": "@@ -422,85 +422,8 @@\n    %0A\n-    def adicionarslot(self, slot:Slot):%0A        self.slots.append(slot)%0A    %0A\n maqu\n@@ -697,33 +697,27 @@\n ina.\n-adicionarslot\n+slots.append\n (slot)%0A\n-    %0A\n     \n",
+            "lines": "35"
+        },
+        {
+            "label": "2026-01-23_23-29-22",
+            "content": "@@ -582,11 +582,8 @@\n lit(\n-%22 %22\n )%0A  \n",
+            "lines": "39"
+        },
+        {
+            "label": "2026-01-23_23-29-36",
+            "content": "@@ -499,86 +499,8 @@\n    %0A\n-    def __str__(self):%0A        for i in self.slots:%0A            print(i)%0A    %0A\n maqu\n",
+            "lines": "39"
+        },
+        {
+            "label": "2026-01-23_23-31-19",
+            "content": "@@ -797,102 +797,48 @@\n     \n-preco = f\n+slot = S\n lo\n-a\n t(b%5B\n-2%5D)%0A        quantidade = in\n+1%5D, floa\n t(b%5B\n-3%5D)%0A        slot = Slot(b%5B1%5D, preco, quantidade\n+2%5D), int(b%5B3%5D)\n )%0A  \n",
+            "lines": "43"
+        },
+        {
+            "label": "2026-01-23_23-32-45",
+            "content": "@@ -73,34 +73,32 @@\n ):%0A        self.\n-__\n nome = nome%0A    \n@@ -102,26 +102,24 @@\n        self.\n-__\n preco:float \n@@ -131,34 +131,32 @@\n co%0A        self.\n-__\n quantidade:int =\n@@ -176,412 +176,8 @@\n    %0A\n-    def getnome(self):%0A        return self.__nome%0A    %0A    def getpreco(self):%0A        return self.__preco%0A    %0A    def getquantidade(self):%0A        return self.__quantidade%0A    %0A    def setnome(self, nome:str):%0A        self.__nome = nome%0A    %0A    def setpreco(self, preco:float):%0A        self.__preco = preco%0A    %0A    def setquantidade(self, quantidade:int):%0A        self.__quantidade = quantidade%0A    %0A\n     \n@@ -222,17 +222,12 @@\n elf.\n-get\n nome\n-()\n %7D : \n@@ -232,19 +232,16 @@\n : %7Bself.\n-get\n quantida\n@@ -242,18 +242,16 @@\n antidade\n-()\n %7D U : %7Bs\n@@ -258,18 +258,13 @@\n elf.\n-get\n preco\n-()\n %7D RS\n@@ -306,20 +306,8 @@\n self\n-, capaci:int\n ):%0A \n@@ -411,22 +411,17 @@\n acity = \n-capaci\n+0\n %0A    %0A  \n@@ -797,52 +797,144 @@\n     \n-maquina = Maquina(\n+preco = float(b%5B2%5D)%0A        quantidade = \n int(b%5B\n-1\n+3\n %5D)\n-)\n %0A    \n-%0A%0A        %0A\n+    slot = Slot(b%5B1%5D, preco, quantidade)%0A        maquina.adicionarslot(slot)%0A    \n %0A   \n",
+            "lines": "45"
+        },
+        {
+            "label": "2026-01-23_23-36-44",
+            "content": "@@ -22,24 +22,63 @@\n _init__(self\n+, nome:str, preco:float, quantidade:int\n ):%0A        s\n@@ -94,10 +94,12 @@\n e = \n-%22%22\n+nome\n %0A   \n@@ -120,25 +120,29 @@\n eco:float = \n-0\n+preco\n %0A        sel\n@@ -158,25 +158,34 @@\n idade:int = \n-0\n+quantidade\n %0A    %0A    de\n@@ -780,22 +780,9 @@\n  = %5B\n-Slot%5D * capaci\n+%5D\n %0A   \n",
+            "lines": "63"
+        },
+        {
+            "label": "2026-01-23_23-37-48",
+            "content": "@@ -730,32 +730,18 @@\n Slot\n- for i in range(\n+%5D * \n capaci\n-)%5D\n %0A   \n",
+            "lines": "63"
+        },
+        {
+            "label": "2026-01-23_23-44-20",
+            "content": "@@ -726,18 +726,16 @@\n  = %5BSlot\n-()\n  for i i\n",
+            "lines": "63"
+        },
+        {
+            "label": "2026-01-23_23-46-32",
+            "content": "@@ -952,22 +952,16 @@\n or i in \n-range(\n self.slo\n@@ -962,17 +962,16 @@\n lf.slots\n-)\n :%0A      \n@@ -986,50 +986,10 @@\n int(\n-self.slots%5Bi%5D)%0A        return%0A            \n+i)\n %0A   \n",
+            "lines": "63"
+        },
+        {
+            "label": "2026-01-23_23-49-05",
+            "content": "@@ -1055,17 +1055,16 @@\n Maquina(\n-0\n )%0Awhile \n",
+            "lines": "65"
+        },
+        {
+            "label": "2026-01-23_23-49-14",
+            "content": "@@ -962,12 +962,8 @@\n nge(\n-len(\n self\n@@ -969,17 +969,16 @@\n f.slots)\n-)\n :%0A      \n",
+            "lines": "65"
+        },
+        {
+            "label": "2026-01-23_23-49-30",
+            "content": "@@ -56,13 +56,8 @@\n  = %22\n-empty\n %22%0A  \n",
+            "lines": "65"
+        },
+        {
+            "label": "2026-01-23_23-51-55",
+            "content": "@@ -944,31 +944,8 @@\n f):%0A\n-        resultado = %5B%5D%0A\n     \n@@ -997,23 +997,14 @@\n     \n-resultado%5Bi%5D = \n+print(\n self\n@@ -1012,16 +1012,17 @@\n slots%5Bi%5D\n+)\n %0A       \n@@ -1032,18 +1032,8 @@\n turn\n- resultado\n %0A   \n",
+            "lines": "65"
+        },
+        {
+            "label": "2026-01-23_23-53-03",
+            "content": "@@ -1028,24 +1028,19 @@\n ltado%5Bi%5D\n-.append(\n+ = \n self.slo\n@@ -1044,17 +1044,16 @@\n slots%5Bi%5D\n-)\n %0A       \n",
+            "lines": "66"
+        },
+        {
+            "label": "2026-01-23_23-53-41",
+            "content": "@@ -916,22 +916,56 @@\n ot)%0A    \n+%0A\n     \n-sl\n+def __str__(self):%0A        resultad\n o = %5B%5D%0A \n@@ -1020,14 +1020,28 @@\n     \n-sla = \n+resultado%5Bi%5D.append(\n self\n@@ -1049,16 +1049,17 @@\n slots%5Bi%5D\n+)\n %0A       \n@@ -1063,27 +1063,24 @@\n     \n-    slo.append(sla)\n+return resultado\n %0A   \n@@ -1089,29 +1089,41 @@\n        %0A\n-%0A\n     \n-        \n+%0Amaquina = Maquina(0)\n %0Awhile T\n",
+            "lines": "66"
+        },
+        {
+            "label": "2026-01-24_00-00-11",
+            "content": "@@ -799,22 +799,16 @@\n elf.cash\n-:float\n  = 0%0A   \n@@ -1042,23 +1042,12 @@\n     \n-return f%22%7Bslo%7D%22\n+    \n %0A%0A  \n",
+            "lines": "64"
+        },
+        {
+            "label": "2026-01-24_00-00-53",
+            "content": "@@ -1048,37 +1048,23 @@\n     \n-    print(slo)%0A        return\n+return f%22%7Bslo%7D%22\n %0A%0A  \n",
+            "lines": "64"
+        },
+        {
+            "label": "2026-01-24_00-02-05",
+            "content": "@@ -1057,19 +1057,16 @@\n rint(slo\n-%5Bi%5D\n )%0A      \n",
+            "lines": "65"
+        },
+        {
+            "label": "2026-01-24_00-02-34",
+            "content": "@@ -918,16 +918,33 @@\n d(slot)%0A\n+        slo = %5B%5D%0A\n         \n@@ -1008,16 +1008,44 @@\n lots%5Bi%5D%0A\n+            slo.append(sla)%0A\n         \n@@ -1056,17 +1056,20 @@\n print(sl\n-a\n+o%5Bi%5D\n )%0A      \n",
+            "lines": "65"
+        },
+        {
+            "label": "2026-01-24_00-03-05",
+            "content": "@@ -921,37 +921,8 @@\n lot)\n-%0A%0A    %0A    def __str__(self):\n %0A   \n",
+            "lines": "63"
+        },
+        {
+            "label": "2026-01-24_00-05-05",
+            "content": "@@ -959,43 +959,95 @@\n     \n-sla = %5Bstr(s) for s in self.slots%5D%0A\n+for i in range(len(self.slots)):%0A            sla = self.slots%5Bi%5D%0A            print(sla)\n %0A   \n@@ -1061,18 +1061,8 @@\n turn\n- f%22%7Bsla%7D%22 \n %0A%0A  \n",
+            "lines": "66"
+        },
+        {
+            "label": "2026-01-24_00-06-03",
+            "content": "@@ -966,43 +966,24 @@\n  = %5B\n-f%22%7Bi%7D %5B%7Bs%7D%5D%22\n+str(s)\n  for\n- i,\n  s in \n-enumerate(\n self\n@@ -988,19 +988,19 @@\n lf.slots\n-)\n %5D%0A\n+%0A\n         \n@@ -1010,22 +1010,18 @@\n urn \n-%22%5Cn%22.join(sla)\n+f%22%7Bsla%7D%22 %0A\n %0A   \n",
+            "lines": "65"
+        },
+        {
+            "label": "2026-01-24_00-07-52",
+            "content": "@@ -1039,18 +1039,8 @@\n oin(\n-self.cash,\n sla)\n",
+            "lines": "63"
+        },
+        {
+            "label": "2026-01-24_00-08-54",
+            "content": "@@ -964,17 +964,16 @@\n la = %5Bf%22\n- \n %7Bi%7D %5B%7Bs%7D\n@@ -1029,21 +1029,9 @@\n urn \n-f%22%7Bself.cash%7D\n+%22\n %5Cn%22.\n",
+            "lines": "63"
+        },
+        {
+            "label": "2026-01-24_00-10-46",
+            "content": "@@ -1048,16 +1048,26 @@\n n%22.join(\n+self.cash,\n sla)%0A   \n",
+            "lines": "63"
+        },
+        {
+            "label": "2026-01-24_00-11-00",
+            "content": "@@ -93,10 +93,8 @@\n  = 0\n-.0\n %0A   \n@@ -1043,12 +1043,8 @@\n ash%7D\n-%22, %22\n %5Cn%22.\n",
+            "lines": "63"
+        },
+        {
+            "label": "2026-01-24_00-11-43",
+            "content": "@@ -1017,38 +1017,8 @@\n s)%5D%0A\n-        slot = %22%5Cn%22.join(sla)%0A\n     \n@@ -1034,15 +1034,8 @@\n n f%22\n-saldo: \n %7Bsel\n@@ -1045,19 +1045,25 @@\n ash%7D\n-%5Cn %7Bslot%7D %22\n+%22, %22%5Cn%22.join(sla)\n %0A   \n",
+            "lines": "63"
+        },
+        {
+            "label": "2026-01-24_00-14-31",
+            "content": "@@ -1081,15 +1081,12 @@\n cash\n-:.2f\n %7D%5Cn\n+ \n %7Bslo\n",
+            "lines": "64"
+        },
+        {
+            "label": "2026-01-24_00-15-06",
+            "content": "@@ -81,32 +81,34 @@\n _preco:float = 0\n+.0\n %0A        self.__\n",
+            "lines": "64"
+        },
+        {
+            "label": "2026-01-24_00-15-59",
+            "content": "@@ -93,11 +93,8 @@\n  = 0\n-.00\n %0A   \n",
+            "lines": "64"
+        },
+        {
+            "label": "2026-01-24_00-16-07",
+            "content": "@@ -586,17 +586,17 @@\n elf.\n-__\n+get\n nome\n-:%3E8\n+()\n %7D : \n@@ -597,26 +597,27 @@\n ()%7D : %7Bself.\n-__\n+get\n quantidade%7D \n@@ -614,16 +614,18 @@\n antidade\n+()\n %7D U : %7Bs\n@@ -632,19 +632,18 @@\n elf.\n-__\n+get\n preco\n-:.2f\n+()\n %7D RS\n@@ -967,16 +967,17 @@\n la = %5Bf%22\n+ \n %7Bi%7D %5B%7Bs%7D\n@@ -1013,19 +1013,16 @@\n .slots)%5D\n-   \n %0A       \n@@ -1026,28 +1026,16 @@\n     slot\n-s_formatados\n  = %22%5Cn%22.\n@@ -1094,21 +1094,10 @@\n slot\n-s_formatados\n %7D\n+ \n %22%0A  \n",
+            "lines": "64"
+        },
+        {
+            "label": "2026-01-24_00-19-21",
+            "content": "@@ -1,1133 +1,48 @@\n-class Slot:%0A    def __init__(self):%0A        self.__nome = %22empty%22%0A        self.__preco:float = 0.00%0A        self.__quantidade:int = 0%0A    %0A    def getnome(self):%0A        return self.__nome%0A    %0A    def getpreco(self):%0A        return self.__preco%0A    %0A    def getquantidade(self):%0A        return self.__quantidade%0A    %0A    def setnome(self, nome:str):%0A        self.__nome = nome%0A    %0A    def setpreco(self, preco:float):%0A        self.__preco = preco%0A    %0A    def setquantidade(self, quantidade:int):%0A        self.__quantidade = quantidade%0A    %0A    def __str__(self):%0A        return f%22%7Bself.__nome:%3E8%7D : %7Bself.__quantidade%7D U : %7Bself.__preco:.2f%7D RS%22%0A%0Aclass Maquina:%0A    def __init__(self, capaci:int):%0A        self.slots: list%5BSlot%5D = %5BSlot() for i in range(capaci)%5D%0A        self.profit = 0%0A        self.cash:float = 0%0A        self.capacity = capaci%0A    %0A    def adicionarslot(self, slot:Slot):%0A        self.slots.append(slot)%0A%0A    %0A    def __str__(self):%0A        sla = %5Bf%22%7Bi%7D %5B%7Bs%7D%5D%22 for i, s in enumerate(self.slots)%5D   %0A        slots_formatados = %22%5Cn%22.join(sla)%0A        return f%22saldo: %7Bself.cash:.2f%7D%5Cn%7Bslots_formatados%7D%22%0A    %0A\n+@@ -1121,184 +1121,8 @@%0A s%257D%2522%250A%0A-    %250A\n     \n@@ -103,17 +103,19 @@\n de:int):\n-%0A\n+%250A\n         \n@@ -128,13 +128,17 @@\n lots\n-%5Bind%5D\n+%255Bind%255D\n  = S\n@@ -198,17 +198,19 @@\n ntidade)\n-%0A\n+%250A\n         \n@@ -219,280 +219,86 @@\n turn\n-%0A   \n+%250A%0A\n      \n-    %0Awhile True:%0A    a = input()%0A    print(%22$%22 + a)%0A    b = a.split(%22 %22)%0A    %0A    if b%5B0%5D == %22end%22:%0A        break%0A    %0A    elif b%5B0%5D == %22show%22:%0A        print(maquina)%0A    %0A    elif b%5B0%5D == %22init%22:%0A        maquina = Maquina(int(b%5B1%5D))%0A    %0A    elif b%5B0%5D == %22set%22:%0A\n+%0A@@ -1367,191 +1367,8 @@%0A     %0A-%250A    elif b%255B0%255D == %2522set%2522:%250A\n     \n@@ -316,13 +316,19 @@\n nt(b\n-%5B1%5D)%0A\n+%255B1%255D)%250A\n     \n@@ -343,12 +343,18 @@\n  = b\n-%5B2%5D%0A\n+%255B2%255D%250A\n     \n@@ -376,13 +376,19 @@\n at(b\n-%5B4%5D)%0A\n+%255B3%255D)%250A\n     \n@@ -413,13 +413,19 @@\n nt(b\n-%5B3%5D)%0A\n+%255B4%255D)%250A\n     \n@@ -473,38 +473,25 @@\n ade)\n-%0A%0A    %0A%0A        %0A%0A        %0A    %0A%0A\n+%250A%250A    %0A %250A%250A  \n %0A\n",
+            "lines": "8"
+        },
+        {
+            "label": "2026-01-24_00-34-15",
+            "content": "@@ -1301,44 +1301,16 @@\n     \n-%0Aslot = Slot()%0Amaquina = Maquina(1)%0A\n+        \n %0Awhi\n",
+            "lines": "76"
+        },
+        {
+            "label": "2026-01-24_00-36-14",
+            "content": "@@ -1200,15 +1200,8 @@\n     \n- slot =\n  sel\n@@ -1212,29 +1212,25 @@\n ots%5Bind%5D\n-%0A        s\n+ = S\n lot\n+()\n .setnome\n@@ -1235,29 +1235,16 @@\n me(nome)\n-%0A        slot\n .setprec\n@@ -1251,29 +1251,16 @@\n o(preco)\n-%0A        slot\n .setquan\n@@ -1293,17 +1293,16 @@\n  return%0A\n-%0A\n     %0Aslo\n",
+            "lines": "79"
+        },
+        {
+            "label": "2026-01-24_00-39-26",
+            "content": "@@ -1335,175 +1335,8 @@\n rn%0A%0A\n-    def limpar(self, ind:int):%0A        slot = self.slots%5Bind%5D%0A        slot.setnome(%22empty%22)%0A        slot.setpreco(0.00)%0A        slot.setquantidade(0)%0A        return%0A%0A%0A\n     \n@@ -1786,83 +1786,8 @@\n ade)\n-%0A    %0A    elif b%5B0%5D == %22limpar%22:%0A        maquina.limpar(int(b%5B1%5D))%0A        \n %0A%0A  \n",
+            "lines": "83"
+        },
+        {
+            "label": "2026-01-24_00-40-58",
+            "content": "@@ -1193,103 +1193,8 @@\n t):%0A\n-        if ind %3E self.capacity:%0A            print(%22fail: slot inexistente%22)%0A            return%0A\n     \n",
+            "lines": "95"
+        },
+        {
+            "label": "2026-01-24_00-41-44",
+            "content": "@@ -1249,25 +1249,25 @@\n ail:\n-indice nao \n+ slot in\n existe\n+nte\n %22)%0A \n",
+            "lines": "98"
+        },
+        {
+            "label": "2026-01-24_00-42-16",
+            "content": "@@ -1245,17 +1245,16 @@\n t(%22fail:\n- \n indice n\n",
+            "lines": "98"
+        },
+        {
+            "label": "2026-01-24_00-42-36",
+            "content": "@@ -1597,84 +1597,8 @@\n rn%0A%0A\n-    def dinheiro(self, b:int):%0A        self.cash += b%0A        return %0A    %0A%0A\n %0A   \n@@ -2115,81 +2115,8 @@\n 1%5D))\n-%0A%0A    elif b%5B0%5D == %22dinheiro%22:%0A        print(maquina.dinheiro(int(b%5B1%5D)))\n %0A   \n",
+            "lines": "98"
+        },
+        {
+            "label": "2026-01-24_00-58-12",
+            "content": "@@ -1657,24 +1657,25 @@\n       return\n+ \n %0A    %0A%0A%0A    \n@@ -2218,32 +2218,38 @@\n heiro%22:%0A        \n+print(\n maquina.dinheiro\n@@ -2255,24 +2255,25 @@\n o(int(b%5B1%5D))\n+)\n %0A        %0A%0A \n",
+            "lines": "106"
+        },
+        {
+            "label": "2026-01-24_00-59-38",
+            "content": "@@ -1666,743 +1666,12 @@\n urn%0A\n-%0A\n     \n-def troco(self):%0A        self.profit = self.cash%0A        self.cash = 0%0A        return%0A    %0A    def comprar(self, ind:int):%0A        slot = self.slots%5Bind%5D%0A%0A        if ind %3E self.capacity:%0A            print(%22fail: indice nao existe%22)%0A            return%0A%0A        elif self.cash %3C slot.getpreco():%0A            print(%22fail: saldo insuficiente%22)%0A            return%0A        elif slot.getquantidade == 0:%0A            print(%22fail: sem estoque%22)%0A            return%0A%0A        else:%0A            quant = slot.getquantidade - 1%0A            slot.setquantidade(quant)%0A            self.cash -= slot.getpreco()%0A            print(f%22voce comprou um %7Bslot.getnome()%7D%22)%0A            if quant == 0:%0A                self.limpar(slot)%0A                return\n %0A%0A%0A \n@@ -2257,63 +2257,8 @@\n %5D))%0A\n-    %0A    elif b%5B0%5D == %22troco%22:%0A        maquina.troco()%0A\n     \n",
+            "lines": "106"
+        },
+        {
+            "label": "2026-01-24_01-21-36",
+            "content": "@@ -1742,60 +1742,8 @@\n = 0%0A\n-        print(f%22voce recebeu %7Bself.profit:.2f%7D RS%22)%0A\n     \n",
+            "lines": "136"
+        },
+        {
+            "label": "2026-01-24_01-22-32",
+            "content": "@@ -2179,25 +2179,34 @@\n rn%0A%0A        \n-%0A\n+else:%0A    \n         quan\n@@ -2232,32 +2232,36 @@\n ade - 1%0A        \n+    \n slot.setquantida\n@@ -2270,16 +2270,20 @@\n (quant)%0A\n+    \n         \n@@ -2311,32 +2311,36 @@\n preco()%0A        \n+    \n print(f%22voce com\n@@ -2366,16 +2366,20 @@\n me()%7D%22)%0A\n+    \n         \n@@ -2401,24 +2401,28 @@\n             \n+    \n self.limpar(\n@@ -2427,16 +2427,20 @@\n r(slot)%0A\n+    \n         \n",
+            "lines": "137"
+        },
+        {
+            "label": "2026-01-24_01-23-49",
+            "content": "@@ -3062,72 +3062,16 @@\n o()%0A\n-%0A    elif b%5B0%5D == %22comprar%22:%0A        maquina.comprar(int(b%5B1%5D))%0A\n+        \n %0A%0A  \n",
+            "lines": "137"
+        },
+        {
+            "label": "2026-01-24_01-24-25",
+            "content": "@@ -2109,18 +2109,16 @@\n antidade\n-()\n  == 0:%0A \n",
+            "lines": "140"
+        },
+        {
+            "label": "2026-01-24_01-24-49",
+            "content": "@@ -2220,18 +2220,16 @@\n antidade\n-()\n  - 1%0A   \n",
+            "lines": "140"
+        },
+        {
+            "label": "2026-01-24_01-25-19",
+            "content": "@@ -2376,39 +2376,36 @@\n  0:%0A            \n-maquina\n+self\n .limpar(slot)%0A  \n",
+            "lines": "140"
+        },
+        {
+            "label": "2026-01-24_01-26-03",
+            "content": "@@ -2349,16 +2349,76 @@\n me()%7D%22)%0A\n+        if quant == 0:%0A            maquina.limpar(slot)%0A    \n         \n",
+            "lines": "140"
+        },
+        {
+            "label": "2026-01-24_01-27-34",
+            "content": "@@ -2147,28 +2147,19 @@\n il: \n-espiral sem produtos\n+sem estoque\n %22)%0A \n",
+            "lines": "138"
+        },
+        {
+            "label": "2026-01-24_01-28-13",
+            "content": "@@ -1841,16 +1841,47 @@\n nd:int):\n+%0A        slot = self.slots%5Bind%5D\n %0A%0A      \n@@ -1970,24 +1970,16 @@\n  return%0A\n-        \n %0A       \n@@ -1983,39 +1983,10 @@\n     \n-slot = self.slots%5Bind%5D%0A        \n+el\n if s\n@@ -2078,24 +2078,24 @@\n  return%0A\n-\n         \n if slot.\n@@ -2086,16 +2086,18 @@\n         \n+el\n if slot.\n",
+            "lines": "138"
+        },
+        {
+            "label": "2026-01-24_01-29-28",
+            "content": "class Slot:\n    def __init__(self):\n        self.__nome = \"empty\"\n        self.__preco:float = 0.00\n        self.__quantidade:int = 0\n    \n    def getnome(self):\n        return self.__nome\n    \n    def getpreco(self):\n        return self.__preco\n    \n    def getquantidade(self):\n        return self.__quantidade\n    \n    def setnome(self, nome:str):\n        self.__nome = nome\n    \n    def setpreco(self, preco:float):\n        self.__preco = preco\n    \n    def setquantidade(self, quantidade:int):\n        self.__quantidade = quantidade\n    \n    def __str__(self):\n        return f\"{self.__nome:>8} : {self.__quantidade} U : {self.__preco:.2f} RS\"\n\nclass Maquina:\n    def __init__(self, capaci:int):\n        self.slots: list[Slot] = [Slot() for i in range(capaci)]\n        self.profit = 0\n        self.cash:float = 0\n        self.capacity = capaci\n    \n    def adicionarslot(self, slot:Slot):\n        self.slots.append(slot)\n\n    \n    def __str__(self):\n        sla = [f\"{i} [{s}]\" for i, s in enumerate(self.slots)]   \n        slots_formatados = \"\\n\".join(sla)\n        return f\"saldo: {self.cash:.2f}\\n{slots_formatados}\"\n    \n    def set(self, ind:int, nome:str, preco:float, quantidade:int):\n        if ind > self.capacity:\n            print(\"fail: indice nao existe\")\n            return\n        slot = self.slots[ind]\n        slot.setnome(nome)\n        slot.setpreco(preco)\n        slot.setquantidade(quantidade)\n        return\n\n    def limpar(self, ind:int):\n        slot = self.slots[ind]\n        slot.setnome(\"empty\")\n        slot.setpreco(0.00)\n        slot.setquantidade(0)\n        return\n\n    def dinheiro(self, b:int):\n        self.cash += b\n        return\n\n    def troco(self):\n        self.profit = self.cash\n        self.cash = 0\n        print(f\"voce recebeu {self.profit:.2f} RS\")\n        return\n    \n    def comprar(self, ind:int):\n\n        if ind > self.capacity:\n            print(\"fail: indice nao existe\")\n            return\n        \n        slot = self.slots[ind]\n        if self.cash < slot.getpreco():\n            print(\"fail: saldo insuficiente\")\n            return\n        if slot.getquantidade() == 0:\n            print(\"fail: espiral sem produtos\")\n            return\n\n        \n        quant = slot.getquantidade() - 1\n        slot.setquantidade(quant)\n        self.cash -= slot.getpreco()\n        print(f\"voce comprou um {slot.getnome()}\")\n        return\n\n\n    \nslot = Slot()\nmaquina = Maquina(1)\n\nwhile True:\n    a = input()\n    print(\"$\" + a)\n    b = a.split(\" \")\n    \n    if b[0] == \"end\":\n        break\n    \n    elif b[0] == \"show\":\n        print(maquina)\n    \n    elif b[0] == \"init\":\n        maquina = Maquina(int(b[1]))\n    \n    elif b[0] == \"set\":\n        ind = int(b[1])\n        nome = b[2]\n        preco = float(b[4])\n        quantidade = int(b[3])\n        maquina.set(ind, nome, preco, quantidade)\n    \n    elif b[0] == \"limpar\":\n        maquina.limpar(int(b[1]))\n\n    elif b[0] == \"dinheiro\":\n        maquina.dinheiro(int(b[1]))\n    \n    elif b[0] == \"troco\":\n        maquina.troco()\n\n    elif b[0] == \"comprar\":\n        maquina.comprar(int(b[1]))\n\n\n    \n\n        \n\n        \n    \n\n\n",
+            "lines": "138"
+        }
+    ]
+}

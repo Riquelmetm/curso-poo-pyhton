@@ -1,0 +1,213 @@
+2026-01-25 00:14:52, MOVE, v:1, k:poo@porquinho, mode:PICK
+2026-01-25 00:14:53, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:0, size:4
+2026-01-25 00:14:53, MOVE, v:1, k:poo@porquinho, mode:BACK
+2026-01-25 00:21:18, MOVE, v:1, k:poo@pagamento, mode:PICK
+2026-01-25 00:21:18, EXEC, v:1, k:poo@pagamento, mode:LOCK, rate:100, size:0
+2026-01-25 00:21:19, MOVE, v:1, k:poo@pagamento, mode:BACK
+2026-01-25 00:21:20, MOVE, v:1, k:poo@zoo, mode:PICK
+2026-01-25 00:21:21, EXEC, v:1, k:poo@zoo, mode:LOCK, rate:100, size:0
+2026-01-25 00:21:21, MOVE, v:1, k:poo@zoo, mode:BACK
+2026-01-25 00:21:37, MOVE, v:1, k:poo@agiota, mode:PICK
+2026-01-25 00:21:38, MOVE, v:1, k:poo@agiota, mode:BACK
+2026-01-25 00:21:39, MOVE, v:1, k:poo@porquinho, mode:PICK
+2026-01-25 00:21:40, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:0, size:15
+2026-01-25 00:21:41, MOVE, v:1, k:poo@porquinho, mode:BACK
+2026-01-25 01:08:21, MOVE, v:1, k:poo@porquinho, mode:PICK
+2026-01-25 01:08:22, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:0, size:32
+2026-01-25 01:08:22, MOVE, v:1, k:poo@porquinho, mode:BACK
+2026-01-25 02:02:44, MOVE, v:1, k:poo@porquinho, mode:PICK
+2026-01-25 02:02:45, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:0, size:79
+2026-01-25 02:02:46, MOVE, v:1, k:poo@porquinho, mode:BACK
+2026-01-25 02:03:18, MOVE, v:1, k:poo@porquinho, mode:PICK
+2026-01-25 02:03:20, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:0
+2026-01-25 02:28:07, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:0, size:120
+2026-01-25 02:29:43, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:0, size:123
+2026-01-25 02:32:48, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:0, size:127
+2026-01-25 02:33:59, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:0, size:133
+2026-01-25 02:34:19, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:0, size:134
+2026-01-25 02:34:30, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:0, size:134
+2026-01-25 02:34:57, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:0, size:136
+2026-01-25 02:35:21, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:0, size:136
+2026-01-25 02:37:49, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:0, size:138
+2026-01-25 02:42:58, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:10, size:156
+2026-01-25 02:46:57, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:0, size:174
+2026-01-25 02:47:39, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:10, size:174
+2026-01-25 02:49:48, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:10
+2026-01-25 02:51:12, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:10
+2026-01-25 02:54:06, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:10, size:174
+2026-01-25 02:54:43, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:10, size:157
+2026-01-25 02:58:05, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:10, size:169
+2026-01-25 02:59:55, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:10
+2026-01-25 03:00:30, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:10, size:169
+2026-01-25 03:00:34, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:10
+2026-01-25 03:01:14, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:20, size:169
+2026-01-25 03:02:33, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:20, size:176
+2026-01-25 03:03:20, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:20, size:176
+2026-01-25 03:04:16, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:20, size:174
+2026-01-25 03:04:33, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:20, size:172
+2026-01-25 03:05:19, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:30, size:173
+2026-01-25 03:06:28, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:30, size:176
+2026-01-25 03:06:57, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:30, size:176
+2026-01-25 03:08:42, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:30, size:191
+2026-01-25 03:08:54, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:30, size:191
+2026-01-25 03:09:39, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:30, size:191
+2026-01-25 03:10:31, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:30, size:191
+2026-01-25 03:11:58, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:30, size:192
+2026-01-25 03:12:19, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:30, size:192
+2026-01-25 03:12:53, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:30, size:193
+2026-01-25 03:13:25, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:30, size:195
+2026-01-25 03:14:23, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:40, size:195
+2026-01-25 03:14:56, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:40, size:198
+2026-01-25 03:15:26, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:40, size:198
+2026-01-25 03:18:43, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:0, size:215
+2026-01-25 03:19:05, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:40, size:215
+2026-01-25 03:20:18, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:40, size:197
+2026-01-25 03:21:27, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:40, size:197
+2026-01-25 03:23:12, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:50, size:193
+2026-01-25 03:24:22, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:50, size:194
+2026-01-25 03:26:45, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:50, size:195
+2026-01-25 03:28:00, MOVE, v:1, k:poo@porquinho, mode:BACK
+2026-01-25 03:28:05, MOVE, v:1, k:poo@porquinho, mode:PICK
+2026-01-25 03:28:39, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:50, size:197
+2026-01-25 03:31:04, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:50, size:194
+2026-01-25 03:31:05, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:50
+2026-01-25 03:31:34, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:50, size:194
+2026-01-25 03:31:50, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:50, size:194
+2026-01-25 03:33:00, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:60, size:195
+2026-01-25 03:34:13, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:70, size:198
+2026-01-25 03:35:28, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:70, size:199
+2026-01-25 03:35:54, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:70, size:200
+2026-01-25 03:36:20, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:70
+2026-01-25 03:38:16, MOVE, v:1, k:poo@porquinho, mode:PICK
+2026-01-25 03:38:17, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:80, size:203
+2026-01-25 03:40:56, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:10, size:203
+2026-01-25 03:44:50, MOVE, v:1, k:poo@porquinho, mode:BACK
+2026-01-25 03:49:13, MOVE, v:1, k:poo@porquinho, mode:PICK
+2026-01-25 03:49:14, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:10, size:203
+2026-01-25 03:49:58, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:80, size:203
+2026-01-25 03:53:44, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:10, size:205
+2026-01-25 03:54:29, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:80, size:205
+2026-01-25 03:56:36, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:80, size:206
+2026-01-25 04:03:30, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:80, size:206
+2026-01-25 04:07:18, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:90, size:203
+2026-01-25 04:07:43, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:90
+2026-01-25 04:08:13, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:90, size:203
+2026-01-25 04:09:01, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:90
+2026-01-25 04:09:21, MOVE, v:1, k:poo@porquinho, mode:BACK
+2026-01-25 04:10:00, MOVE, v:1, k:poo@porquinho, mode:PICK
+2026-01-25 04:10:01, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:20, size:195
+2026-01-25 04:10:52, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:20
+2026-01-25 04:10:53, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:20
+2026-01-25 04:12:04, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:20
+2026-01-25 04:13:23, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:90, size:195
+2026-01-25 04:13:38, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:90
+2026-01-25 04:13:56, EXEC, v:1, k:poo@porquinho, mode:FULL, rate:100, size:195
+2026-01-25 04:13:58, MOVE, v:1, k:poo@porquinho, mode:BACK
+2026-01-25 04:14:41, SELF, v:1, k:poo@porquinho, rate:100, alone:10
+2026-01-25 13:42:48, MOVE, v:1, k:poo@cofre, mode:PICK
+2026-01-25 13:42:52, EXEC, v:1, k:poo@cofre, mode:FULL, rate:0
+2026-01-25 13:44:29, EXEC, v:1, k:poo@cofre, mode:FULL, rate:0, size:5
+2026-01-25 13:44:30, MOVE, v:1, k:poo@cofre, mode:BACK
+2026-01-25 13:46:29, MOVE, v:1, k:poo@cofre, mode:PICK
+2026-01-25 13:46:33, EXEC, v:1, k:poo@cofre, mode:FULL, rate:0, size:7
+2026-01-25 13:46:34, MOVE, v:1, k:poo@cofre, mode:BACK
+2026-01-25 14:12:26, MOVE, v:1, k:poo@cofre, mode:PICK
+2026-01-25 14:12:26, EXEC, v:1, k:poo@cofre, mode:FULL, rate:0, size:13
+2026-01-25 14:12:27, MOVE, v:1, k:poo@cofre, mode:BACK
+2026-01-25 15:28:42, MOVE, v:1, k:poo@cofre, mode:PICK
+2026-01-25 15:28:42, EXEC, v:1, k:poo@cofre, mode:FULL, rate:0
+2026-01-25 15:28:43, MOVE, v:1, k:poo@cofre, mode:BACK
+2026-01-25 15:39:14, MOVE, v:1, k:poo@cofre, mode:PICK
+2026-01-25 15:39:15, EXEC, v:1, k:poo@cofre, mode:FULL, rate:0
+2026-01-25 15:42:41, MOVE, v:1, k:poo@cofre, mode:BACK
+2026-01-25 16:02:28, MOVE, v:1, k:poo@cofre, mode:PICK
+2026-01-25 16:02:48, MOVE, v:1, k:poo@cofre, mode:BACK
+2026-01-25 16:28:08, MOVE, v:1, k:poo@zoo, mode:PICK
+2026-01-25 16:28:08, EXEC, v:1, k:poo@zoo, mode:LOCK, rate:0, size:7
+2026-01-25 16:28:09, MOVE, v:1, k:poo@zoo, mode:BACK
+2026-01-25 16:36:39, MOVE, v:1, k:poo@zoo, mode:PICK
+2026-01-25 16:36:40, MOVE, v:1, k:poo@zoo, mode:BACK
+2026-01-25 16:51:40, MOVE, v:1, k:poo@pagamento, mode:PICK
+2026-01-25 16:51:41, EXEC, v:1, k:poo@pagamento, mode:LOCK, rate:100
+2026-01-25 16:51:42, MOVE, v:1, k:poo@pagamento, mode:BACK
+2026-01-25 16:51:46, MOVE, v:1, k:poo@zoo, mode:PICK
+2026-01-25 16:51:46, EXEC, v:1, k:poo@zoo, mode:LOCK, rate:100, size:25
+2026-01-25 16:51:47, MOVE, v:1, k:poo@zoo, mode:BACK
+2026-01-25 17:55:42, MOVE, v:1, k:poo@zoo, mode:PICK
+2026-01-25 18:04:10, EXEC, v:1, k:poo@zoo, mode:LOCK, rate:100, size:31
+2026-01-25 18:04:10, MOVE, v:1, k:poo@zoo, mode:BACK
+2026-01-25 18:09:35, MOVE, v:1, k:poo@zoo, mode:PICK
+2026-01-25 18:09:35, EXEC, v:1, k:poo@zoo, mode:LOCK, rate:0, size:76
+2026-01-25 18:09:57, EXEC, v:1, k:poo@zoo, mode:LOCK, rate:0
+2026-01-25 18:11:57, EXEC, v:1, k:poo@zoo, mode:LOCK, rate:0, size:76
+2026-01-25 18:13:01, EXEC, v:1, k:poo@zoo, mode:LOCK, rate:0, size:76
+2026-01-25 18:13:06, MOVE, v:1, k:poo@zoo, mode:BACK
+2026-01-25 18:15:14, SELF, v:1, k:poo@zoo, rate:100, alone:10
+2026-01-25 18:15:15, MOVE, v:1, k:poo@zoo, mode:PICK
+2026-01-25 18:15:16, EXEC, v:1, k:poo@zoo, mode:LOCK, rate:0
+2026-01-25 18:15:16, MOVE, v:1, k:poo@zoo, mode:BACK
+2026-01-25 18:30:03, MOVE, v:1, k:poo@pagamento, mode:PICK
+2026-01-25 18:30:04, EXEC, v:1, k:poo@pagamento, mode:LOCK, rate:0, size:3
+2026-01-25 18:30:04, MOVE, v:1, k:poo@pagamento, mode:BACK
+2026-01-25 19:17:27, SELF, v:1, k:poo@pagamento, alone:2
+2026-01-25 19:18:13, SELF, v:1, k:poo@pagamento
+2026-01-25 19:40:10, SELF, v:1, k:poo@estacionamento, rate:100, alone:10
+2026-01-25 19:59:24, MOVE, v:1, k:poo@petshop, mode:PICK
+2026-01-25 19:59:25, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:3
+2026-01-25 19:59:26, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0
+2026-01-25 20:56:55, MOVE, v:1, k:poo@petshop, mode:BACK
+2026-01-25 20:57:13, MOVE, v:1, k:poo@petshop, mode:PICK
+2026-01-25 20:57:14, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:41
+2026-01-25 20:57:14, MOVE, v:1, k:poo@petshop, mode:BACK
+2026-01-25 21:47:01, MOVE, v:1, k:poo@petshop, mode:PICK
+2026-01-25 21:47:02, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:52
+2026-01-25 21:47:02, MOVE, v:1, k:poo@petshop, mode:BACK
+2026-01-25 22:32:39, MOVE, v:1, k:poo@porquinho, mode:PICK
+2026-01-25 22:32:40, MOVE, v:1, k:poo@porquinho, mode:BACK
+2026-01-25 22:32:41, MOVE, v:1, k:poo@petshop, mode:PICK
+2026-01-25 22:32:42, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:105
+2026-01-25 22:32:42, MOVE, v:1, k:poo@petshop, mode:BACK
+2026-01-25 22:50:58, MOVE, v:1, k:poo@petshop, mode:PICK
+2026-01-25 22:50:59, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0
+2026-01-25 22:57:07, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:107
+2026-01-25 22:57:15, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:107
+2026-01-25 22:58:36, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:107
+2026-01-25 22:59:55, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:107
+2026-01-25 23:00:08, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:107
+2026-01-25 23:00:48, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:113
+2026-01-25 23:01:00, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:113
+2026-01-25 23:01:14, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:113
+2026-01-25 23:01:50, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:113
+2026-01-25 23:01:50, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:113
+2026-01-25 23:12:07, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:124
+2026-01-25 23:14:39, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:122
+2026-01-25 23:16:59, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:122
+2026-01-25 23:17:52, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0
+2026-01-25 23:18:57, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:122
+2026-01-25 23:20:56, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:122
+2026-01-25 23:25:03, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:124
+2026-01-25 23:25:26, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:122
+2026-01-25 23:26:07, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:122
+2026-01-25 23:27:13, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0
+2026-01-25 23:33:18, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:122
+2026-01-25 23:38:14, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:120
+2026-01-25 23:40:17, MOVE, v:1, k:poo@petshop, mode:BACK
+2026-01-25 23:40:55, MOVE, v:1, k:poo@petshop, mode:PICK
+2026-01-25 23:40:56, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:120
+2026-01-25 23:42:32, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:129
+2026-01-25 23:43:07, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:129
+2026-01-25 23:44:24, EXEC, v:1, k:poo@petshop, mode:FULL, rate:25, size:129
+2026-01-25 23:45:21, EXEC, v:1, k:poo@petshop, mode:FULL, rate:25, size:132
+2026-01-25 23:45:55, EXEC, v:1, k:poo@petshop, mode:FULL, rate:25, size:132
+2026-01-25 23:46:28, EXEC, v:1, k:poo@petshop, mode:FULL, rate:25, size:133
+2026-01-25 23:48:03, EXEC, v:1, k:poo@petshop, mode:FULL, rate:25, size:135
+2026-01-25 23:48:22, EXEC, v:1, k:poo@petshop, mode:FULL, rate:25, size:135
+2026-01-25 23:49:14, EXEC, v:1, k:poo@petshop, mode:FULL, rate:25, size:135
+2026-01-25 23:50:24, EXEC, v:1, k:poo@petshop, mode:FULL, rate:0, size:135
+2026-01-25 23:50:32, EXEC, v:1, k:poo@petshop, mode:FULL, rate:25, size:135
+2026-01-25 23:51:19, EXEC, v:1, k:poo@petshop, mode:FULL, rate:25, size:137
+2026-01-25 23:51:49, EXEC, v:1, k:poo@petshop, mode:FULL, rate:25, size:137
+2026-01-25 23:51:59, EXEC, v:1, k:poo@petshop, mode:FULL, rate:25, size:137
+2026-01-25 23:52:20, EXEC, v:1, k:poo@petshop, mode:FULL, rate:25, size:137
+2026-01-25 23:55:36, EXEC, v:1, k:poo@petshop, mode:FULL, rate:25, size:139
+2026-01-25 23:55:56, MOVE, v:1, k:poo@petshop, mode:BACK

@@ -1,0 +1,194 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-24_12-15-58",
+            "content": "@@ -1,1858 +0,0 @@\n-class Fone:%0A    def __init__(self, id:str, numbe:str):%0A        self.__id = id%0A        self.__number = numbe%0A%0A    def getiid(self):%0A        return self.__id%0A    %0A%0A    def getnumber(self):%0A        return self.__number%0A%0A    def validar(self):%0A        validos = %220123456789()-.%22%0A        for c in self.getnumber():%0A            if c not in validos:%0A                return False%0A        return True%0A%0A    %0A    def __str__(self):%0A        return f%22%7Bself.getiid()%7D:%7Bself.getnumber()%7D%22%0A%0A%0A    %0Aclass Contato:%0A    def __init__(self, name:str):%0A        self.favorito: bool = False%0A        self.fones: list%5BFone%5D = %5B%5D%0A        self.name = name%0A    %0A    def __str__(self):%0A        prefix = %22@%22 if self.favorito else %22-%22%0A        tel = %5Bstr(f) for f in self.fones%5D%0A%0A        return f%22%7Bprefix%7D %7Bself.name%7D %5B%7B', '.join(tel)%7D%5D%22%0A%0A    def adicionarfone(self, nom:str, num:str):%0A        self.fones.append(Fone(nom, num))%0A        if self.fones%5B-1%5D.validar():%0A            return%0A        else:%0A            print(%22fail: invalid number%22)%0A            self.fones.pop(-1)%0A            return%0A        %0A    def removerfone(self, indice):%0A        self.fones.pop(indice)%0A    %0A    def fav(self):%0A        self.favorito = not self.favorito%0A    %0Aclass Agenda():%0A    def __init__(self):%0A        self.contatos: list%5BContato%5D = %5B%5D%0A%0A    def __str__(self):%0A        agenda =  %5Bstr(x) for x in self.contatos%5D%0A        return %22%5Cn%22.join(agenda)%0A    %0A%0Aagenda = Agenda()%0Acontato = Contato(%22%22)%0Afone = Fone(%22%22, %22%22)%0Awhile True:%0A    a = input()%0A    print(%22$%22 + a)%0A    b = a.split(%22 %22)%0A%0A    if b%5B0%5D == %22end%22:%0A        break%0A%0A    elif b%5B0%5D == %22show%22:%0A        print(agenda)%0A    %0A    elif b%5B0%5D == %22init%22:%0A        contato = Contato(b%5B1%5D)%0A    %0A    elif b%5B0%5D == %22add%22:%0A        contato.adicionarfone(b%5B1%5D, b%5B2%5D)%0A%0A    elif b%5B0%5D == %22rm%22:%0A        contato.removerfone(int(b%5B1%5D))%0A    elif b%5B0%5D == %22tfav%22:%0A        contato.fav()%0A    %0A\n",
+            "lines": "0"
+        },
+        {
+            "label": "2026-01-24_12-24-23",
+            "content": "@@ -1711,272 +1711,38 @@\n onta\n-r = len(b)%0A        if contar %3E 3:%0A            parte = b%5B2:%5D%0A            for x, i in enumerate(parte):%0A                cont = i.split(%22:%22)%0A                contato.adicionarfone(cont%5B0%5D, cont%5B1%5D)%0A                %0A%0A        contato.adicionarfone(parte%5B0%5D, parte%5B1\n+to.adicionarfone(b%5B1%5D, b%5B2\n %5D)%0A%0A\n-%0A\n     \n",
+            "lines": "86"
+        },
+        {
+            "label": "2026-01-24_13-10-34",
+            "content": "@@ -266,17 +266,16 @@\n 6789()-.\n-:\n %22%0A      \n@@ -1919,16 +1919,66 @@\n       %0A%0A\n+        contato.adicionarfone(parte%5B0%5D, parte%5B1%5D)%0A\n %0A%0A    el\n",
+            "lines": "95"
+        },
+        {
+            "label": "2026-01-24_13-12-03",
+            "content": "@@ -1699,40 +1699,8 @@\n d%22:%0A\n-        contato = Contato(b%5B1%5D)%0A\n     \n",
+            "lines": "94"
+        },
+        {
+            "label": "2026-01-24_13-14-43",
+            "content": "@@ -1393,94 +1393,8 @@\n     \n-%0A    def adicioanar(self, contato:Contato):%0A        self.contatos.append(contato)%0A    \n %0A%0Aag\n@@ -1938,52 +1938,8 @@\n 1%5D)%0A\n-                agenda.adicioanar(contato)%0A%0A\n     \n",
+            "lines": "95"
+        },
+        {
+            "label": "2026-01-24_13-17-42",
+            "content": "@@ -1537,17 +1537,16 @@\n %22%22, %22%22)%0A\n-%0A\n while Tr\n@@ -1817,43 +1817,8 @@\n 1%5D)%0A\n-        agenda.adicioanar(contato)%0A\n     \n@@ -2022,16 +2022,56 @@\n t%5B1%5D)%0A  \n+              agenda.adicioanar(contato)\n %0A%0A      \n",
+            "lines": "100"
+        },
+        {
+            "label": "2026-01-24_13-22-35",
+            "content": "@@ -2060,122 +2060,8 @@\n 1%5D)%0A\n-        else:%0A            %0A            parte = b.split(%22:%22)%0A            contato.adicionarfone(parte%5B0%5D, parte%5B1%5D)%0A\n   %0A%0A\n",
+            "lines": "102"
+        },
+        {
+            "label": "2026-01-24_13-24-44",
+            "content": "@@ -2070,17 +2070,16 @@\n   else:%0A\n-%0A\n         \n@@ -2086,21 +2086,8 @@\n     \n-parte = b%5B1:%5D\n %0A   \n@@ -2103,21 +2103,17 @@\n parte = \n-parte\n+b\n .split(%22\n",
+            "lines": "106"
+        },
+        {
+            "label": "2026-01-24_13-25-21",
+            "content": "@@ -2134,16 +2134,70 @@\n it(%22:%22)%0A\n+            contato.adicionarfone(parte%5B0%5D, parte%5B1%5D)%0A\n   %0A%0A    \n",
+            "lines": "107"
+        },
+        {
+            "label": "2026-01-24_13-26-39",
+            "content": "@@ -2062,32 +2062,33 @@\n )%0A        else:%0A\n+%0A\n             adc \n@@ -2087,78 +2087,57 @@\n     \n-adc = b%5B2%5D.split(%22:%22)%0A            contato.adicionarfone(adc%5B0%5D, adc%5B1%5D\n+parte = b%5B1:%5D%0A            parte = parte.split(%22:%22\n )%0A  \n",
+            "lines": "106"
+        },
+        {
+            "label": "2026-01-24_13-27-54",
+            "content": "@@ -1475,57 +1475,8 @@\n to)%0A\n-        self.contatos.sort(key=lambda x: x.name)%0A\n     \n",
+            "lines": "105"
+        },
+        {
+            "label": "2026-01-24_13-31-28",
+            "content": "@@ -114,16 +114,17 @@\n def geti\n+i\n d(self):\n@@ -150,24 +150,25 @@\n f.__id%0A    %0A\n+%0A\n     def getn\n@@ -291,24 +291,27 @@\n in self.\n-__\n+get\n number\n+()\n :%0A      \n@@ -442,20 +442,24 @@\n elf.\n-__id\n+getiid()\n %7D:%7Bself.\n __nu\n@@ -454,24 +454,27 @@\n %7D:%7Bself.\n-__\n+get\n number\n+()\n %7D%22%0A%0A%0A   \n@@ -529,34 +529,32 @@\n ):%0A        self.\n-__\n favorito: bool =\n@@ -569,26 +569,24 @@\n        self.\n-__\n fones: list%5B\n@@ -605,26 +605,24 @@\n        self.\n-__\n name = name%0A\n@@ -630,63 +630,8 @@\n    %0A\n-    def getName(self):%0A        return self.__name%0A    %0A\n     \n@@ -674,26 +674,24 @@\n %22@%22 if self.\n-__\n favorito els\n@@ -728,26 +728,24 @@\n r f in self.\n-__\n fones%5D%0A%0A    \n@@ -772,18 +772,16 @@\n %7D %7Bself.\n-__\n name%7D %5B%7B\n@@ -855,26 +855,24 @@\n        self.\n-__\n fones.append\n@@ -900,26 +900,24 @@\n     if self.\n-__\n fones%5B-1%5D.va\n@@ -1009,34 +1009,32 @@\n            self.\n-__\n fones.pop(-1)%0A  \n@@ -1107,18 +1107,16 @@\n    self.\n-__\n fones.po\n@@ -1158,26 +1158,24 @@\n        self.\n-__\n favorito = n\n@@ -1182,18 +1182,16 @@\n ot self.\n-__\n favorito\n@@ -1388,67 +1388,8 @@\n nda)\n-%0A%0A    def getnomecontato(self):%0A        return self.contato\n %0A   \n@@ -1518,17 +1518,12 @@\n : x.\n-getN\n+n\n ame\n-()\n )%0A  \n@@ -1831,26 +1831,16 @@\n  %22add%22:%0A\n-        %0A%0A\n         \n",
+            "lines": "106"
+        },
+        {
+            "label": "2026-01-24_13-44-03",
+            "content": "@@ -1455,272 +1455,8 @@\n nda)\n-%0A    %0A%0A    def adicionarcontatoexistente(self, x:str):%0A        for i in self.contatos:%0A            nomesagenda = %5Bi.getName()%5D%0A            if nomesagenda == x:%0A                contatoexi = i%0A                contatoexi.adicionarfone()%0A                %0A%0A        pass\n %0A%0A  \n@@ -1495,15 +1495,13 @@\n     \n-for i i\n+retur\n n se\n@@ -1514,77 +1514,8 @@\n tato\n-s:%0A            nomesagenda = %5Bi.getName()%5D%0A        return nomesagenda\n %0A   \n@@ -1974,115 +1974,9 @@\n     \n-if b%5B1%5D in agenda.getnomecontato():%0A            agenda.adicionarcontatoexistente(b%5B1%5D)%0A            continue\n+%0A\n %0A   \n",
+            "lines": "113"
+        },
+        {
+            "label": "2026-01-24_13-57-52",
+            "content": "@@ -1507,15 +1507,8 @@\n :str\n-, y:str\n ):%0A \n@@ -1683,17 +1683,16 @@\n narfone(\n-y\n )%0A      \n@@ -1701,24 +1701,30 @@\n         \n-return%0A \n+%0A%0A        pass\n %0A%0A    de\n@@ -2394,14 +2394,8 @@\n b%5B1%5D\n-, b%5B2%5D\n )%0A  \n",
+            "lines": "127"
+        },
+        {
+            "label": "2026-01-24_13-59-45",
+            "content": "@@ -1653,41 +1653,8 @@\n = i%0A\n-                y = y.split(%22:%22)%0A\n     \n@@ -1690,19 +1690,16 @@\n narfone(\n-x, \n y)%0A     \n",
+            "lines": "126"
+        },
+        {
+            "label": "2026-01-24_14-06-11",
+            "content": "@@ -1727,18 +1727,12 @@\n one(\n-y%5B0%5D, y%5B1%5D\n+x, y\n )%0A  \n",
+            "lines": "127"
+        },
+        {
+            "label": "2026-01-24_14-06-59",
+            "content": "@@ -1502,27 +1502,16 @@\n lf, \n-nome\n+x\n :str, \n-telefones\n+y\n :str\n@@ -1561,72 +1561,100 @@\n     \n-if i.getName() == nome:%0A                for f in telefones:%0A    \n+nomesagenda = %5Bi.getName()%5D%0A            if nomesagenda == x:%0A                contatoexi = i%0A\n     \n@@ -1669,18 +1669,13 @@\n     \n-partes = f\n+y = y\n .spl\n@@ -1698,20 +1698,25 @@\n         \n-    \n+contatoex\n i.adicio\n@@ -1727,25 +1727,15 @@\n one(\n-partes%5B0%5D, partes\n+y%5B0%5D, y\n %5B1%5D)\n@@ -1794,36 +1794,8 @@\n lf):\n-   %0A        nomesagenda = %5B%5D\n %0A   \n@@ -2251,24 +2251,80 @@\n genda)%0A    %0A\n+    elif b%5B0%5D == %22init%22:%0A        contato = Contato(b%5B1%5D)\n %0A    %0A    el\n@@ -2439,17 +2439,16 @@\n %5B1%5D, b%5B2\n-:\n %5D)%0A     \n@@ -2879,20 +2879,16 @@\n %5D == %22rm\n-Fone\n %22:%0A     \n",
+            "lines": "127"
+        },
+        {
+            "label": "2026-01-24_14-21-07",
+            "content": "@@ -1674,53 +1674,8 @@\n :%22)%0A\n-                    if len(partes) == 2:%0A    \n     \n",
+            "lines": "126"
+        },
+        {
+            "label": "2026-01-24_14-22-17",
+            "content": "@@ -1502,16 +1502,20 @@\n lf, nome\n+:str\n , telefo\n@@ -1517,16 +1517,20 @@\n elefones\n+:str\n ):%0A     \n@@ -1536,23 +1536,17 @@\n     for \n-contato\n+i\n  in self\n@@ -1571,23 +1571,17 @@\n      if \n-contato\n+i\n .getName\n@@ -1727,39 +1727,33 @@\n                 \n-contato\n+i\n .adicionarfone(p\n@@ -1796,17 +1796,16 @@\n  return%0A\n-%0A\n  %0A%0A    d\n",
+            "lines": "127"
+        },
+        {
+            "label": "2026-01-24_14-22-46",
+            "content": "@@ -2464,16 +2464,37 @@\n  b%5B2:%5D)%0A\n+            continue%0A\n         \n",
+            "lines": "128"
+        },
+        {
+            "label": "2026-01-24_14-23-11",
+            "content": "@@ -1923,24 +1923,20 @@\n esagenda\n-.append(\n+ = %5B\n i.getNam\n@@ -1934,25 +1934,25 @@\n %5Bi.getName()\n-)\n+%5D\n %0A        ret\n@@ -2464,25 +2464,16 @@\n  b%5B2:%5D)%0A\n-        %0A\n         \n",
+            "lines": "127"
+        },
+        {
+            "label": "2026-01-24_14-26-29",
+            "content": "@@ -2472,34 +2472,25 @@\n :%5D)%0A        \n-else:%0A    \n+%0A\n         cont\n@@ -2505,28 +2505,24 @@\n ntato(b%5B1%5D)%0A\n-    \n         agen\n@@ -2548,28 +2548,24 @@\n to)%0A        \n-    \n contar = len\n@@ -2568,36 +2568,32 @@\n  len(b)%0A        \n-  \n-  \n if contar %3E 3:%0A \n@@ -2591,20 +2591,16 @@\n ar %3E 3:%0A\n-    \n         \n@@ -2625,28 +2625,24 @@\n             \n-    \n for x, i in \n@@ -2671,28 +2671,24 @@\n             \n-    \n cont = i.spl\n@@ -2687,36 +2687,32 @@\n  = i.split(%22:%22)%0A\n-    \n                 \n@@ -2755,38 +2755,30 @@\n 1%5D)%0A        \n-    \n else:%0A\n-    \n             \n@@ -2791,36 +2791,32 @@\n b%5B2%5D.split(%22:%22)%0A\n-    \n             cont\n",
+            "lines": "128"
+        },
+        {
+            "label": "2026-01-24_14-27-07",
+            "content": "@@ -1666,32 +1666,77 @@\n  = f.split(%22:%22)%0A\n+                    if len(partes) == 2:%0A    \n                 \n@@ -1807,16 +1807,18 @@\n return%0A%0A\n+ %0A\n %0A    def\n@@ -2949,17 +2949,16 @@\n mFone%22:%0A\n-%0A\n         \n",
+            "lines": "128"
+        },
+        {
+            "label": "2026-01-24_14-32-17",
+            "content": "@@ -1678,53 +1678,8 @@\n :%22)%0A\n-                    if len(partes) == 2:%0A    \n     \n@@ -2072,191 +2072,8 @@\n     \n-%0A    def remover(self, contato):%0A        for lista in self.contatos:%0A            if lista.getname() == contato:%0A                self.contatos.remove(lista)%0A                return%0A    \n %0A%0Aag\n@@ -2853,16 +2853,37 @@\n c%5B1%5D)%0A  \n+%0A%0A                %0A%0A%0A\n %0A    eli\n@@ -2902,24 +2902,25 @@\n mFone%22:%0A\n+%0A\n         \n agenda.r\n@@ -2915,22 +2915,23 @@\n     \n-agenda\n+contato\n .remover\n (b%5B1\n@@ -2926,22 +2926,31 @@\n .remover\n+fone(int\n (b%5B1%5D)\n+)\n %0A    eli\n",
+            "lines": "127"
+        },
+        {
+            "label": "2026-01-24_14-40-44",
+            "content": "@@ -2202,25 +2202,25 @@\n if lista.get\n-N\n+n\n ame() == con\n",
+            "lines": "128"
+        },
+        {
+            "label": "2026-01-24_14-41-59",
+            "content": "@@ -2143,24 +2143,16 @@\n  contato\n-, indice\n ):%0A     \n@@ -2245,32 +2245,34 @@\n     \n-lista.removerfone(indice\n+self.contatos.remove(lista\n )%0A  \n@@ -3109,17 +3109,16 @@\n mFone%22:%0A\n-%0A\n         \n@@ -3140,21 +3140,9 @@\n b%5B1%5D\n-, int(b%5B2%5D))%0A\n+)\n %0A   \n",
+            "lines": "128"
+        },
+        {
+            "label": "2026-01-24_14-44-03",
+            "content": "@@ -2128,20 +2128,17 @@\n f remove\n-fone\n+r\n (self, c\n@@ -2302,201 +2302,14 @@\n urn%0A\n+\n     %0A%0A\n-    def removercontato(self, contato):%0A        for lista in self.contatos:%0A            if lista.getName() == contato:%0A                self.contatos.remove(lista)%0A                return%0A%0A%0A\n agen\n@@ -3115,16 +3115,17 @@\n mFone%22:%0A\n+%0A\n         \n@@ -3138,20 +3138,16 @@\n .remover\n-fone\n (b%5B1%5D, i\n@@ -3160,74 +3160,8 @@\n %5D))%0A\n-    %0A    elif b%5B0%5D == %22rm%22:%0A        agenda.removercontato(b%5B1%5D)%0A%0A%0A\n %0A   \n",
+            "lines": "130"
+        },
+        {
+            "label": "2026-01-24_14-47-05",
+            "content": "@@ -2120,33 +2120,32 @@\n  %0A    def remove\n-r\n fone(self, conta\n",
+            "lines": "141"
+        },
+        {
+            "label": "2026-01-24_14-47-32",
+            "content": "@@ -2497,225 +2497,8 @@\n urn%0A\n-    %0A%0A    def search(self, letra:str):%0A        resultado = %5B%5D%0A        for i in self.contatos:%0A            if i.getName() == letra:%0A                resultado.append(i)%0A                print(resultado)%0A        return%0A%0A%0A\n %0A%0Aag\n@@ -3419,59 +3419,8 @@\n %5D)%0A%0A\n-    elif b%5B0%5D == %22search%22:%0A        agenda.search()%0A\n %0A%0A  \n",
+            "lines": "141"
+        },
+        {
+            "label": "2026-01-24_14-55-33",
+            "content": "@@ -3681,20 +3681,16 @@\n .search(\n-b%5B1%5D\n )%0A%0A%0A    \n",
+            "lines": "154"
+        },
+        {
+            "label": "2026-01-24_14-55-53",
+            "content": "@@ -679,160 +679,8 @@\n    %0A\n-    def getfones(self):%0A        listafone = %5B%5D%0A        for i in self.__fones:%0A            listafone.append(i.getnumber())%0A        return listafone%0A    %0A\n     \n@@ -1811,128 +1811,8 @@\n rn%0A%0A\n-    def getnumerocontatos(self):%0A        numeroscontato = %5B%5D%0A        for i in self.contatos:%0A            numeroscontato%0A\n %0A   \n@@ -2620,33 +2620,8 @@\n ) ==\n- letra or i.getfones() ==\n  let\n",
+            "lines": "154"
+        },
+        {
+            "label": "2026-01-24_15-01-15",
+            "content": "@@ -2800,24 +2800,47 @@\n letra:str):%0A\n+        resultado = %5B%5D%0A\n         for \n@@ -2941,15 +2941,59 @@\n     \n-print(i\n+resultado.append(i)%0A                print(resultado\n )%0A  \n",
+            "lines": "164"
+        },
+        {
+            "label": "2026-01-24_15-03-53",
+            "content": "@@ -2851,25 +2851,16 @@\n      if \n-letra in \n i.getNam\n@@ -2867,19 +2867,19 @@\n e() \n-or\n+==\n  letra \n-in\n+or\n  i.g\n@@ -2887,16 +2887,25 @@\n tfones()\n+ == letra\n :%0A      \n",
+            "lines": "162"
+        },
+        {
+            "label": "2026-01-24_15-07-11",
+            "content": "@@ -812,20 +812,16 @@\n  return \n-str(\n listafon\n@@ -821,17 +821,16 @@\n istafone\n-)\n %0A    %0A  \n",
+            "lines": "162"
+        },
+        {
+            "label": "2026-01-24_15-10-06",
+            "content": "@@ -2948,173 +2948,8 @@\n rn%0A%0A\n-    def favoritarcontato(self, nome:str):%0A        for i in self.contatos:%0A            if i.getName() == nome:%0A                i.fav()%0A                return%0A    %0A%0A%0A%0A\n %0A%0A%0Aa\n@@ -3161,16 +3161,26 @@\n agenda)%0A\n+    %0A%0A    \n %0A    eli\n@@ -3961,38 +3961,21 @@\n     \n-agenda.favoritarcontato(b%5B1%5D)%0A\n+contato.fav()\n %0A   \n",
+            "lines": "162"
+        },
+        {
+            "label": "2026-01-24_15-12-50",
+            "content": "@@ -624,73 +624,8 @@\n    %0A\n-%0A    def getfavorito(self):%0A        return self.__favorito%0A    %0A%0A\n     \n@@ -3110,137 +3110,11 @@\n    %0A\n-    def favs(self):%0A        for i in self.contatos:%0A            if i.getfavorito():%0A                print(i)%0A        return%0A%0A    \n+%0A%0A%0A\n %0A%0A%0Aa\n@@ -4070,32 +4070,33 @@\n a.search(b%5B1%5D)%0A%0A\n+%0A\n     elif b%5B0%5D ==\n@@ -4151,35 +4151,5 @@\n     \n-elif b%5B0%5D == %22favs%22:%0A        %0A\n %0A\n",
+            "lines": "170"
+        },
+        {
+            "label": "2026-01-24_15-16-10",
+            "content": "@@ -4362,30 +4362,8 @@\n s%22:%0A\n-        agenda.favs()%0A\n     \n",
+            "lines": "179"
+        },
+        {
+            "label": "2026-01-24_15-16-27",
+            "content": "class Fone:\n    def __init__(self, id:str, numbe:str):\n        self.__id = id\n        self.__number = numbe\n\n    def getid(self):\n        return self.__id\n    \n    def getnumber(self):\n        return self.__number\n\n    def validar(self):\n        validos = \"0123456789()-.:\"\n        for c in self.__number:\n            if c not in validos:\n                return False\n        return True\n\n    \n    def __str__(self):\n        return f\"{self.__id}:{self.__number}\"\n\n\n    \nclass Contato:\n    def __init__(self, name:str):\n        self.__favorito: bool = False\n        self.__fones: list[Fone] = []\n        self.__name = name\n    \n\n    def getfavorito(self):\n        return self.__favorito\n    \n\n    def getName(self):\n        return self.__name\n    \n    def getfones(self):\n        listafone = []\n        for i in self.__fones:\n            listafone.append(i.getnumber())\n        return str(listafone)\n    \n    def __str__(self):\n        prefix = \"@\" if self.__favorito else \"-\"\n        tel = [str(f) for f in self.__fones]\n\n        return f\"{prefix} {self.__name} [{', '.join(tel)}]\"\n\n    def adicionarfone(self, nom:str, num:str):\n        self.__fones.append(Fone(nom, num))\n        if self.__fones[-1].validar():\n            return\n        else:\n            print(\"fail: invalid number\")\n            self.__fones.pop(-1)\n            return\n        \n    def removerfone(self, indice):\n        self.__fones.pop(indice)\n    \n    def fav(self):\n        self.__favorito = not self.__favorito\n    \nclass Agenda():\n    def __init__(self):\n        self.contatos: list[Contato] = []\n\n    def __str__(self):\n        agenda =  [str(x) for x in self.contatos]\n        return \"\\n\".join(agenda)\n    \n\n    def adicionarcontatoexistente(self, nome, telefones):\n        for contato in self.contatos:\n            if contato.getName() == nome:\n                for f in telefones:\n                    partes = f.split(\":\")\n                    if len(partes) == 2:\n                        contato.adicionarfone(partes[0], partes[1])\n                return\n\n    def getnumerocontatos(self):\n        numeroscontato = []\n        for i in self.contatos:\n            numeroscontato\n\n    def getnomecontato(self):   \n        nomesagenda = []\n        for i in self.contatos:\n            nomesagenda.append(i.getName())\n        return nomesagenda\n    \n    def adicioanar(self, contato:Contato):\n        self.contatos.append(contato)\n        self.contatos.sort(key=lambda x: x.getName())\n    \n    def removerfone(self, contato, indice):\n        for lista in self.contatos:\n            if lista.getName() == contato:\n                lista.removerfone(indice)\n                return\n    \n\n    def removercontato(self, contato):\n        for lista in self.contatos:\n            if lista.getName() == contato:\n                self.contatos.remove(lista)\n                return\n    \n\n    def search(self, letra:str):\n        for i in self.contatos:\n            if letra in i.getName() or letra in i.getfones():\n                print(i)\n        return\n\n    def favoritarcontato(self, nome:str):\n        for i in self.contatos:\n            if i.getName() == nome:\n                i.fav()\n                return\n    \n    def favs(self):\n        for i in self.contatos:\n            if i.getfavorito():\n                print(i)\n        return\n\n    \n\n\nagenda = Agenda()\ncontato = Contato(\"\")\nfone = Fone(\"\", \"\")\n\nwhile True:\n    a = input()\n    print(\"$\" + a)\n    b = a.split(\" \")\n\n    if b[0] == \"end\":\n        break\n\n    elif b[0] == \"show\":\n        print(agenda)\n\n    elif b[0] == \"add\":\n        if b[1] in agenda.getnomecontato():\n            agenda.adicionarcontatoexistente(b[1], b[2:])\n        else:\n            contato = Contato(b[1])\n            agenda.adicioanar(contato)\n            contar = len(b)\n            if contar > 3:\n                parte = b[2:]\n                for x, i in enumerate(parte):\n                    cont = i.split(\":\")\n                    contato.adicionarfone(cont[0], cont[1])\n            else:\n                adc = b[2].split(\":\")\n                contato.adicionarfone(adc[0], adc[1])\n  \n    elif b[0] == \"rmFone\":\n        agenda.removerfone(b[1], int(b[2]))\n    \n    elif b[0] == \"rm\":\n        agenda.removercontato(b[1])\n\n    elif b[0] == \"search\":\n        agenda.search(b[1])\n\n    elif b[0] == \"tfav\":\n        agenda.favoritarcontato(b[1])\n\n    elif b[0] == \"favs\":\n        agenda.favs()\n        \n\n",
+            "lines": "180"
+        }
+    ]
+}

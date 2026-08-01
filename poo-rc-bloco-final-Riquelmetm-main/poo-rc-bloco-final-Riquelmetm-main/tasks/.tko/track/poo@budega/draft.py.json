@@ -1,0 +1,144 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-17_18-23-09",
+            "content": "@@ -176,22 +176,8 @@\n self\n-, qtdcaixa:int\n ) -%3E\n@@ -207,14 +207,8 @@\n xa: \n-list %5B\n Pess\n@@ -220,156 +220,9 @@\n None\n-%5D\n  = \n-%5BNone%5D * qtdcaixa%0A        self.fila: list%5BPessoa %7C None%5D = %5BNone%5D%0A%0A%0A%0Awhile True:%0A    a = input()%0A    print(%22$%22 + a)%0A    b = a.split(%22 %22)%0A%0A    if b\n %5B%5D\n",
+            "lines": "11"
+        },
+        {
+            "label": "2026-01-17_21-23-22",
+            "content": "@@ -1,19 +1,19 @@\n class \n-Budeg\n+Pesso\n a:%0A    d\n@@ -34,741 +34,286 @@\n lf, \n-qtdcaixa:int) -%3E None:%0A        self.caixa: list %5BPessoa %7C None%5D = %5BNone%5D * qtdcaixa%0A        self.fila: list%5BPessoa %7C None%5D = %5BNone%5D%0A    %0A    def __str__(self) -%3E str:%0A        caixas: list%5Bstr%5D = list(map(lambda pessoa: '-----' if pessoa is None else self.caixa.nome, self.caixa))%0A        strCaixasFinal: str = %22%5B%22 + %22, %22.join(caixas) + %22%5D%22%0A        fila: list%5Bstr%5D = list(map(lambda p: %22%22 if p is None else self.caixa.nome, self.fila))%0A        strFilaFinal: str = %22%5B%22 +%22, %22.join(fila) + %22%5D%22%0A        return f%22C\n+nome:str):%0A        self.nome = nome%0A    %0A    def __str__(self) -%3E str:%0A        return f%22%7Bself.nome%7D%22%0A    %0A%0Aclass Budega:%0A    def __init__(self, qtdcaixa:int) -%3E None:%0A        self.c\n aixa\n-s\n : \n-%7BstrCaixasFinal%7D%5CnEspera: %7BstrFilaFinal%7D%22%0A%0Aclass Pessoa:%0A    def __init__(self, nome:str):%0A        self.nome = nome%0A    %0A    def __str__(self) -%3E str:%0A        return f%22%7Bself.nome%7D%22%0A    %0A%0Acaixa = Budega(1)%0Apessoa\n+list %5BPessoa %7C None%5D = %5BNone%5D * qtdcaixa%0A        self.fila: list%5BPessoa %7C None%5D\n  = \n+%5B\n None\n+%5D%0A%0A%0A\n %0Awhi\n@@ -391,136 +391,5 @@\n f b%5B\n-0%5D == %22end%22:%0A        break%0A    elif b%5B0%5D == %22init%22:%0A        caixa = Budega(int(b%5B1%5D))%0A%0A    elif b%5B0%5D == %22show%22:%0A        print(caixa)\n+%5D\n",
+            "lines": "21"
+        },
+        {
+            "label": "2026-01-17_21-32-51",
+            "content": "@@ -211,20 +211,54 @@\n   caixas\n- = %5B\n+: list%5Bstr%5D = list(map(lambda pessoa: \n '-----' \n@@ -257,24 +257,29 @@\n '-----' if p\n+essoa\n  is None els\n@@ -284,54 +284,145 @@\n lse \n-p.nome for p in self.caixa%5D%0A        fila = %5B''\n+self.caixa.nome, self.caixa))%0A        strCaixasFinal: str = %22%5B%22 + %22, %22.join(caixas) + %22%5D%22%0A        fila: list%5Bstr%5D = list(map(lambda p: %22%22\n  if \n@@ -440,23 +440,24 @@\n lse \n-p.nome for p in\n+self.caixa.nome,\n  sel\n@@ -462,17 +462,18 @@\n elf.fila\n-%5D\n+))\n %0A       \n@@ -477,62 +477,37 @@\n     \n-return f%22Caixas: %5B%7B', '.join(caixas)%7D%5D%5CnEspera: %5B%7B', '\n+strFilaFinal: str = %22%5B%22 +%22, %22\n .joi\n@@ -517,21 +517,23 @@\n ila)\n-%7D\n+ + %22\n %5D%22%0A\n-%0A\n         \n %0A   \n@@ -532,103 +532,66 @@\n     \n-%0A    def arrive(self, pessoa: Pessoa) -%3E None:%0A        self.fila.append(pessoa)%0A        return%0A\n+return f%22Caixas: %7BstrCaixasFinal%7D%5CnEspera: %7BstrFilaFinal%7D%22\n %0A%0Acl\n@@ -954,16 +954,16 @@\n %22show%22:%0A\n+\n         \n@@ -978,107 +978,4 @@\n ixa)\n-%0A    %0A    elif b%5B0%5D == %22arrive%22:%0A        pessoa = Pessoa(b%5B1%5D)%0A        caixa.arrive(pessoa)%0A          %0A\n",
+            "lines": "34"
+        },
+        {
+            "label": "2026-01-17_21-59-04",
+            "content": "@@ -455,23 +455,16 @@\n : Pessoa\n- %7C None\n ) -%3E Non\n",
+            "lines": "43"
+        },
+        {
+            "label": "2026-01-17_21-59-22",
+            "content": "@@ -445,16 +445,18 @@\n lf, pess\n+oa\n : Pessoa\n@@ -502,16 +502,18 @@\n end(pess\n+oa\n )%0A      \n",
+            "lines": "43"
+        },
+        {
+            "label": "2026-01-17_21-59-45",
+            "content": "@@ -1,148 +1,4 @@\n-class Pessoa:%0A    def __init__(self, nome:str):%0A        self.nome = nome%0A    %0A    def __str__(self) -%3E str:%0A        return f%22%7Bself.nome%7D%22%0A    %0A%0A\n clas\n@@ -519,16 +519,158 @@\n eturn%0A%0A%0A\n+class Pessoa:%0A    def __init__(self, nome:str):%0A        self.nome = nome%0A    %0A    def __str__(self) -%3E str:%0A        return f%22%7Bself.nome%7D%22%0A    \n %0A%0Acaixa \n",
+            "lines": "43"
+        },
+        {
+            "label": "2026-01-17_22-00-27",
+            "content": "@@ -300,16 +300,20 @@\n one%5D = %5B\n+None\n %5D%0A    %0A \n",
+            "lines": "45"
+        },
+        {
+            "label": "2026-01-17_22-03-33",
+            "content": "@@ -662,128 +662,8 @@\n rn%0A%0A\n-    def call(self, call:int):%0A        if self.caixa%5Bcall%5D is None:%0A            self.caixa.append(self.fila%5B0%5D)%0A        %0A\n %0A%0A%0Ac\n@@ -1003,61 +1003,11 @@\n     \n-%0A    elif b%5B0%5D  == %22call%22:%0A        caixa.call(int(b%5B1%5D))\n+      \n %0A\n",
+            "lines": "45"
+        },
+        {
+            "label": "2026-01-17_22-30-49",
+            "content": "@@ -752,17 +752,15 @@\n ixa.\n-insert(0,\n+append(\n self\n",
+            "lines": "51"
+        },
+        {
+            "label": "2026-01-17_22-34-23",
+            "content": "@@ -775,37 +775,8 @@\n 0%5D)%0A\n-            self.fila.pop(0)%0A\n     \n",
+            "lines": "51"
+        },
+        {
+            "label": "2026-01-17_22-34-58",
+            "content": "@@ -751,17 +751,18 @@\n aixa\n-%5Bcall%5D = \n+.insert(0,\n self\n@@ -769,16 +769,17 @@\n .fila%5B0%5D\n+)\n %0A       \n",
+            "lines": "52"
+        },
+        {
+            "label": "2026-01-17_22-36-29",
+            "content": "@@ -806,307 +806,14 @@\n     \n-%0A\n     \n-def finish(self, index:int):%0A        for i in range(len(self.caixa)):%0A            if i == index:%0A                cliente = self.caixa%5Bi%5D%0A                self.caixa%5Bi%5D = None%0A                return cliente%0A            else:%0A                print(%22fail: caixa inexistente%22)%0A                return\n+%0A%0A\n %0A%0Aca\n",
+            "lines": "52"
+        },
+        {
+            "label": "2026-01-17_22-43-11",
+            "content": "@@ -1502,63 +1502,4 @@\n %5D))%0A\n-%0A    elif b%5B0%5D == %22finish%22:%0A        caixa.finish(int(b%5B1%5D))\n",
+            "lines": "59"
+        },
+        {
+            "label": "2026-01-17_22-45-01",
+            "content": "@@ -806,105 +806,8 @@\n     \n-        return%0A        else:%0A            print(%22fail: caixa ocupado%22)%0A            return%0A        \n %0A   \n",
+            "lines": "62"
+        },
+        {
+            "label": "2026-01-17_22-45-42",
+            "content": "@@ -703,96 +703,8 @@\n  if \n-not self.fila:%0A            print(%22fail: sem clientes%22)%0A            return%0A%0A        elif \n self\n",
+            "lines": "66"
+        },
+        {
+            "label": "2026-01-17_22-48-33",
+            "content": "@@ -1197,38 +1197,46 @@\n cliente%0A        \n+    \n else:%0A\n+    \n             prin\n@@ -1264,16 +1264,20 @@\n tente%22)%0A\n+    \n         \n",
+            "lines": "70"
+        },
+        {
+            "label": "2026-01-17_22-53-01",
+            "content": "@@ -1025,105 +1025,8 @@\n t):%0A\n-        if self.caixa%5Bindex%5D is None:%0A            print(%22fail: caixa vazio%22)%0A            return%0A%0A\n     \n",
+            "lines": "70"
+        },
+        {
+            "label": "2026-01-17_22-54-09",
+            "content": "@@ -1028,28 +1028,24 @@\n %0A        if \n-not \n self.caixa%5Bi\n@@ -1049,16 +1049,24 @@\n a%5Bindex%5D\n+ is None\n :%0A      \n@@ -1094,19 +1094,13 @@\n ixa \n-inexistente\n+vazio\n %22)%0A \n@@ -1109,32 +1109,33 @@\n          return%0A\n+%0A\n         for i in\n@@ -1294,17 +1294,79 @@\n cliente%0A\n-%0A\n+        else:%0A            print(%22fail: caixa inexistente%22)%0A    \n         \n@@ -1372,16 +1372,17 @@\n  return%0A\n+%0A\n caixa = \n",
+            "lines": "74"
+        },
+        {
+            "label": "2026-01-17_23-02-22",
+            "content": "@@ -1033,60 +1033,32 @@\n     \n-caixa = len(self.caixa) - 1%0A        if index %3E caixa\n+if not self.caixa%5Bindex%5D\n :%0A  \n@@ -1119,34 +1119,16 @@\n  return%0A\n-        else:%0A    \n         \n@@ -1172,20 +1172,16 @@\n         \n-    \n if i == \n@@ -1203,20 +1203,16 @@\n         \n-  \n-  \n cliente \n@@ -1227,20 +1227,16 @@\n aixa%5Bi%5D%0A\n-    \n         \n@@ -1276,28 +1276,24 @@\n             \n-    \n return clien\n@@ -1296,16 +1296,30 @@\n liente%0A%0A\n+        return\n %0Acaixa =\n",
+            "lines": "71"
+        },
+        {
+            "label": "2026-01-17_23-05-08",
+            "content": "@@ -1361,91 +1361,8 @@\n nte%0A\n-            else:%0A                print(%22fail: caixa vazio%22)%0A                return\n %0A%0Aca\n",
+            "lines": "73"
+        },
+        {
+            "label": "2026-01-17_23-05-31",
+            "content": "@@ -1151,87 +1151,8 @@\n urn%0A\n-        elif self.caixa%5Bindex%5D is None:%0A            print(%22fail: caixa vazio%22)%0A\n     \n@@ -1357,16 +1357,77 @@\n cliente%0A\n+            else:%0A                print(%22fail: caixa vazio%22)%0A\n         \n",
+            "lines": "75"
+        },
+        {
+            "label": "2026-01-17_23-07-12",
+            "content": "@@ -1139,32 +1139,111 @@\n          return%0A\n+        elif self.caixa%5Bindex%5D is None:%0A            print(%22fail: caixa vazio%22)%0A\n         else:%0A  \n",
+            "lines": "75"
+        },
+        {
+            "label": "2026-01-17_23-07-34",
+            "content": "@@ -1048,24 +1048,28 @@\n (self.caixa)\n+ - 1\n %0A        if \n",
+            "lines": "73"
+        },
+        {
+            "label": "2026-01-17_23-10-00",
+            "content": "@@ -1352,16 +1352,39 @@\n  cliente\n+%0A                return\n %0A%0Acaixa \n",
+            "lines": "73"
+        },
+        {
+            "label": "2026-01-17_23-10-43",
+            "content": "@@ -1056,12 +1056,8 @@\n ixa)\n- - 1\n %0A   \n",
+            "lines": "72"
+        },
+        {
+            "label": "2026-01-17_23-11-00",
+            "content": "@@ -1151,81 +1151,8 @@\n urn%0A\n-        if self.caixa%5Bi%5D is None:%0A            print(%22fail: caixa vazio%22)%0A\n     \n",
+            "lines": "72"
+        },
+        {
+            "label": "2026-01-17_23-11-56",
+            "content": "@@ -1170,20 +1170,16 @@\n .caixa%5Bi\n-ndex\n %5D is Non\n",
+            "lines": "74"
+        },
+        {
+            "label": "2026-01-17_23-12-05",
+            "content": "class Pessoa:\n    def __init__(self, nome:str):\n        self.nome = nome\n    \n    def __str__(self) -> str:\n        return f\"{self.nome}\"\n    \n\nclass Budega:\n    def __init__(self, qtdcaixa:int) -> None:\n        self.caixa: list [Pessoa | None] = [None] * qtdcaixa\n        self.fila: list[Pessoa | None] = []\n    \n    def __str__(self) -> str:\n        caixas = ['-----' if p is None else p.nome for p in self.caixa]\n        fila = ['' if p is None else p.nome for p in self.fila]\n        return f\"Caixas: [{', '.join(caixas)}]\\nEspera: [{', '.join(fila)}]\"\n\n        \n    def arrive(self, pess: Pessoa | None) -> None:\n        self.fila.append(pess)\n        return\n\n    def call(self, call:int):\n        if not self.fila:\n            print(\"fail: sem clientes\")\n            return\n\n        elif self.caixa[call] is None:\n            self.caixa[call] = self.fila[0]\n            self.fila.pop(0)\n            return\n        else:\n            print(\"fail: caixa ocupado\")\n            return\n        \n    def finish(self, index:int):\n        caixa = len(self.caixa) - 1\n        if index > caixa:\n            print(\"fail: caixa inexistente\")\n            return\n        if self.caixa[index] is None:\n            print(\"fail: caixa vazio\")\n        else:\n            for i in range(len(self.caixa)):\n                if i == index:\n                    cliente = self.caixa[i]\n                    self.caixa[i] = None\n                    return cliente\n\ncaixa = Budega(1)\npessoa = None\nwhile True:\n    a = input()\n    print(\"$\" + a)\n    b = a.split(\" \")\n\n    if b[0] == \"end\":\n        break\n    elif b[0] == \"init\":\n        caixa = Budega(int(b[1]))\n\n    elif b[0] == \"show\":\n        print(caixa)\n    \n    elif b[0] == \"arrive\":\n        pessoa = Pessoa(b[1])\n        caixa.arrive(pessoa)\n    \n    elif b[0]  == \"call\":\n        caixa.call(int(b[1]))\n\n    elif b[0] == \"finish\":\n        caixa.finish(int(b[1]))",
+            "lines": "74"
+        }
+    ]
+}

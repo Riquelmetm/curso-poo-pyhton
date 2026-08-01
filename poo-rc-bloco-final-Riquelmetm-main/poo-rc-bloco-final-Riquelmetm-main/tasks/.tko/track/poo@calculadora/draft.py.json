@@ -1,0 +1,69 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-08_19-39-37",
+            "content": "@@ -37,18 +37,8 @@\n self\n-, bate:int\n ):%0A \n@@ -59,17 +59,16 @@\n teria = \n-0\n %0A       \n@@ -72,321 +72,4 @@\n     \n-self.bateriamax  = bate%0A        self.display = 0%0A    %0A    def __str__(self) -%3E str:%0A        return f%22display = %7Bself.display:.2f%7D, battery = %7Bself.bateria%7D%22%0A    %0A    def recarregar(self, carga:int):%0A        self.bateria += carga%0A        if self.bateria %3E= self.bateriamax:%0A            self.bateria = self.bateriamax%0A%0A\n",
+            "lines": "4"
+        },
+        {
+            "label": "2026-01-08_19-43-09",
+            "content": "@@ -399,483 +399,5 @@\n max%0A\n-            return%0A        return%0A%0A    def somar(self, a:int, b:int):%0A        if self.bateria %3C= 0:%0A            print(%22fail: bateria insuficiente%22)%0A            return%0A        else:%0A            self.display = a + b%0A%0A%0A    def dividir(self, den:int, num:int):%0A        if den == 0:%0A            print(%22fail: divisao por zero%22)%0A            return%0A        %0A        elif self.bateria %3C= 0:%0A            print(%22fail: bateria insuficiente%22)%0A            return%0A        self.display = num/den\n+%0A\n",
+            "lines": "14"
+        },
+        {
+            "label": "2026-01-08_19-48-14",
+            "content": "@@ -271,17 +271,16 @@\n f, carga\n-a\n :int):%0A \n@@ -307,17 +307,16 @@\n += carga\n-a\n %0A       \n@@ -450,17 +450,17 @@\n r(self, \n-c\n+a\n :int, b:\n@@ -603,17 +603,17 @@\n splay = \n-c\n+a\n  + b%0A%0A%0A \n@@ -836,32 +836,32 @@\n          return%0A\n+\n         self.dis\n@@ -878,647 +878,4 @@\n /den\n-%0A        return self.display%0A    %0A    %0Adef main():%0A    while True:%0A        z = input()%0A        print(%22$%22 + z)%0A        a = z.split(%22 %22)%0A%0A        if a%5B0%5D == %22init%22:%0A            carga  = int(a%5B1%5D)%0A            calculadora = Calculadora(carga)%0A        %0A        elif a%5B0%5D == %22show%22:%0A            print(calculadora)%0A        %0A        elif a%5B0%5D == %22end%22:%0A            break%0A%0A        elif a%5B0%5D == %22charge%22:%0A            cargaa = int(a%5B1%5D)%0A            calculadora.recarregar(cargaa)%0A        %0A        elif a%5B0%5D == %22sum%22:%0A            c = int(a%5B1%5D)%0A            b = int(a%5B2%5D)%0A            calculadora.somar(c, b)%0A        %0A        elif a%5B0%5D == %22div%22:%0A            \n",
+            "lines": "33"
+        },
+        {
+            "label": "2026-01-08_19-55-43",
+            "content": "@@ -639,20 +639,20 @@\n lf, \n-num\n+den\n :int, \n-den\n+num\n :int\n@@ -1523,96 +1523,4 @@\n     \n-den = int(a%5B2%5D)%0A            num = int(a%5B1%5D)%0A            calculadora.dividir(num, den)%0Amain()\n",
+            "lines": "63"
+        },
+        {
+            "label": "2026-01-08_19-57-43",
+            "content": "@@ -615,37 +615,8 @@\n + b%0A\n-            self.bateria -=1%0A\n %0A%0A  \n@@ -881,33 +881,8 @@\n den%0A\n-        self.bateria -=1%0A\n     \n",
+            "lines": "66"
+        },
+        {
+            "label": "2026-01-08_19-59-33",
+            "content": "@@ -962,22 +962,8 @@\n play\n-, self.bateria\n %0A   \n",
+            "lines": "68"
+        },
+        {
+            "label": "2026-01-08_20-00-20",
+            "content": "@@ -875,34 +875,16 @@\n  return%0A\n-        else:%0A    \n         \n@@ -906,36 +906,32 @@\n num/den%0A        \n-   \n- \n self.bateria -= \n@@ -933,15 +933,10 @@\n a -=\n- \n 1%0A\n-    \n     \n",
+            "lines": "68"
+        },
+        {
+            "label": "2026-01-08_20-00-52",
+            "content": "@@ -640,35 +640,16 @@\n ria -=1%0A\n-            return%0A\n %0A%0A    de\n@@ -968,24 +968,51 @@\n       return\n+ self.display, self.bateria\n %0A    %0A    %0Ad\n",
+            "lines": "69"
+        },
+        {
+            "label": "2026-01-08_20-01-30",
+            "content": "@@ -929,20 +929,25 @@\n elf.\n-bateria -= 1\n+display = num/den\n %0A   \n@@ -960,33 +960,28 @@\n    self.\n-display = num/den\n+bateria -= 1\n %0A       \n",
+            "lines": "70"
+        },
+        {
+            "label": "2026-01-08_20-02-01",
+            "content": "@@ -937,24 +937,10 @@\n ria \n-= self.bateria \n -\n+=\n  1%0A \n",
+            "lines": "70"
+        },
+        {
+            "label": "2026-01-08_20-02-56",
+            "content": "@@ -771,38 +771,8 @@\n o%22)%0A\n-            self.bateria -= 1%0A\n     \n",
+            "lines": "70"
+        },
+        {
+            "label": "2026-01-08_20-03-19",
+            "content": "@@ -1062,41 +1062,8 @@\n ():%0A\n-    calculadora = Calculadora(0)%0A\n     \n",
+            "lines": "71"
+        },
+        {
+            "label": "2026-01-15_19-26-29",
+            "content": "class Calculadora:\n    def __init__(self, bate:int):\n        self.bateria = 0\n        self.bateriamax  = bate\n        self.display = 0\n    \n    def __str__(self) -> str:\n        return f\"display = {self.display:.2f}, battery = {self.bateria}\"\n    \n    def recarregar(self, cargaa:int):\n        self.bateria += cargaa\n        if self.bateria >= self.bateriamax:\n            self.bateria = self.bateriamax\n            return\n        return\n\n    def somar(self, c:int, b:int):\n        if self.bateria <= 0:\n            print(\"fail: bateria insuficiente\")\n            return\n        else:\n            self.display = c + b\n            self.bateria -=1\n            return\n\n\n    def dividir(self, num:int, den:int):\n        if den == 0:\n            print(\"fail: divisao por zero\")\n            self.bateria -= 1\n            return\n        \n        elif self.bateria <= 0:\n            print(\"fail: bateria insuficiente\")\n            return\n        else:\n            self.bateria = self.bateria - 1\n            self.display = num/den\n            return\n    \n    \ndef main():\n    calculadora = Calculadora(0)\n    while True:\n        z = input()\n        print(\"$\" + z)\n        a = z.split(\" \")\n\n        if a[0] == \"init\":\n            carga  = int(a[1])\n            calculadora = Calculadora(carga)\n        \n        elif a[0] == \"show\":\n            print(calculadora)\n        \n        elif a[0] == \"end\":\n            break\n\n        elif a[0] == \"charge\":\n            cargaa = int(a[1])\n            calculadora.recarregar(cargaa)\n        \n        elif a[0] == \"sum\":\n            c = int(a[1])\n            b = int(a[2])\n            calculadora.somar(c, b)\n        \n        elif a[0] == \"div\":\n            den = int(a[2])\n            num = int(a[1])\n            calculadora.dividir(num, den)\nmain()",
+            "lines": "72"
+        }
+    ]
+}

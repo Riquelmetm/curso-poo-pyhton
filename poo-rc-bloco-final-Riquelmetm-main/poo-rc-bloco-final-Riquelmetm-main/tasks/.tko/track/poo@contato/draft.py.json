@@ -1,0 +1,104 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-24_09-53-32",
+            "content": "@@ -1,418 +1,4 @@\n clas\n-s Fone:%0A    def __init__(self, id:str, numbe:str):%0A        self.__id = id%0A        self.__number = numbe%0A%0A    def getiid(self):%0A        return self.__id%0A%0A    def getnumber(self):%0A        return self.__number%0A    %0A    def __str__(self):%0A        return f%22%7Bself.getiid()%7D:%7Bself.getnumber()%7D%22%0A%0A%0A    %0Aclass Contato:%0A    def __init__(self):%0A        self.favorito: bool = False%0A        self.fones: list%5BFone%5D = %5B%5D%0A        \n",
+            "lines": "1"
+        },
+        {
+            "label": "2026-01-24_10-06-20",
+            "content": "@@ -332,18 +332,8 @@\n self\n-, name:str\n ):%0A \n@@ -415,151 +415,4 @@\n     \n-self.name = name%0A    %0A    def __str__(self):%0A        tel = %5B%5D%0A        for i in self.fones:%0A            tel.append(str(i))%0A%0A        return f%22%7Btel%7D%22%0A\n",
+            "lines": "21"
+        },
+        {
+            "label": "2026-01-24_10-14-40",
+            "content": "@@ -148,21 +148,16 @@\n elf.__id\n-%0A    \n %0A%0A    de\n@@ -208,183 +208,8 @@\n ber%0A\n-%0A    def validar(self):%0A        validos = %5B%220123456789()-%22%5D%0A        for c in validos:%0A            if c not in self.__number:%0A                return False%0A        return True%0A%0A\n     \n@@ -478,576 +478,98 @@\n     \n-prefix = %22@%22 if self.favorito else %22-%22%0A        tel = %5Bstr(f) for f in self.fones%5D%0A%0A        return f%22%7Bprefix%7D %7Bself.name%7D %5B%7B', '.join(tel)%7D%5D%22%0A%0A    def adicionar(self, nom:str, num:str):%0A        self.fones.isvalid(num)%0A        self.fones.append(Fone(nom, num))%0A%0A%0A    %0A%0A%0Acontato = Contato(%22%22)%0Awhile True:%0A    a = input()%0A    print(%22$%22 + a)%0A    b = a.split(%22 %22)%0A%0A    if b%5B0%5D == %22end%22:%0A        break%0A%0A    elif b%5B0%5D == %22show%22:%0A        print(contato)%0A    %0A    elif b%5B0%5D == %22init%22:%0A        contato = Contato(b%5B1%5D)%0A    %0A    elif b%5B0%5D == %22add%22:%0A        contato.adicionar(b%5B1%5D, b%5B2%5D)\n+tel = %5B%5D%0A        for i in self.fones:%0A            tel.append(str(i))%0A%0A        return f%22%7Btel%7D%22%0A\n",
+            "lines": "28"
+        },
+        {
+            "label": "2026-01-24_10-55-33",
+            "content": "@@ -835,24 +835,56 @@\n , num:str):%0A\n+        self.fones.isvalid(num)%0A\n         self\n@@ -948,28 +948,8 @@\n %22%22)%0A\n-fone = Fone(%22%22, %22%22)%0A\n whil\n@@ -1201,98 +1201,33 @@\n     \n-if fone.isvalid(b%5B2%5D):%0A            fone = Fone(b%5B1%5D, b%5B2%5D)%0A            contato.adicionar(fone\n+contato.adicionar(b%5B1%5D, b%5B2%5D\n )\n",
+            "lines": "62"
+        },
+        {
+            "label": "2026-01-24_10-57-36",
+            "content": "@@ -324,27 +324,24 @@\n in self.\n-get\n+__\n number\n-()\n :%0A      \n",
+            "lines": "64"
+        },
+        {
+            "label": "2026-01-24_10-58-44",
+            "content": "@@ -1196,23 +1196,23 @@\n if fone.\n+is\n valid\n-ar\n (b%5B2%5D):%0A\n",
+            "lines": "64"
+        },
+        {
+            "label": "2026-01-24_10-59-03",
+            "content": "@@ -865,125 +865,31 @@\n nes.\n-validar(num)%0A        self.fones.append(Fone(nom, num))%0A%0A    def remover(self, indice):%0A        self.fones.pop(indice)\n+append(Fone(nom, num))%0A\n %0A%0A  \n@@ -1192,93 +1192,98 @@\n     \n-contato.adicionar(b%5B1%5D, b%5B2%5D)%0A%0A    elif b%5B0%5D == %22rm%22:%0A        contato.remover(int(b%5B1%5D))%0A\n+if fone.validar(b%5B2%5D):%0A            fone = Fone(b%5B1%5D, b%5B2%5D)%0A            contato.adicionar(fone)\n",
+            "lines": "64"
+        },
+        {
+            "label": "2026-01-24_11-02-51",
+            "content": "@@ -865,30 +865,20 @@\n nes.\n-append(Fone(nom, \n+validar(\n num)\n-)\n %0A   \n@@ -896,73 +896,32 @@\n ones\n-%5B-1%5D.validar()%0A        self.fones.pop(-1)%0A        return%0A        \n+.append(Fone(nom, num))%0A\n %0A   \n",
+            "lines": "68"
+        },
+        {
+            "label": "2026-01-24_11-05-13",
+            "content": "@@ -892,19 +892,16 @@\n         \n-if \n self.fon\n@@ -920,28 +920,8 @@\n ar()\n-:%0A            return\n %0A   \n",
+            "lines": "70"
+        },
+        {
+            "label": "2026-01-24_11-07-47",
+            "content": "@@ -944,26 +944,8 @@\n urn%0A\n-        else:%0A    \n     \n@@ -967,20 +967,16 @@\n pop(-1)%0A\n-    \n         \n",
+            "lines": "71"
+        },
+        {
+            "label": "2026-01-24_11-08-10",
+            "content": "@@ -884,16 +884,136 @@\n , num))%0A\n+        if self.fones%5B-1%5D.validar():%0A            return%0A        else:%0A            self.fones.pop(-1)%0A            return%0A\n         \n",
+            "lines": "72"
+        },
+        {
+            "label": "2026-01-24_11-08-29",
+            "content": "@@ -251,16 +251,17 @@\n lidos = \n+%5B\n %220123456\n@@ -267,16 +267,17 @@\n 6789()-%22\n+%5D\n %0A       \n@@ -888,128 +888,8 @@\n m))%0A\n-        if self.fones%5B-1%5D.validar():%0A            return%0A        else:%0A            self.fones.pop(-1)%0A            return%0A\n     \n",
+            "lines": "67"
+        },
+        {
+            "label": "2026-01-24_11-11-22",
+            "content": "@@ -284,32 +284,23 @@\n or c in \n-self.getnumber()\n+validos\n :%0A      \n@@ -313,31 +313,40 @@\n if c not in \n-validos\n+self.getnumber()\n :%0A          \n",
+            "lines": "72"
+        },
+        {
+            "label": "2026-01-24_11-14-48",
+            "content": "@@ -956,50 +956,8 @@\n se:%0A\n-            print(%22fail: invalid number%22)%0A\n     \n",
+            "lines": "72"
+        },
+        {
+            "label": "2026-01-24_11-15-14",
+            "content": "@@ -265,17 +265,16 @@\n 56789()-\n-.\n %22%0A      \n",
+            "lines": "73"
+        },
+        {
+            "label": "2026-01-24_11-15-37",
+            "content": "@@ -1119,74 +1119,8 @@\n ice)\n-%0A    %0A    def fav(self):%0A        self.favorito = not self.favorito\n %0A%0A  \n",
+            "lines": "73"
+        },
+        {
+            "label": "2026-01-24_11-15-58",
+            "content": "@@ -648,18 +648,16 @@\n (self):%0A\n-%0A%0A\n         \n@@ -1578,55 +1578,4 @@\n %5D))%0A\n-    elif b%5B0%5D == %22fav%22:%0A        contato.fav()%0A    %0A\n",
+            "lines": "76"
+        },
+        {
+            "label": "2026-01-24_11-22-00",
+            "content": "@@ -1594,17 +1594,16 @@\n %5B0%5D == %22\n-t\n fav%22:%0A  \n",
+            "lines": "81"
+        },
+        {
+            "label": "2026-01-24_11-22-17",
+            "content": "@@ -640,32 +640,34 @@\n  __str__(self):%0A\n+%0A%0A\n         prefix =\n",
+            "lines": "81"
+        },
+        {
+            "label": "2026-01-24_12-16-04",
+            "content": "class Fone:\n    def __init__(self, id:str, numbe:str):\n        self.__id = id\n        self.__number = numbe\n\n    def getiid(self):\n        return self.__id\n    \n\n    def getnumber(self):\n        return self.__number\n\n    def validar(self):\n        validos = \"0123456789()-.\"\n        for c in self.getnumber():\n            if c not in validos:\n                return False\n        return True\n\n    \n    def __str__(self):\n        return f\"{self.getiid()}:{self.getnumber()}\"\n\n\n    \nclass Contato:\n    def __init__(self, name:str):\n        self.favorito: bool = False\n        self.fones: list[Fone] = []\n        self.name = name\n    \n    def __str__(self):\n        prefix = \"@\" if self.favorito else \"-\"\n        tel = [str(f) for f in self.fones]\n\n        return f\"{prefix} {self.name} [{', '.join(tel)}]\"\n\n    def adicionar(self, nom:str, num:str):\n        self.fones.append(Fone(nom, num))\n        if self.fones[-1].validar():\n            return\n        else:\n            print(\"fail: invalid number\")\n            self.fones.pop(-1)\n            return\n        \n    def remover(self, indice):\n        self.fones.pop(indice)\n    \n    def fav(self):\n        self.favorito = not self.favorito\n\n    \n\n\ncontato = Contato(\"\")\nfone = Fone(\"\", \"\")\nwhile True:\n    a = input()\n    print(\"$\" + a)\n    b = a.split(\" \")\n\n    if b[0] == \"end\":\n        break\n\n    elif b[0] == \"show\":\n        print(contato)\n    \n    elif b[0] == \"init\":\n        contato = Contato(b[1])\n    \n    elif b[0] == \"add\":\n        contato.adicionar(b[1], b[2])\n\n    elif b[0] == \"rm\":\n        contato.remover(int(b[1]))\n    elif b[0] == \"tfav\":\n        contato.fav()\n    \n",
+            "lines": "79"
+        }
+    ]
+}

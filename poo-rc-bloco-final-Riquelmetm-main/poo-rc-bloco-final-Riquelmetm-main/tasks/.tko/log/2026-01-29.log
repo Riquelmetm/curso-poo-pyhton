@@ -1,0 +1,13 @@
+2026-01-29 23:45:37, MOVE, v:1, k:poo@array, mode:PICK
+2026-01-29 23:45:37, EXEC, v:1, k:poo@array, mode:LOCK, rate:0, size:23
+2026-01-29 23:47:45, MOVE, v:1, k:poo@array, mode:BACK
+2026-01-29 23:49:35, MOVE, v:1, k:poo@array, mode:PICK
+2026-01-29 23:49:36, EXEC, v:1, k:poo@array, mode:LOCK, rate:0, size:13
+2026-01-29 23:50:50, EXEC, v:1, k:poo@array, mode:LOCK, rate:0, size:20
+2026-01-29 23:51:04, EXEC, v:1, k:poo@array, mode:LOCK, rate:0, size:20
+2026-01-29 23:51:25, EXEC, v:1, k:poo@array, mode:LOCK, rate:0, size:20
+2026-01-29 23:52:20, EXEC, v:1, k:poo@array, mode:LOCK, rate:0, size:25
+2026-01-29 23:53:28, EXEC, v:1, k:poo@array, mode:LOCK, rate:0, size:38
+2026-01-29 23:53:42, MOVE, v:1, k:poo@array, mode:BACK
+2026-01-29 23:54:08, SELF, v:1, k:poo@array, rate:30
+2026-01-29 23:54:30, SELF, v:1, k:poo@array, rate:30, alone:10

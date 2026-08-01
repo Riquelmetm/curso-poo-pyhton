@@ -1,0 +1,12 @@
+2026-01-20 15:25:11, MOVE, v:1, k:poo@tabuleiro, mode:DOWN
+2026-01-20 15:25:29, MOVE, v:1, k:poo@tabuleiro, mode:PICK
+2026-01-20 15:25:29, EXEC, v:1, k:poo@tabuleiro, mode:FULL, rate:0, size:2
+2026-01-20 15:25:39, EXEC, v:1, k:poo@tabuleiro, mode:FULL, rate:0, size:0
+2026-01-20 15:25:39, MOVE, v:1, k:poo@tabuleiro, mode:BACK
+2026-01-20 19:41:22, MOVE, v:1, k:poo@tabuleiro, mode:PICK
+2026-01-20 19:41:24, EXEC, v:1, k:poo@tabuleiro, mode:FULL, rate:0
+2026-01-20 19:41:24, MOVE, v:1, k:poo@tabuleiro, mode:BACK
+2026-01-20 19:41:31, MOVE, v:1, k:poo@tabuleiro, mode:PICK
+2026-01-20 19:41:32, EXEC, v:1, k:poo@tabuleiro, mode:FULL, rate:0
+2026-01-20 19:41:43, EXEC, v:1, k:poo@tabuleiro, mode:FULL, rate:0
+2026-01-20 19:41:44, MOVE, v:1, k:poo@tabuleiro, mode:BACK

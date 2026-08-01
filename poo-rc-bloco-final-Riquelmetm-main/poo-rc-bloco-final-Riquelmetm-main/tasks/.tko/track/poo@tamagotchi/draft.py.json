@@ -1,0 +1,114 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-17_16-56-24",
+            "content": "@@ -397,24 +397,8 @@\n self\n-, pet: Tamagochi\n ):%0A \n@@ -427,14 +427,8 @@\n ochi\n- = pet\n %0A   \n@@ -524,20 +524,16 @@\n  = Game(\n-tama\n )%0Awhile \n@@ -725,20 +725,16 @@\n  = Game(\n-tama\n )%0A    %0A \n",
+            "lines": "36"
+        },
+        {
+            "label": "2026-01-17_16-59-18",
+            "content": "@@ -515,126 +515,8 @@\n %7D%22%0A%0A\n-    def play(self):%0A        self.pet.energy -= 2%0A        self.pet.clean -= 3%0A        self.pet.age += 1%0A        return%0A\n %0Atam\n",
+            "lines": "36"
+        },
+        {
+            "label": "2026-01-17_17-01-27",
+            "content": "@@ -928,45 +928,4 @@\n ame)\n-%0A%0A    elif b%5B0%5D == %22play%22:%0A        game.p\n",
+            "lines": "41"
+        },
+        {
+            "label": "2026-01-17_17-01-50",
+            "content": "@@ -969,9 +969,4 @@\n me.p\n-lay()\n",
+            "lines": "44"
+        },
+        {
+            "label": "2026-01-17_17-01-52",
+            "content": "@@ -634,102 +634,8 @@\n rn%0A%0A\n-    def dormir(self):%0A        self.pet.energy = self.pet.energymax%0A        self.pet.age += 3%0A%0A\n tama\n@@ -974,57 +974,4 @@\n ay()\n-%0A    %0A    elif b%5B0%5D == %22sleep%22:%0A        game.dormir()\n",
+            "lines": "44"
+        },
+        {
+            "label": "2026-01-17_17-04-18",
+            "content": "@@ -725,9 +725,9 @@\n  += \n-6\n+3\n %0A%0Ata\n",
+            "lines": "51"
+        },
+        {
+            "label": "2026-01-17_17-04-39",
+            "content": "@@ -726,133 +726,8 @@\n += 6\n-%0A    %0A    def shower(self):%0A        self.pet.energy -= 3%0A        self.pet.clean = self.pet.cleanmax%0A        self.pet.age += 2\n %0A%0Ata\n",
+            "lines": "51"
+        },
+        {
+            "label": "2026-01-17_17-12-27",
+            "content": "@@ -1246,50 +1246,4 @@\n ir()\n-%0A    %0A    elif b%5B0%5D == %22shower%22:%0A        game.\n",
+            "lines": "56"
+        },
+        {
+            "label": "2026-01-17_17-13-03",
+            "content": "@@ -1292,12 +1292,4 @@\n ame.\n-shower()\n",
+            "lines": "59"
+        },
+        {
+            "label": "2026-01-17_17-13-05",
+            "content": "@@ -656,82 +656,8 @@\n f):%0A\n-        oi = self.pet.energymax - 5%0A        if self.pet.energy %3C= oi:%0A    \n     \n@@ -693,28 +693,24 @@\n t.energymax%0A\n-    \n         self\n@@ -727,68 +727,8 @@\n = 6%0A\n-            return%0A        print(%22fail: nao esta com sono%22)%0A\n     \n",
+            "lines": "59"
+        },
+        {
+            "label": "2026-01-17_17-15-22",
+            "content": "@@ -543,508 +543,120 @@\n     \n-if self.pet.energy == 0:%0A            print(%22fail: pet esta morto%22)%0A            return%0A        if self.pet.clean == 0:%0A            print(%22fail: pet morreu de sujeira%22)%0A            return%0A        self.pet.energy -= 2%0A        self.pet.clean -= 3%0A        self.pet.age += 1%0A        return%0A%0A    def dormir(self):%0A        if self.pet.energy == 0:%0A            print(%22fail: pet esta morto%22)%0A            return%0A        if self.pet.clean == 0:%0A            print(%22fail: pet morreu de sujeira%22)%0A            return\n+self.pet.energy -= 2%0A        self.pet.clean -= 3%0A        self.pet.age += 1%0A        return%0A%0A    def dormir(self):\n %0A   \n@@ -892,202 +892,8 @@\n f):%0A\n-        if self.pet.energy == 0:%0A            print(%22fail: pet esta morto%22)%0A            return%0A        if self.pet.clean == 0:%0A            print(%22fail: pet morreu de sujeira%22)%0A            return%0A\n     \n",
+            "lines": "63"
+        },
+        {
+            "label": "2026-01-17_17-19-19",
+            "content": "@@ -531,17 +531,16 @@\n (self):%0A\n-%0A\n         \n@@ -546,178 +546,8 @@\n  if \n-self.pet.clean %3E 0 and self.pet.energy %3E0:%0A            self.pet.energy -= 2%0A            self.pet.clean -= 3%0A            self.pet.age += 1%0A            return%0A        elif \n self\n@@ -633,18 +633,16 @@\n         \n-el\n if self.\n@@ -698,32 +698,32 @@\n eu de sujeira%22)%0A\n-\n             retu\n@@ -717,32 +717,115 @@\n          return%0A\n+        self.pet.energy -= 2%0A        self.pet.clean -= 3%0A        self.pet.age += 1%0A\n         return%0A%0A\n",
+            "lines": "81"
+        },
+        {
+            "label": "2026-01-17_17-24-30",
+            "content": "@@ -681,32 +681,53 @@\n ge += 1%0A        \n+    return%0A        el\n if self.pet.ener\n@@ -796,32 +796,34 @@\n  return%0A        \n+el\n if self.pet.clea\n",
+            "lines": "84"
+        },
+        {
+            "label": "2026-01-17_17-25-24",
+            "content": "@@ -535,44 +535,17 @@\n f):%0A\n-        if self.pet.alive:%0A \n+%0A\n         \n    i\n@@ -532,35 +532,32 @@\n self):%0A%0A        \n-   \n if self.pet.clea\n@@ -586,20 +586,16 @@\n rgy %3E0:%0A\n-    \n         \n@@ -623,36 +623,32 @@\n = 2%0A            \n-    \n self.pet.clean -\n@@ -655,36 +655,32 @@\n = 3%0A            \n-   \n- \n self.pet.age += \n@@ -681,20 +681,16 @@\n ge += 1%0A\n-    \n         \n@@ -718,51 +718,8 @@\n  0:%0A\n-                self.pet.alive = False%0A    \n     \n@@ -760,36 +760,32 @@\n o%22)%0A            \n-    \n return%0A         \n@@ -779,28 +779,24 @@\n urn%0A        \n-  \n-  \n if self.pet.\n@@ -811,66 +811,8 @@\n  0:%0A\n-                self.pet.alive = False               %0A    \n     \n@@ -872,76 +872,15 @@\n     \n-    \n return%0A\n-        else:%0A            print(%22fail: pet esta morto%22)%0A%0A\n     \n",
+            "lines": "83"
+        },
+        {
+            "label": "2026-01-17_17-27-35",
+            "content": "@@ -1133,40 +1133,8 @@\n f):%0A\n-        if self.pet.alive:%0A%0A    \n     \n@@ -1154,36 +1154,32 @@\n et.energy == 0:%0A\n-    \n             prin\n@@ -1212,39 +1212,31 @@\n             \n-  \n-  \n return%0A\n-    \n         if s\n@@ -1247,36 +1247,32 @@\n pet.clean == 0:%0A\n-    \n             prin\n@@ -1312,39 +1312,31 @@\n             \n-    \n return%0A\n-    \n         oi =\n@@ -1359,36 +1359,32 @@\n max - 5%0A        \n- \n-   \n if self.pet.ener\n@@ -1393,20 +1393,16 @@\n  %3C= oi:%0A\n-    \n         \n@@ -1446,36 +1446,32 @@\n max%0A            \n-   \n- \n self.pet.age += \n@@ -1480,39 +1480,31 @@\n             \n-    \n return%0A\n-    \n         prin\n@@ -1536,83 +1536,8 @@\n o%22)%0A\n-            return%0A        else:%0A            print(%22fail: pet esta morto%22)%0A\n     \n",
+            "lines": "88"
+        },
+        {
+            "label": "2026-01-17_17-28-58",
+            "content": "@@ -1714,40 +1714,8 @@\n f):%0A\n-        if self.pet.alive:%0A%0A    \n     \n@@ -1747,36 +1747,32 @@\n  0:%0A            \n-   \n- \n print(%22fail: pet\n@@ -1793,39 +1793,31 @@\n             \n-    \n return%0A\n-    \n         if s\n@@ -1840,36 +1840,32 @@\n  0:%0A            \n-    \n print(%22fail: pet\n@@ -1889,36 +1889,32 @@\n a%22)%0A            \n-    \n return%0A         \n@@ -1904,36 +1904,32 @@\n  return%0A        \n- \n-   \n self.pet.energy \n@@ -1929,28 +1929,24 @@\n energy -= 3%0A\n-    \n         self\n@@ -1976,36 +1976,32 @@\n leanmax%0A        \n-  \n-  \n self.pet.age += \n@@ -2005,83 +2005,8 @@\n += 2\n-%0A            return%0A        else:%0A            print(%22fail: pet esta morto%22)\n %0A%0Ata\n",
+            "lines": "93"
+        },
+        {
+            "label": "2026-01-17_17-29-39",
+            "content": "@@ -1188,17 +1188,17 @@\n .energy \n-%3C\n+=\n = 0:%0A   \n@@ -1231,67 +1231,20 @@\n pet \n-morreu de fraqueza%22)%0A                self.pet.alive = False\n+esta morto%22)\n %0A   \n@@ -1293,17 +1293,17 @@\n t.clean \n-%3C\n+=\n = 0:%0A   \n@@ -1356,47 +1356,8 @@\n a%22)%0A\n-                self.pet.alive = False%0A\n     \n",
+            "lines": "98"
+        },
+        {
+            "label": "2026-01-17_17-31-04",
+            "content": "@@ -746,33 +746,33 @@\n self.pet.energy \n-%3C\n+=\n = 0:%0A           \n@@ -890,33 +890,33 @@\n  self.pet.clean \n-%3C\n+=\n = 0:%0A           \n@@ -1223,36 +1223,83 @@\n (%22fail: pet \n-esta morto%22)\n+morreu de fraqueza%22)%0A                self.pet.alive = False\n %0A           \n@@ -1391,32 +1391,71 @@\n eu de sujeira%22)%0A\n+                self.pet.alive = False%0A\n                 \n",
+            "lines": "100"
+        },
+        {
+            "label": "2026-01-17_17-32-13",
+            "content": "@@ -832,26 +832,22 @@\n il: \n-morreu de fraqueza\n+pet esta morto\n %22)%0A \n",
+            "lines": "98"
+        },
+        {
+            "label": "2026-01-17_17-32-32",
+            "content": "@@ -819,36 +819,32 @@\n     print(%22fail:\n- pet\n  morreu de fraqu\n",
+            "lines": "98"
+        },
+        {
+            "label": "2026-01-17_17-32-43",
+            "content": "@@ -857,44 +857,8 @@\n a%22)%0A\n-                self.pet.energy = 0%0A\n     \n@@ -916,43 +916,8 @@\n  0:%0A\n-                self.pet.clean = 0%0A\n     \n",
+            "lines": "98"
+        },
+        {
+            "label": "2026-01-17_17-33-13",
+            "content": "class Tamagochi:\n    def __init__(self, energia:int, limpeza:int):\n        self.energymax = energia\n        self.cleanmax = limpeza\n        self.energy = energia\n        self.clean = limpeza\n        self.age = 0\n        self.alive = True\n\n    def __str__(self) -> str:\n        return f\"E:{self.energy}/{self.energymax}, L:{self.clean}/{self.cleanmax}, I:{self.age}\"\n\nclass Game:\n    def __init__(self, pet: Tamagochi):\n        self.pet: Tamagochi = pet\n    \n    def __str__(self) -> str:\n        return f\"{self.pet}\"\n\n    def play(self):\n        if self.pet.alive:\n            if self.pet.clean > 0 and self.pet.energy >0:\n                self.pet.energy -= 2\n                self.pet.clean -= 3\n                self.pet.age += 1\n            if self.pet.energy <= 0:\n                self.pet.alive = False\n                print(\"fail: pet morreu de fraqueza\")\n                self.pet.energy = 0\n                return\n            if self.pet.clean <= 0:\n                self.pet.clean = 0\n                self.pet.alive = False               \n                print(\"fail: pet morreu de sujeira\")\n                return\n        else:\n            print(\"fail: pet esta morto\")\n\n        return\n\n    def dormir(self):\n        if self.pet.alive:\n\n            if self.pet.energy <= 0:\n                print(\"fail: pet esta morto\")\n                return\n            if self.pet.clean <= 0:\n                print(\"fail: pet morreu de sujeira\")\n                return\n            oi = self.pet.energymax - 5\n            if self.pet.energy <= oi:\n                self.pet.energy = self.pet.energymax\n                self.pet.age += 6\n                return\n            print(\"fail: nao esta com sono\")\n            return\n        else:\n            print(\"fail: pet esta morto\")\n    \n    def shower(self):\n        if self.pet.alive:\n\n            if self.pet.energy == 0:\n                print(\"fail: pet esta morto\")\n                return\n            if self.pet.clean == 0:\n                print(\"fail: pet morreu de sujeira\")\n                return\n            self.pet.energy -= 3\n            self.pet.clean = self.pet.cleanmax\n            self.pet.age += 2\n            return\n        else:\n            print(\"fail: pet esta morto\")\n\ntama = Tamagochi(0,0)\ngame = Game(tama)\nwhile True:\n    a = input()\n    print(\"$\" + a)\n    b = a.split(\" \")\n\n    if b[0] == \"end\":\n        break\n\n    elif b[0] == \"init\":\n        tama =  Tamagochi(int(b[1]), int(b[2]))\n        game = Game(tama)\n    \n    elif b[0] == \"show\":\n        print(game)\n\n    elif b[0] == \"play\":\n        game.play()\n    \n    elif b[0] == \"sleep\":\n        game.dormir()\n    \n    elif b[0] == \"shower\":\n        game.shower()",
+            "lines": "100"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-24_15-31-17",
+            "content": "@@ -1,51 +0,0 @@\n-class Cliente:%0A    def __init__(self):%0A        pass\n",
+            "lines": "0"
+        },
+        {
+            "label": "2026-01-24_16-44-21",
+            "content": "@@ -3,332 +3,49 @@\n ass \n-Operacao:%0A    def __init__(self, idd:int, nome:str, label:str, value:int):%0A        self.id = idd%0A        self.nome = nome%0A        self.label = label%0A        self.value = value%0A%0A%0Aclass Cliente:%0A    def __init__(self, nome:str, limite:int):%0A        self.__nome = nome%0A        self.__limite = limite%0A        self.__conta = %5B%5D%0A%0A    \n+Cliente:%0A    def __init__(self):%0A        pass\n",
+            "lines": "3"
+        },
+        {
+            "label": "2026-01-24_17-23-53",
+            "content": "class Operacao:\n    def __init__(self, idd:int, nome:str, label:str, value:int):\n        self.id = idd\n        self.nome = nome\n        self.label = label\n        self.value = value\n\n\nclass Cliente:\n    def __init__(self, nome:str, limite:int):\n        self.__nome = nome\n        self.__limite = limite\n        self.__conta = []\n\n    ",
+            "lines": "15"
+        }
+    ]
+}

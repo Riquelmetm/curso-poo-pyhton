@@ -1,0 +1,29 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-15_19-03-35",
+            "content": "@@ -376,354 +376,39 @@\n urn \n-self.__tamanho%0A    %0A    def __str__(self) -%3E str:%0A        return f%22size: \n+f%22(\n %7Bself.\n-get\n+__\n tamanho\n-()%7D%22%0A    %0Aroupa = Camisa()%0Awhile True:%0A    a = input()%0A    print(%22$%22 + a)%0A    b = a.split(%22 %22)%0A%0A    if b%5B0%5D == %22end%22:%0A        break%0A%0A    elif b%5B0%5D == %22size%22:%0A        valor = b%5B1%5D%0A        roupa.settamanho(valor)%0A    %0A    elif b%5B0%5D == %22show%22:%0A        print(roupa)\n+%7D)%22%0A    %0A        \n",
+            "lines": "14"
+        },
+        {
+            "label": "2026-01-15_19-10-35",
+            "content": "@@ -284,26 +284,8 @@\n G%22)%0A\n-        else:%0A    \n     \n",
+            "lines": "31"
+        },
+        {
+            "label": "2026-01-15_19-10-57",
+            "content": "@@ -114,25 +114,25 @@\n    if valor \n-=\n+!\n = %22PP%22 or va\n@@ -135,17 +135,17 @@\n r valor \n-=\n+!\n = %22P%22 or\n@@ -151,17 +151,17 @@\n r valor \n-=\n+!\n = %22M%22 or\n@@ -163,25 +163,25 @@\n M%22 or valor \n-=\n+!\n = %22G%22 or val\n@@ -183,17 +183,17 @@\n r valor \n-=\n+!\n = %22GG%22 o\n@@ -204,17 +204,17 @@\n lor \n-=\n+!\n = %22XG%22:%0A\n     \n@@ -213,76 +213,8 @@\n G%22:%0A\n-            self.__tamanho = valor%0A            return%0A        else:%0A\n     \n@@ -280,16 +280,65 @@\n ou XG%22)%0A\n+        else:%0A            self.__tamanho = valor%0A\n         \n",
+            "lines": "32"
+        },
+        {
+            "label": "2026-01-15_19-12-22",
+            "content": "@@ -482,17 +482,16 @@\n f%22size: \n-(\n %7Bself.ge\n@@ -501,17 +501,16 @@\n manho()%7D\n-)\n %22%0A    %0Ar\n",
+            "lines": "33"
+        },
+        {
+            "label": "2026-01-15_19-12-38",
+            "content": "class Camisa:\n    def __init__(self):\n        self.__tamanho = \"\"\n    \n    def settamanho(self, valor:str):\n        if valor == \"PP\" or valor == \"P\" or valor == \"M\" or valor == \"G\" or valor == \"GG\" or valor == \"XG\":\n            self.__tamanho = valor\n            return\n        else:\n            print(\"fail: Valor inv\u00e1lido, tente PP, P, M, G, GG ou XG\")\n        return\n    \n    def gettamanho(self):\n        return self.__tamanho\n    \n    def __str__(self) -> str:\n        return f\"size: ({self.gettamanho()})\"\n    \nroupa = Camisa()\nwhile True:\n    a = input()\n    print(\"$\" + a)\n    b = a.split(\" \")\n\n    if b[0] == \"end\":\n        break\n\n    elif b[0] == \"size\":\n        valor = b[1]\n        roupa.settamanho(valor)\n    \n    elif b[0] == \"show\":\n        print(roupa)",
+            "lines": "33"
+        }
+    ]
+}

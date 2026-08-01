@@ -1,0 +1,62 @@
+version: '0.2'
+sources:
+- database: local
+  link: ''
+  type: local
+  branch: master
+  cache_path: ''
+  cache_timestamp: ''
+  filters: null
+- database: poo
+  link: https://github.com/qxcodepoo/arcade.git
+  type: clone
+  branch: master
+  cache_path: ''
+  cache_timestamp: '2026-01-29 23:30:48'
+  filters: null
+expanded:
+- poo@configuracao-e-aquecimento
+- poo@campanha-principal
+- poo@bloco_d-crud-com-mapas-e-enumerações
+- poo@bloco_b-agregação-simples
+- poo@bloco_b-modificadores-de-acesso
+- poo@bloco_a-primeiras-classes
+- poo@bloco_c-listas
+- poo@bloco_f-herança-i
+tasks:
+  poo@toalha: '{rate:100, alone:10, study:25}'
+  poo@animal: '{rate:100, alone:10, study:75}'
+  poo@carro: '{rate:100, alone:10, study:40}'
+  poo@calculadora: '{rate:100, alone:10, study:25}'
+  poo@enxugar: '{rate:100, alone:10, study:60}'
+  poo@chinela: '{rate:100, alone:10, study:50}'
+  poo@camisa: '{rate:100, alone:10, study:15}'
+  poo@roupa: '{rate:100, alone:10, study:15}'
+  poo@relogio: '{rate:100, alone:10, study:65}'
+  poo@motoca: '{rate:100, alone:10, study:190}'
+  poo@grafite: '{rate:100, alone:10, study:105}'
+  poo@motouber: '{rate:100, alone:10, study:45}'
+  poo@notebook: '{rate:100, alone:10, study:10}'
+  poo@charger: '{rate:100, alone:10, study:185}'
+  poo@tamagotchi: '{rate:100, alone:10, study:45}'
+  poo@array: '{rate:30, alone:10}'
+  poo@budega: '{rate:100, alone:10, study:130}'
+  poo@lapiseira: '{rate:100, alone:10, study:40}'
+  poo@pula-pula: '{rate:100, alone:10, study:180}'
+  poo@cinema: '{rate:100, alone:10, study:95}'
+  poo@tabuleiro: '{rate:100, alone:10, study:480}'
+  poo@junkfood: '{rate:100, alone:10}'
+  poo@contato: '{rate:100, alone:10, study:90}'
+  poo@agenda: '{rate:100, alone:10, study:240}'
+  poo@petshop: '{rate:75, alone:10}'
+  poo@porquinho: '{rate:100, alone:10}'
+  poo@zoo: '{rate:100, alone:10}'
+  poo@estacionamento: '{rate:100, alone:10}'
+flags:
+  quests: 2
+  tracks: 0
+  tasks: 0
+  graph: 1
+  xray: 0
+lang: py
+selected: poo@bloco_a-treino-de-algoritmos

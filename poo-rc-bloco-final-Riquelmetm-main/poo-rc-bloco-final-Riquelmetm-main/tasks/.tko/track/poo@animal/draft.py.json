@@ -1,0 +1,94 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-07_17-06-29",
+            "content": "@@ -1,39 +1,30 @@\n-class Animal:%0A    def __init__(\n+@@ -32,40 +32,8 @@%0A \n self\n+%0A-\n , es\n@@ -45,64 +45,106 @@\n :str\n-):%0A        self.especie = especie%0A        self.vida = 0%0A\n+, vida:int%0A ):%250A %0A@@ -61,16 +61,17 @@%0A  especie%0A+%255C%0A %250A       %0A@@ -87,429 +87,31 @@%0A a = %0A-0%250A\n     \n@@ -165,19 +165,25 @@\n  som\n-%0A\n+%250A\n     \n-%0A\n+%250A\n     \n-%0A\n+%250A\n     \n@@ -193,39 +193,43 @@\n  __str__(self) -\n-%3E\n+%253E\n  str:\n-%0A\n+%250A\n         return f\n@@ -224,26 +224,30 @@\n     return f\n-%22%7B\n+%2522%257B\n self.especie\n@@ -246,19 +246,23 @@\n .especie\n-%7D:%7B\n+%257D:%257B\n self.vid\n@@ -266,19 +266,23 @@\n vida\n-%7D:%7B\n+%257D:%257B\n self.som\n %7D%22%0A \n@@ -273,36 +273,58 @@\n :%257Bself.som\n-%7D%22%0A    \n+%257D%2522%0A+vida%0A %250A    %0A-%250A\n %0A    \n+ %0A-\n def makesoun\n@@ -336,15 +336,19 @@\n f) -\n-%3E\n+%253E\n  str:\n-%0A\n+%250A\n     \n@@ -369,17 +369,19 @@\n da == 0:\n-%0A\n+%250A\n         \n@@ -394,15 +394,21 @@\n int(\n-%22---%22)%0A\n+%2522---%2522)%250A\n     \n@@ -423,18 +423,22 @@\n rn f\n-%22%7B\n+%2522%257B\n self.som\n %7D%22%0A \n@@ -437,16 +437,24 @@\n .som\n-%7D%22%0A\n+%257D%2522%250A\n     \n-%0A\n+%250A\n     \n@@ -478,17 +478,19 @@\n um:int):\n-%0A\n+%250A\n         \n@@ -504,17 +504,19 @@\n da+= num\n-%0A\n+%250A\n         \n@@ -532,14 +532,18 @@\n ida \n-%3E\n+%253E\n = 4:\n-%0A\n+%250A\n     \n@@ -565,14 +565,20 @@\n m = \n-%22RIP%22%0A\n+%2522RIP%2522%250A\n     \n@@ -592,17 +592,19 @@\n  print(f\n-%22\n+%2522\n warning:\n@@ -608,9 +608,11 @@\n ng: \n-%7B\n+%257B\n self\n@@ -623,421 +623,60 @@\n ecie\n-%7D\n+%257D\n  morreu\n-%22)%0A        %0Aanimal = Animal()%0Adef main():%0A    while True:%0A        z = input()%0A        print (%22$%22 + z)%0A        a = z.split(%22 %22)%0A%0A        if a%5B0%5D == %22init%22:%0A            especie = a%5B1%5D%0A            som = a%5B2%5D%0A            animal = Animal(especie, som)%0A        %0A        if a%5B0%5D == %22grow%22:%0A            num = int(a%5B1%5D)%0A            animal.ageby(num)%0A        %0A        if a%5B0%5D == %22noise%22:%0A            animal.makesound()\n+%2522)%250A        %250A        %250A%0A+self.som = som\n %0A\n",
+            "lines": "17"
+        },
+        {
+            "label": "2026-01-07_17-45-18",
+            "content": "@@ -917,14 +917,8 @@\n sound()%0A\n-main()\n",
+            "lines": "39"
+        },
+        {
+            "label": "2026-01-07_17-45-29",
+            "content": "@@ -520,16 +520,34 @@\n        %0A\n+animal = Animal()%0A\n def main\n",
+            "lines": "40"
+        },
+        {
+            "label": "2026-01-07_17-46-09",
+            "content": "@@ -708,19 +708,21 @@\n        a\n-%5B0%5D\n+nimal\n  = Anima\n",
+            "lines": "39"
+        },
+        {
+            "label": "2026-01-07_17-46-26",
+            "content": "@@ -708,21 +708,19 @@\n        a\n-nimal\n+%5B0%5D\n  = Anima\n@@ -744,34 +744,32 @@\n        %0A        \n-el\n if a%5B0%5D == %22grow\n@@ -838,34 +838,32 @@\n        %0A        \n-el\n if a%5B0%5D == %22nois\n@@ -901,73 +901,8 @@\n d()%0A\n-        %0A        elif a%5B0%5D == %22show%22:%0A            print(animal)%0A%0A\n main\n",
+            "lines": "39"
+        },
+        {
+            "label": "2026-01-07_17-47-54",
+            "content": "@@ -556,19 +556,17 @@\n         \n-sla\n+z\n  = input\n@@ -608,11 +608,9 @@\n a = \n-sla\n+z\n .spl\n@@ -750,63 +750,8 @@\n    %0A\n-        elif a%5B0%5D == %22end%22:%0A            break%0A        %0A\n     \n",
+            "lines": "43"
+        },
+        {
+            "label": "2026-01-07_17-56-13",
+            "content": "@@ -591,19 +591,17 @@\n  (%22$%22 + \n-sla\n+z\n )%0A      \n",
+            "lines": "46"
+        },
+        {
+            "label": "2026-01-07_17-56-22",
+            "content": "@@ -318,21 +318,8 @@\n -%22)%0A\n-            %0A\n     \n@@ -450,17 +450,19 @@\n elf.\n-vida = 4%0A\n+som = %22RIP%22\n %0A   \n",
+            "lines": "46"
+        },
+        {
+            "label": "2026-01-07_17-58-21",
+            "content": "@@ -326,54 +326,12 @@\n     \n-elif self.vida %3E= 4:%0A            print(%22RIP%22)%0A\n+    \n %0A   \n@@ -468,16 +468,17 @@\n ida = 4%0A\n+%0A\n         \n",
+            "lines": "48"
+        },
+        {
+            "label": "2026-01-07_17-59-02",
+            "content": "@@ -368,16 +368,17 @@\n (%22RIP%22)%0A\n+%0A\n         \n@@ -383,16 +383,30 @@\n   return\n+ f%22%7Bself.som%7D%22\n %0A    %0A  \n",
+            "lines": "49"
+        },
+        {
+            "label": "2026-01-07_17-59-45",
+            "content": "@@ -253,16 +253,23 @@\n nd(self)\n+ -%3E str\n :%0A      \n",
+            "lines": "48"
+        },
+        {
+            "label": "2026-01-07_18-00-29",
+            "content": "@@ -375,25 +375,16 @@\n   return\n- self.som\n %0A    %0A  \n",
+            "lines": "48"
+        },
+        {
+            "label": "2026-01-07_18-00-49",
+            "content": "@@ -298,20 +298,20 @@\n     \n-somm = \n+print(\n %22---%22\n+)\n %0A   \n@@ -352,20 +352,20 @@\n     \n-somm = \n+print(\n %22RIP%22\n+)\n %0A   \n@@ -377,18 +377,22 @@\n return s\n+elf.s\n o\n-m\n m%0A    %0A \n",
+            "lines": "48"
+        },
+        {
+            "label": "2026-01-07_18-01-52",
+            "content": "@@ -380,17 +380,12 @@\n urn \n-f%22%7B\n somm\n-%7D%22\n %0A   \n",
+            "lines": "48"
+        },
+        {
+            "label": "2026-01-07_18-02-22",
+            "content": "@@ -249,33 +249,26 @@\n esound(self)\n- -%3E str\n :%0A\n+\n         if s\n@@ -294,22 +294,22 @@\n         \n-return\n+somm =\n  %22---%22%0A \n@@ -348,22 +348,22 @@\n         \n-return\n+somm =\n  %22RIP%22%0A \n@@ -380,22 +380,18 @@\n urn f%22%7Bs\n-elf.s\n o\n+m\n m%7D%22%0A    \n",
+            "lines": "48"
+        },
+        {
+            "label": "2026-01-07_18-03-41",
+            "content": "@@ -660,19 +660,8 @@\n    a\n-: list%5Bstr%5D\n  = s\n",
+            "lines": "48"
+        },
+        {
+            "label": "2026-01-07_18-04-44",
+            "content": "@@ -1003,30 +1003,24 @@\n             \n-print(\n animal.makes\n@@ -1025,17 +1025,16 @@\n esound()\n-)\n %0A       \n",
+            "lines": "48"
+        },
+        {
+            "label": "2026-01-07_18-05-49",
+            "content": "class Animal:\n    def __init__(self, especie:str, som:str):\n        self.especie = especie\n        self.vida = 0\n        self.som = som\n    \n    \n    def __str__(self) -> str:\n        return f\"{self.especie}:{self.vida}:{self.som}\"\n    \n    def makesound(self) -> str:\n        if self.vida == 0:\n            return \"---\"\n        elif self.vida >= 4:\n            return \"RIP\"\n        return f\"{self.som}\"\n    \n    def ageby(self, num:int):\n        self.vida+= num\n        if self.vida >= 4:\n            self.vida = 4\n            print(f\"warning: {self.especie} morreu\")\n        \ndef main():\n    while True:\n        sla = input()\n        print (\"$\" + sla)\n        a: list[str] = sla.split(\" \")\n\n        if a[0] == \"init\":\n            especie = a[1]\n            som = a[2]\n            animal = Animal(especie, som)\n        \n        elif a[0] == \"end\":\n            break\n        \n        elif a[0] == \"grow\":\n            num = int(a[1])\n            animal.ageby(num)\n        \n        elif a[0] == \"noise\":\n            print(animal.makesound())\n        \n        elif a[0] == \"show\":\n            print(animal)\n\nmain()",
+            "lines": "48"
+        }
+    ]
+}

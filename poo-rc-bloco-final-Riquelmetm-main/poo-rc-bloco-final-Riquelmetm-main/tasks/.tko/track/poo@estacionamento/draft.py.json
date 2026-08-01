@@ -1,0 +1,154 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-24_18-13-32",
+            "content": "@@ -1,85 +0,0 @@\n-class Veiculo:%0A    def __init__(self):%0A        self.id%0A        self.tipo%0A        self\n",
+            "lines": "0"
+        },
+        {
+            "label": "2026-01-24_21-24-44",
+            "content": "@@ -1,50 +1,4 @@\n-from abc import ABC, abstractmethod%0A%0A#classeh%0A\n clas\n@@ -10,13 +10,8 @@\n culo\n-(ABC)\n :%0A  \n@@ -33,26 +33,8 @@\n self\n-, id:str, tipo:str\n ):%0A \n@@ -51,13 +51,8 @@\n f.id\n- = id\n %0A   \n@@ -69,15 +69,8 @@\n tipo\n- = tipo\n %0A   \n@@ -82,188 +82,4 @@\n self\n-.horaentrada = 0%0A    @abstractmethod%0A    def calcularvalor(self):%0A        pass%0A%0A    def __str__(self):%0A        return f%22%7Bself.tipo:_%3E10%7D : %7Bself.id:_%3E10%7D : %7Bself.horaentrada%7D%22%0A    %0A%0A%0A%0A\n",
+            "lines": "5"
+        },
+        {
+            "label": "2026-01-24_21-40-53",
+            "content": "@@ -1,352 +1,38 @@\n-from abc import ABC, abstractmethod%0A%0A#classeh%0Aclass Veiculo(ABC):%0A    def __init__(self, id:str, tipo:str):%0A        self.id = id%0A        self.tipo = tipo%0A        self.horaentrada = 0%0A    @abstractmethod%0A    def calcularvalor(self):%0A        pass%0A%0A    def __str__(self):%0A        return f%22%7Bself.tipo:_%3E10%7D : %7Bself.id:_%3E10%7D : %7Bself.horaentrada%7D%22%0A    %0A%0A\n+@@ -345,1115 +345,6 @@%0A   %250A%250A%0A-\n clas\n@@ -39,33 +39,35 @@\n s Bike(Veiculo):\n-%0A\n+%250A\n     def __init__\n@@ -74,33 +74,35 @@\n (self, id: str):\n-%0A\n+%250A\n         super().\n@@ -105,33 +105,35 @@\n r().__init__(id)\n-%0A\n+%250A\n         super().\n@@ -143,16 +143,24 @@\n o = \n-%22\n+%2522\n Bike\n-%22%0A%0A\n+%2522%250A%250A\n clas\n@@ -167,33 +167,35 @@\n s Moto(Veiculo):\n-%0A\n+%250A\n     def __init__\n@@ -202,33 +202,35 @@\n (self, id: str):\n-%0A\n+%250A\n         super().\n@@ -233,33 +233,35 @@\n r().__init__(id)\n-%0A\n+%250A\n         super().\n@@ -271,16 +271,24 @@\n o = \n-%22\n+%2522\n Moto\n-%22%0A%0A\n+%2522%250A%250A\n clas\n@@ -300,25 +300,27 @@\n ro(Veiculo):\n-%0A\n+%250A\n     def __in\n@@ -339,17 +339,19 @@\n d: str):\n-%0A\n+%250A\n         \n@@ -370,17 +370,19 @@\n it__(id)\n-%0A\n+%250A\n         \n@@ -400,22 +400,32 @@\n o = \n-%22\n+%2522\n Carro\n-%22%0A    %0A%0A\n+%2522%250A    %250A%250A\n clas\n@@ -443,17 +443,19 @@\n mento():\n-%0A\n+%250A\n     def \n@@ -469,17 +469,19 @@\n _(self):\n-%0A\n+%250A\n         \n@@ -503,23 +503,33 @@\n list\n-%5B\n+%255B\n Veiculo\n-%5D = %5B%5D%0A\n+%255D = %255B%255D%250A\n     \n@@ -550,18 +550,22 @@\n tual = 0\n-%0A%0A\n+%250A%250A\n     def \n@@ -599,17 +599,19 @@\n eiculo):\n-%0A\n+%250A\n         \n@@ -646,17 +646,19 @@\n oraatual\n-%0A\n+%250A\n         \n@@ -678,33 +678,35 @@\n .append(veiculo)\n-%0A\n+%250A\n         return%0A \n@@ -703,22 +703,26 @@\n   return\n-%0A\n+%250A\n     \n-%0A\n+%250A\n     def \n@@ -749,17 +749,19 @@\n ra:int):\n-%0A\n+%250A\n         \n@@ -782,17 +782,19 @@\n  += hora\n-%0A\n+%250A\n         \n@@ -803,12 +803,20 @@\n turn\n-%0A%0A%0A%0A\n+%250A%250A%250A%250A\n esta\n@@ -844,18 +844,22 @@\n amento()\n-%0A%0A\n+%250A%250A\n while Tr\n@@ -861,17 +861,19 @@\n le True:\n-%0A\n+%250A\n     a = \n@@ -879,17 +879,19 @@\n  input()\n-%0A\n+%250A\n     prin\n@@ -896,17 +896,23 @@\n int(\n-%22$%22\n+%2522$%2522\n  + a)\n-%0A\n+%250A\n     \n@@ -927,22 +927,30 @@\n lit(\n-%22 %22)%0A%0A\n+%2522 %2522)%250A%250A\n     if b\n %5B0%5D \n@@ -949,23 +949,33 @@\n if b\n-%5B0%5D\n+%255B0%255D\n  == \n-%22\n+%2522\n show\n-%22:%0A\n+%2522:%250A\n     \n@@ -988,17 +988,25 @@\n int(\n-%22%22)%0A\n+%2522%2522)%250A\n     \n-%0A\n+%250A\n     \n@@ -1015,16 +1015,22 @@\n if b\n-%5B0%5D\n+%255B0%255D\n  == \n-%22\n+%2522\n esta\n@@ -1035,19 +1035,23 @@\n tacionar\n-%22:%0A\n+%2522:%250A\n         \n@@ -1058,23 +1058,33 @@\n if b\n-%5B1%5D\n+%255B1%255D\n  == \n-%22\n+%2522\n bike\n-%22:%0A\n+%2522:%250A\n     \n@@ -1107,21 +1107,27 @@\n = Bike(b\n-%5B2%5D)%0A\n+%255B2%255D)%250A\n         \n@@ -1160,33 +1160,35 @@\n nar(veiculo)\n-%0A\n+%250A\n         \n %0A        if \n@@ -1167,33 +1167,35 @@\n culo)%250A        \n-%0A\n+%250A\n         if b%5B1%5D \n@@ -1194,23 +1194,33 @@\n if b\n-%5B1%5D\n+%255B1%255D\n  == \n-%22\n+%2522\n moto\n-%22:%0A\n+%2522:%250A\n     \n@@ -1243,21 +1243,27 @@\n = Moto(b\n-%5B2%5D)%0A\n+%255B2%255D)%250A\n         \n@@ -1304,129 +1304,23 @@\n ulo)\n-%0A        %0A        if b%5B1%5D == %22carro%22:%0A            veiculo = Carro(b%5B2%5D)%0A            estacionamento.estacionar(veiculo)%0A    %0A\n+%250A    %250A%0A %250A%250A\n %0A\n",
+            "lines": "4"
+        },
+        {
+            "label": "2026-01-24_22-03-07",
+            "content": "@@ -1043,222 +1043,8 @@\n rn%0A%0A\n-    def __str__(self):%0A        %0A        if not self.veiculos:%0A            return f%22%7Bself.horaatual%7D%22%0A        for i in self.veiculos:%0A            print(i)     %0A        print(self.horaatual)%0A        %0A        return%0A%0A\n %0A%0Aes\n@@ -1182,30 +1182,18 @@\n   print(\n-estacionamento\n+%22%22\n )%0A    %0A \n",
+            "lines": "72"
+        },
+        {
+            "label": "2026-01-24_22-10-32",
+            "content": "@@ -176,28 +176,82 @@\n ada = 0%0A    \n-    \n+@abstractmethod%0A    def calcularvalor(self):%0A        pass%0A\n %0A    def __s\n@@ -338,73 +338,8 @@\n da%7D%22\n-%0A%0A    @abstractmethod%0A    def calcularvalor(self):%0A        pass%0A%0A\n %0A   \n",
+            "lines": "82"
+        },
+        {
+            "label": "2026-01-24_22-11-17",
+            "content": "@@ -172,24 +172,32 @@\n entrada = 0%0A\n+        \n %0A    def __s\n@@ -1137,20 +1137,8 @@\n n f%22\n-Hora atual: \n %7Bsel\n",
+            "lines": "85"
+        },
+        {
+            "label": "2026-01-24_22-11-44",
+            "content": "@@ -88,16 +88,26 @@\n , id:str\n+, tipo:str\n ):%0A     \n@@ -146,10 +146,12 @@\n o = \n-%22%22\n+tipo\n %0A   \n",
+            "lines": "85"
+        },
+        {
+            "label": "2026-01-24_22-13-48",
+            "content": "@@ -92,18 +92,8 @@\n :str\n-, tipo:str\n ):%0A \n@@ -132,20 +132,18 @@\n .tipo = \n-tipo\n+%22%22\n %0A       \n@@ -417,17 +417,39 @@\n _(id\n-,\n+)%0A        super().tipo =\n  %22Bike%22\n-)\n %0A%0Acl\n@@ -531,17 +531,39 @@\n _(id\n-,\n+)%0A        super().tipo =\n  %22Moto%22\n-)\n %0A%0Acl\n@@ -646,17 +646,8 @@\n _(id\n-, %22Carro%22\n )%0A  \n@@ -647,24 +647,47 @@\n (id)%0A       \n+ super().tipo = %22Carro%22\n %0A    %0A%0Aclass\n",
+            "lines": "85"
+        },
+        {
+            "label": "2026-01-24_22-17-07",
+            "content": "@@ -440,52 +440,8 @@\n %22)%0A%0A\n-    def calcularvalor(self):%0A        pass%0A%0A%0A\n clas\n@@ -530,54 +530,8 @@\n to%22)\n-%0A    %0A    def calcularvalor(self):%0A       pass\n %0A%0Acl\n@@ -633,51 +633,12 @@\n    %0A\n-%0A\n     \n-def calcularvalor(self):%0A        pass%0A\n %0A%0Acl\n",
+            "lines": "83"
+        },
+        {
+            "label": "2026-01-24_22-18-48",
+            "content": "@@ -1274,31 +1274,13 @@\n     \n-veiculosimprimido = str\n+print\n (i) \n@@ -1284,25 +1284,24 @@\n i)     %0A\n-%0A\n         \n return f\n@@ -1296,69 +1296,53 @@\n     \n-return f%22%7Bveiculosimprimido%7D %5Cn Hora atual: %7Bself.horaatual%7D%22\n+print(self.horaatual)%0A        %0A        return\n %0A%0A%0A%0A\n",
+            "lines": "93"
+        },
+        {
+            "label": "2026-01-24_22-20-59",
+            "content": "@@ -1342,16 +1342,17 @@\n mido%7D %5Cn\n+ \n Hora atu\n",
+            "lines": "92"
+        },
+        {
+            "label": "2026-01-24_22-21-28",
+            "content": "@@ -1536,86 +1536,8 @@\n to)%0A\n-    %0A    elif b%5B0%5D == %22tempo%22:%0A        estacionamento.passartempo(int(b%5B1%5D))%0A%0A\n     \n",
+            "lines": "92"
+        },
+        {
+            "label": "2026-01-24_22-22-07",
+            "content": "@@ -1339,16 +1339,17 @@\n primido%7D\n+ \n %5CnHora a\n",
+            "lines": "96"
+        },
+        {
+            "label": "2026-01-24_22-22-28",
+            "content": "@@ -1477,20 +1477,16 @@\n it(%22 %22)%0A\n-    \n %0A    if \n",
+            "lines": "96"
+        },
+        {
+            "label": "2026-01-24_22-22-46",
+            "content": "@@ -1437,17 +1437,16 @@\n input()%0A\n-%0A\n     prin\n@@ -1477,16 +1477,20 @@\n it(%22 %22)%0A\n+    \n %0A    if \n@@ -1994,46 +1994,8 @@\n lo)%0A\n-    elif b%5B0%5D == %22end%22:%0A        break%0A\n     \n",
+            "lines": "96"
+        },
+        {
+            "label": "2026-01-24_22-23-23",
+            "content": "@@ -1136,16 +1136,24 @@\n (self):%0A\n+        \n %0A       \n@@ -1288,17 +1288,16 @@\n primido \n-+\n = str(i)\n",
+            "lines": "99"
+        },
+        {
+            "label": "2026-01-24_22-24-11",
+            "content": "@@ -1140,38 +1140,8 @@\n f):%0A\n-        veiculosimprimido = %22%22\n %0A   \n",
+            "lines": "99"
+        },
+        {
+            "label": "2026-01-24_22-24-39",
+            "content": "@@ -1317,25 +1317,14 @@\n  += \n-%22%5Cn%22.join(\n str(i)\n-)\n     \n",
+            "lines": "99"
+        },
+        {
+            "label": "2026-01-24_22-25-31",
+            "content": "@@ -1138,15 +1138,8 @@\n elf)\n- -%3E str\n :%0A  \n@@ -1148,58 +1148,30 @@\n     \n-lista = %22%5Cn%22.join(%5Bstr(i) for i in self.veiculos%5D)\n+veiculosimprimido = %22%22\n %0A   \n@@ -1247,16 +1247,104 @@\n aatual%7D%22\n+%0A        for i in self.veiculos:%0A            veiculosimprimido += %22%5Cn%22.join(str(i))     \n %0A%0A      \n@@ -1359,13 +1359,25 @@\n  f%22%7B\n-lista\n+veiculosimprimido\n %7D%5CnH\n",
+            "lines": "99"
+        },
+        {
+            "label": "2026-01-24_22-45-38",
+            "content": "@@ -477,16 +477,12 @@\n     \n-return 3\n+pass\n %0A%0A%0Ac\n@@ -606,126 +606,22 @@\n self\n-, saida:int) -%3E float:%0A        calculo = saida - self.horaentrada%0A        calculo = calculo/20%0A        return calculo%0A\n+):%0A       pass\n %0A%0Acl\n@@ -750,174 +750,23 @@\n self\n-, saida:int):%0A        calculo = saida - self.horaentrada%0A        calculo = calculo/10%0A        if calculo %3C= 5:%0A            calculo = 5%0A        return calculo%0A        \n+):%0A        pass\n %0A%0A%0Ac\n@@ -1345,370 +1345,8 @@\n %7D%22%0A%0A\n-    def pagar(self, nome:str):%0A        encontrado = %22%22%0A        for i in self.veiculos:%0A            if i.id == nome:%0A                encontrado = i%0A        if encontrado:%0A            print(%22%7Bencontrado.id%7D chegou %7Benc%7D%22)%0A            encontrado.calcularvalor(self.horaatual)%0A            self.veiculos.remove(encontrado)%0A            return%0A        return%0A        %0A%0A\n %0A%0Aes\n",
+            "lines": "97"
+        },
+        {
+            "label": "2026-01-24_23-05-25",
+            "content": "@@ -1820,49 +1820,8 @@\n %7Benc\n-ontrado.horaentrada%7D saiu %7Bself.horaatual\n %7D%22)%0A\n@@ -2618,70 +2618,8 @@\n reak\n-%0A%0A    elif b%5B0%5D == %22pagar%22:%0A        estacionamento.pagar(b%5B1%5D)\n %0A   \n",
+            "lines": "118"
+        },
+        {
+            "label": "2026-01-24_23-08-20",
+            "content": "@@ -1788,17 +1788,16 @@\n   print(\n-f\n %22%7Bencont\n@@ -1862,11 +1862,23 @@\n ual%7D\n-. %7B\n+%22)%0A            \n enco\n@@ -1913,19 +1913,16 @@\n raatual)\n-%7D%22)\n %0A       \n",
+            "lines": "121"
+        },
+        {
+            "label": "2026-01-24_23-13-09",
+            "content": "@@ -1774,69 +1774,8 @@\n do:%0A\n-            valor = encontrado.calcularvalor(self.horaatual)%0A\n     \n@@ -1862,21 +1862,56 @@\n tual%7D. %7B\n-valor\n+encontrado.calcularvalor(self.horaatual)\n %7D%22)%0A    \n",
+            "lines": "120"
+        },
+        {
+            "label": "2026-01-24_23-14-02",
+            "content": "@@ -1773,32 +1773,40 @@\n ado:%0A           \n+ valor =\n  encontrado.calc\n@@ -1921,16 +1921,24 @@\n aatual%7D.\n+ %7Bvalor%7D\n %22)%0A     \n",
+            "lines": "121"
+        },
+        {
+            "label": "2026-01-24_23-15-38",
+            "content": "@@ -1785,16 +1785,8 @@\n     \n- valor =\n  enc\n@@ -1917,22 +1917,8 @@\n al%7D.\n- Pagar %7Bvalor%7D\n %22)%0A \n",
+            "lines": "121"
+        },
+        {
+            "label": "2026-01-24_23-20-27",
+            "content": "@@ -316,35 +316,24 @@\n arvalor(self\n-, saida:int\n ):%0A        p\n@@ -466,18 +466,8 @@\n self\n-,saida:int\n ):%0A \n",
+            "lines": "121"
+        },
+        {
+            "label": "2026-01-24_23-23-49",
+            "content": "@@ -883,33 +883,24 @@\n , saida:int)\n- -%3E float\n :%0A        ca\n@@ -1959,12 +1959,8 @@\n alor\n-:.2f\n %7D%22)%0A\n",
+            "lines": "121"
+        },
+        {
+            "label": "2026-01-24_23-28-05",
+            "content": "@@ -1961,11 +1961,8 @@\n agar\n- R$\n  %7Bva\n",
+            "lines": "121"
+        },
+        {
+            "label": "2026-01-24_23-28-32",
+            "content": "@@ -1893,20 +1893,18 @@\n ontrado.\n-tipo\n+id\n %7D chegou\n",
+            "lines": "121"
+        },
+        {
+            "label": "2026-01-24_23-29-26",
+            "content": "from abc import ABC, abstractmethod\n\n#classeh\nclass Veiculo(ABC):\n    def __init__(self, id:str, tipo:str):\n        self.id = id\n        self.tipo = tipo\n        self.horaentrada = 0\n\n    def __str__(self):\n        return f\"{self.tipo:_>10} : {self.id:_>10} : {self.horaentrada}\"\n\n    @abstractmethod\n    def calcularvalor(self, saida:int):\n        pass\n\n\n    \n\nclass Bike(Veiculo):\n    def __init__(self, id: str):\n        super().__init__(id, \"Bike\")\n\n    def calcularvalor(self,saida:int):\n        return 3\n\n\nclass Moto(Veiculo):\n    def __init__(self, id: str):\n        super().__init__(id, \"Moto\")\n    \n    def calcularvalor(self, saida:int) -> float:\n        calculo = saida - self.horaentrada\n        calculo = calculo/20\n        return calculo\n\n\nclass Carro(Veiculo):\n    def __init__(self, id: str):\n        super().__init__(id, \"Carro\")\n       \n\n    def calcularvalor(self, saida:int) -> float:\n        calculo = saida - self.horaentrada\n        calculo = calculo/10\n        if calculo <= 5:\n            calculo = 5\n        return calculo\n        \n\n\nclass Estacionamento():\n    def __init__(self):\n        self.veiculos: list[Veiculo] = []\n        self.horaatual = 0\n\n    def estacionar(self, veiculo: Veiculo):\n        veiculo.horaentrada = self.horaatual\n        self.veiculos.append(veiculo)\n        return\n    \n    def passartempo(self, hora:int):\n        self.horaatual += hora\n        return\n\n    def __str__(self) -> str:\n        lista = \"\\n\".join([str(i) for i in self.veiculos])\n        if not self.veiculos:\n            return f\"Hora atual: {self.horaatual}\"\n\n        return f\"{lista}\\nHora atual: {self.horaatual}\"\n\n    def pagar(self, nome:str):\n        encontrado = \"\"\n        for i in self.veiculos:\n            if i.id == nome:\n                encontrado = i\n        if encontrado:\n            valor = encontrado.calcularvalor(self.horaatual)\n            print(f\"{encontrado.tipo} chegou {encontrado.horaentrada} saiu {self.horaatual}. Pagar R$ {valor:.2f}\")\n            self.veiculos.remove(encontrado)\n            return\n        return\n        \n\n\n\nestacionamento = Estacionamento()\n\nwhile True:\n    a = input()\n\n    print(\"$\" + a)\n    b = a.split(\" \")\n\n    if b[0] == \"show\":\n        print(estacionamento)\n    \n    elif b[0] == \"tempo\":\n        estacionamento.passartempo(int(b[1]))\n\n    \n    elif b[0] == \"estacionar\":\n        if b[1] == \"bike\":\n            veiculo = Bike(b[2])\n            estacionamento.estacionar(veiculo)\n        \n        if b[1] == \"moto\":\n            veiculo = Moto(b[2])\n            estacionamento.estacionar(veiculo)\n        \n        if b[1] == \"carro\":\n            veiculo = Carro(b[2])\n            estacionamento.estacionar(veiculo)\n    elif b[0] == \"end\":\n        break\n\n    elif b[0] == \"pagar\":\n        estacionamento.pagar(b[1])\n    \n\n",
+            "lines": "121"
+        }
+    ]
+}

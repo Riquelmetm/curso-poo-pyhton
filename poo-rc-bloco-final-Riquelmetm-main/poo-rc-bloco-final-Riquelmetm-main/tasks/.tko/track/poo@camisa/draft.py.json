@@ -1,0 +1,34 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-14_22-54-47",
+            "content": "@@ -1,193 +0,0 @@\n-class Camisa:%0A    def __init__(self):%0A        self.__tamanho: str = %22%22%0A    %0A    def getTamanho(self):%0A        return self.__tamanho%0A    %0A    def settamanho(self):%0A        pass%0A%0Aroupa = Camisa()\n",
+            "lines": "0"
+        },
+        {
+            "label": "2026-01-14_23-10-14",
+            "content": "@@ -35,17 +35,8 @@\n f):%0A\n-        %0A\n     \n@@ -190,5 +190,4 @@\n sa()\n-J\n",
+            "lines": "11"
+        },
+        {
+            "label": "2026-01-15_04-47-08",
+            "content": "@@ -199,77 +199,5 @@\n sa()\n-%0Awhile roupa.getTamanho() == %22%22:%0A    print(%22Digite seu tamanho de roupa%22)\n+J\n",
+            "lines": "12"
+        },
+        {
+            "label": "2026-01-15_04-48-07",
+            "content": "@@ -166,21 +166,8 @@\n self\n-, tamanho:str\n ):%0A \n@@ -272,162 +272,4 @@\n pa%22)\n-%0A    tamanho = input()%0A    if tamanho == %22P%22 or tamanho == %22M%22 or tamanho == %22G%22 or tamanho == %22GG%22 or tamanho == %22XG%22:%0A        roupa.settamanho(tamanho)%0A    \n",
+            "lines": "14"
+        },
+        {
+            "label": "2026-01-15_04-51-10",
+            "content": "@@ -190,32 +190,12 @@\n     \n-self.__tamanho = tamanho\n+pass\n %0A%0Aro\n@@ -439,75 +439,8 @@\n ho)%0A\n-print(%22Parabens, voce comprou uma roupa tamanho: %22, roupa.getTamanho())\n+    \n",
+            "lines": "18"
+        },
+        {
+            "label": "2026-01-15_04-52-37",
+            "content": "class Camisa:\n    def __init__(self):\n        \n        self.__tamanho: str = \"\"\n    \n    def getTamanho(self):\n        return self.__tamanho\n    \n    def settamanho(self, tamanho:str):\n        self.__tamanho = tamanho\n\nroupa = Camisa()\nwhile roupa.getTamanho() == \"\":\n    print(\"Digite seu tamanho de roupa\")\n    tamanho = input()\n    if tamanho == \"P\" or tamanho == \"M\" or tamanho == \"G\" or tamanho == \"GG\" or tamanho == \"XG\":\n        roupa.settamanho(tamanho)\nprint(\"Parabens, voce comprou uma roupa tamanho: \", roupa.getTamanho())",
+            "lines": "18"
+        }
+    ]
+}

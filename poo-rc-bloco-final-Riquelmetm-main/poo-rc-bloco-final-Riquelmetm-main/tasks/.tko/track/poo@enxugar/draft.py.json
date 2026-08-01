@@ -1,0 +1,79 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-08_02-40-12",
+            "content": "@@ -220,16 +220,25 @@\n turn 10%0A\n+        %0A\n         \n@@ -285,16 +285,17 @@\n turn 20%0A\n+%0A\n         \n@@ -497,17 +497,16 @@\n .molhado\n- \n = self.m\n@@ -850,24 +850,8 @@\n %0A%0A%0A%0A\n-def main():%0A    \n z = \n@@ -858,20 +858,16 @@\n input()%0A\n-    \n print(%22$\n@@ -873,20 +873,16 @@\n $%22 + z)%0A\n-    \n a: list%5B\n@@ -902,20 +902,16 @@\n t(%22 %22)%0A%0A\n-    \n if a%5B0%5D \n@@ -931,28 +931,19 @@\n     \n-   \n- \n cor\n-: str\n  = a%5B1%5D%0A\n     \n@@ -942,32 +942,23 @@\n %5B1%5D%0A\n-    \n     tam\n-: str\n  = a%5B2%5D%0A\n     \n@@ -953,20 +953,16 @@\n  = a%5B2%5D%0A\n-    \n     towe\n@@ -987,20 +987,16 @@\n m)%0A    %0A\n-    \n elif a%5B0\n@@ -1007,32 +1007,24 @@\n  %22mostrar%22:%0A\n-        \n     print(to\n@@ -1028,21 +1028,16 @@\n (towel)%0A\n-%0A    \n elif a%5B0\n@@ -1051,24 +1051,16 @@\n orcer%22:%0A\n-        \n     towe\n@@ -1067,11 +1067,4 @@\n l.en\n-xugar()\n",
+            "lines": "50"
+        },
+        {
+            "label": "2026-01-08_02-45-11",
+            "content": "@@ -1113,24 +1113,28 @@\n r%22:%0A        \n+    \n towel.enxuga\n@@ -1140,11 +1140,4 @@\n ar()\n-%0Amain()\n",
+            "lines": "50"
+        },
+        {
+            "label": "2026-01-08_02-45-40",
+            "content": "@@ -868,16 +868,8 @@\n ut()\n-.strip()\n %0A   \n",
+            "lines": "51"
+        },
+        {
+            "label": "2026-01-08_02-46-30",
+            "content": "@@ -1144,60 +1144,8 @@\n ar()\n-%0A%0A    elif a%5B0%5D == %22enxugar%22:%0A        towel.molhar()\n %0Amai\n",
+            "lines": "51"
+        },
+        {
+            "label": "2026-01-08_02-48-29",
+            "content": "@@ -664,22 +664,22 @@\n     def \n-torcer\n+molhad\n (self) -\n@@ -853,46 +853,8 @@\n ():%0A\n-    towel = None%0A    while True:%0A%0A    \n     \n@@ -873,20 +873,16 @@\n strip()%0A\n-    \n     prin\n@@ -892,20 +892,16 @@\n $%22 + z)%0A\n-    \n     a: l\n@@ -925,20 +925,16 @@\n t(%22 %22)%0A%0A\n-    \n     if a\n@@ -958,20 +958,16 @@\n         \n-    \n cor: str\n@@ -982,20 +982,16 @@\n         \n-   \n- \n tam: str\n@@ -998,20 +998,16 @@\n  = a%5B2%5D%0A\n-    \n         \n@@ -1032,36 +1032,32 @@\n , tam)%0A    %0A    \n- \n-   \n elif a%5B0%5D == %22mo\n@@ -1072,28 +1072,24 @@\n             \n-   \n- \n print(towel)\n@@ -1090,20 +1090,16 @@\n towel)%0A%0A\n-    \n     elif\n@@ -1121,28 +1121,24 @@\n r%22:%0A        \n- \n-   \n towel.enxuga\n@@ -1142,20 +1142,16 @@\n ugar()%0A%0A\n-    \n     elif\n@@ -1174,28 +1174,24 @@\n r%22:%0A        \n-    \n towel.molhar\n@@ -1197,122 +1197,8 @@\n r()%0A\n-    %0A        elif a%5B0%5D == %22torcer%22:%0A            towel.torcer()%0A    %0A        elif a%5B0%5D == %22end%22:%0A            break%0A\n main\n",
+            "lines": "54"
+        },
+        {
+            "label": "2026-01-08_02-51-07",
+            "content": "@@ -1209,21 +1209,22 @@\n   towel.\n-torce\n+enxuga\n r()%0A%0A   \n@@ -1268,21 +1268,58 @@\n     \n-molhar = a%5B1%5D\n+towel.molhar()%0A    %0A        elif a%5B0%5D == %22torcer%22:\n %0A   \n@@ -1337,29 +1337,22 @@\n wel.\n-molhar(molhar\n+torcer(\n )%0A    %0A\n-%0A\n     \n",
+            "lines": "63"
+        },
+        {
+            "label": "2026-01-08_02-52-35",
+            "content": "@@ -686,34 +686,38 @@\n %3E bool:%0A        \n-if\n+return\n  self.molhado ==\n@@ -722,72 +722,8 @@\n == 0\n-:%0A            return True%0A        else:%0A            return False\n %0A%0A  \n",
+            "lines": "62"
+        },
+        {
+            "label": "2026-01-08_02-53-08",
+            "content": "@@ -732,83 +732,33 @@\n     \n-print(%22sim%22)%0A            return True%0A        else:%0A            print(%22nao%22)\n+return True%0A        else:\n %0A   \n",
+            "lines": "65"
+        },
+        {
+            "label": "2026-01-08_02-53-42",
+            "content": "@@ -1296,12 +1296,14 @@\n == %22\n-seca\n+torcer\n %22:%0A \n",
+            "lines": "67"
+        },
+        {
+            "label": "2026-01-08_02-54-11",
+            "content": "@@ -404,17 +404,16 @@\n .molhado\n- \n += molha\n",
+            "lines": "67"
+        },
+        {
+            "label": "2026-01-08_02-54-46",
+            "content": "@@ -1385,17 +1385,12 @@\n r = \n-int(\n a%5B1%5D\n-)\n %0A   \n",
+            "lines": "67"
+        },
+        {
+            "label": "2026-01-08_02-55-02",
+            "content": "@@ -544,10 +544,9 @@\n a en\n-ch\n+x\n arca\n",
+            "lines": "67"
+        },
+        {
+            "label": "2026-01-08_02-55-18",
+            "content": "@@ -1319,22 +1319,21 @@\n   towel.\n-enxuga\n+torce\n r()%0A%0A   \n",
+            "lines": "67"
+        },
+        {
+            "label": "2026-01-08_02-57-02",
+            "content": "@@ -1319,21 +1319,22 @@\n   towel.\n-torce\n+enxuga\n r()%0A%0A   \n@@ -1430,67 +1430,12 @@\n ar)%0A\n-%0A\n     \n-    elif a%5B0%5D == %22torcer%22:%0A            towel.enxugar()\n %0A%0A  \n",
+            "lines": "67"
+        },
+        {
+            "label": "2026-01-08_02-58-11",
+            "content": "class Toalha:\n    def __init__(self, cor:str, tamanho:str):\n        self.cor = cor\n        self.tamanho = tamanho\n        self.molhado = 0\n    \n    def maximomolhado(self):\n        if self.tamanho == \"P\":\n            return 10\n        elif self.tamanho == \"M\":\n            return 20\n        elif self.tamanho == \"G\":\n            return 30\n        return 0\n\n    def molhar(self, molhar:int):\n        self.molhado += molhar\n        if self.molhado >= self.maximomolhado():\n            self.molhado = self.maximomolhado()\n            print(\"toalha encharcada\")\n            return\n        return\n    \n    def enxugar(self):\n        self.molhado = 0\n        return\n    \n    def torcer(self) -> bool:\n        if self.molhado == 0:\n            print(\"sim\")\n            return True\n        else:\n            print(\"nao\")\n            return False\n\n    def __str__(self) -> str:\n        return f\"Cor: {self.cor}, Tamanho: {self.tamanho}, Umidade: {self.molhado}\"\n\n\n\ndef main():\n    towel = None\n    while True:\n\n        z = input().strip()\n        print(\"$\" + z)\n        a: list[str] = z.split(\" \")\n\n        if a[0] ==  \"criar\":\n            cor: str = a[1]\n            tam: str = a[2]\n            towel = Toalha(cor, tam)\n    \n        elif a[0] == \"mostrar\":\n                print(towel)\n\n        elif a[0] == \"seca\":\n            towel.torcer()\n\n        elif a[0] == \"enxugar\":\n            molhar = int(a[1])\n            towel.molhar(molhar)\n\n        elif a[0] == \"torcer\":\n            towel.enxugar()\n\n        elif a[0] == \"end\":\n            break\nmain()",
+            "lines": "69"
+        }
+    ]
+}

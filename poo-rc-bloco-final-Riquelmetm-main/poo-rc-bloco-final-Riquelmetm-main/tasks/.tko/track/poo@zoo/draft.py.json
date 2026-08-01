@@ -1,0 +1,39 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-25_00-21-21",
+            "content": "@@ -1,155 +0,0 @@\n-from abc import ABC, abstractmethod%0A%0Aclass Animal(ABC):%0A    def __init__(self, name):%0A        self.name = name%0A    @abstractmethod%0A    def apresentar(self)\n",
+            "lines": "0"
+        },
+        {
+            "label": "2026-01-25_16-28-08",
+            "content": "@@ -104,17 +104,16 @@\n  = name%0A\n-%0A\n     @abs\n@@ -152,311 +152,4 @@\n elf)\n-:%0A        print(f%22Eu sou um %7Bself.name%7D%22)%0A    %0A    @abstractmethod%0A    def som(self):%0A        pass%0A    %0A    @abstractmethod%0A    def mover(self):%0A        pass%0A%0A%0Aclass Leao(Animal):%0A    def __init__(self, name):%0A        super().__init__(name)%0A%0A    def apresentar(self):%0A        print(f%22Eu sou um %7Bself.name%7D%22)\n",
+            "lines": "7"
+        },
+        {
+            "label": "2026-01-25_16-51-46",
+            "content": "@@ -460,61 +460,4 @@\n e%7D%22)\n-%0A    %0A%0A    def som(self):%0A        print(%22Roar%22)%0A    %0A    \n",
+            "lines": "25"
+        },
+        {
+            "label": "2026-01-25_18-04-10",
+            "content": "@@ -501,19 +501,16 @@\n nt(%22Roar\n-rrr\n %22)%0A    %0A\n@@ -517,759 +517,4 @@\n     \n-def mover(self):%0A        print(%22andar%22)%0A%0Aclass Elefante:%0A    def __init__(self, name):%0A        super().__init__(name)%0A    %0A    def apresentar(self):%0A        print(f%22Eu sou um %7Bself.name%7D%22)%0A    %0A%0A    def som(self):%0A        print(%22truufh%22)%0A    %0A    def mover(self):%0A        print(%22andar lento%22)%0A%0Aclass Cobra:%0A    def __init__(self, name):%0A        super().__init__(name)%0A%0A    def apresentar(self):%0A        print(f%22Eu sou um %7Bself.name%7D%22)%0A    %0A%0A    def som(self):%0A        print(%22sxsxsx%22)%0A    %0A    def mover(self):%0A        print(%22rastejar%22)%0A%0A%0Aleao = Leao(%22leao%22)%0Aleao.apresentar()%0Aleao.som()%0Aleao.mover()%0A%0Aelefante = Elefante(%22elefante%22)%0Aelefante.apresentar()%0Aelefante.som()%0Aelefante.mover()%0A%0Acobra = Cobra(%22cobra%22)%0Acobra.apresentar()%0Acobra.som()%0Acobra.mover()\n",
+            "lines": "31"
+        },
+        {
+            "label": "2026-01-25_18-09-35",
+            "content": "@@ -571,24 +571,16 @@\n Elefante\n-(Animal)\n :%0A    de\n@@ -821,24 +821,16 @@\n ss Cobra\n-(Animal)\n :%0A    de\n",
+            "lines": "76"
+        },
+        {
+            "label": "2026-01-25_18-11-56",
+            "content": "@@ -152,35 +152,62 @@\n self):%0A        p\n-ass\n+rint(f%22Eu sou um %7Bself.name%7D%22)\n %0A    %0A    @abstr\n",
+            "lines": "76"
+        },
+        {
+            "label": "2026-01-25_18-13-01",
+            "content": "from abc import ABC, abstractmethod\n\nclass Animal(ABC):\n    def __init__(self, name):\n        self.name = name\n\n    @abstractmethod\n    def apresentar(self):\n        pass\n    \n    @abstractmethod\n    def som(self):\n        pass\n    \n    @abstractmethod\n    def mover(self):\n        pass\n\n\nclass Leao(Animal):\n    def __init__(self, name):\n        super().__init__(name)\n\n    def apresentar(self):\n        print(f\"Eu sou um {self.name}\")\n    \n\n    def som(self):\n        print(\"Roarrrr\")\n    \n    def mover(self):\n        print(\"andar\")\n\nclass Elefante(Animal):\n    def __init__(self, name):\n        super().__init__(name)\n    \n    def apresentar(self):\n        print(f\"Eu sou um {self.name}\")\n    \n\n    def som(self):\n        print(\"truufh\")\n    \n    def mover(self):\n        print(\"andar lento\")\n\nclass Cobra(Animal):\n    def __init__(self, name):\n        super().__init__(name)\n\n    def apresentar(self):\n        print(f\"Eu sou um {self.name}\")\n    \n\n    def som(self):\n        print(\"sxsxsx\")\n    \n    def mover(self):\n        print(\"rastejar\")\n\n\nleao = Leao(\"leao\")\nleao.apresentar()\nleao.som()\nleao.mover()\n\nelefante = Elefante(\"elefante\")\nelefante.apresentar()\nelefante.som()\nelefante.mover()\n\ncobra = Cobra(\"cobra\")\ncobra.apresentar()\ncobra.som()\ncobra.mover()",
+            "lines": "76"
+        }
+    ]
+}

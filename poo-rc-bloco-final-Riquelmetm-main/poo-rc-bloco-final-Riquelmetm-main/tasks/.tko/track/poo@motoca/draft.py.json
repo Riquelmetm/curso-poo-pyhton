@@ -1,0 +1,244 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-15_19-27-34",
+            "content": "@@ -1,286 +0,0 @@\n-class Pessoa:%0A    def __init__(self, idade:int, nome:str):%0A        self.__idade = idade%0A        self.__nome = nome%0A    %0A    def getidade(self):%0A        return self.__idade%0A%0A    def getnome(self):%0A        return self.__nome%0A%0A    def __str__(self) -%3E str:%0A        return f%22%7Bself.getnome%7D%22\n",
+            "lines": "0"
+        },
+        {
+            "label": "2026-01-15_19-41-34",
+            "content": "@@ -281,117 +281,6 @@\n nome\n-()%7D:%7Bself.getidade()%7D%22%0A%0Aclass Moto:%0A    def __init__(self):%0A        self.pessoa: Pessoa %7C null'%0A        %0A        \n+%7D%22\n",
+            "lines": "13"
+        },
+        {
+            "label": "2026-01-15_19-51-06",
+            "content": "@@ -346,26 +346,24 @@\n        self.\n-__\n pessoa: Pess\n@@ -371,453 +371,27 @@\n a %7C \n-None = None%0A        self.__potencia = 1%0A        self.__tempo = 0%0A    %0A    def getpessoa(self):%0A        return self.__pessoa%0A    %0A    def getpotencia(self):%0A        return self.__potencia%0A    %0A    def gettempo(self):%0A        return self.__tempo%0A%0A    def __str__(self) -%3E str:%0A        return f%22power:%7Bself.getpotencia()%7D, time%7Bself.gettempo()%7D, person:%7Bself.getpessoa()%7D%22%0A%0A    def inserir(self):%0A        pass%0A%0A    def remover(self):%0A        pass%0A%0A\n+null'%0A        %0A    \n     \n",
+            "lines": "19"
+        },
+        {
+            "label": "2026-01-15_20-00-24",
+            "content": "@@ -822,475 +822,4 @@\n     \n-def comprartempo(self):%0A        pass%0A%0A    def dirigir(self):%0A        pass%0A%0A    def buzinar(self):%0A        pass%0Amoto = Moto()%0Apessoa = Pessoa(0, %22%22)%0A%0Awhile True:%0A    a = input()%0A    print(%22$%22 + a)%0A    b = a.split(%22 %22)%0A    c = b%5B0%5D%0A%0A    if  c == %22end%22:%0A        break%0A%0A    elif c == %22show%22:%0A        print(moto)%0A    %0A    elif c == %22enter%22:%0A        moto.inserir()%0A    %0A    elif c == %22drive%22:%0A        moto.dirigir()%0A    %0A    elif c == %22remover%22:%0A        moto.remover()%0A        \n",
+            "lines": "39"
+        },
+        {
+            "label": "2026-01-15_20-05-54",
+            "content": "@@ -693,17 +693,16 @@\n )%7D, time\n-:\n %7Bself.ge\n@@ -1277,12 +1277,20 @@\n o.remover()%0A\n+        \n",
+            "lines": "70"
+        },
+        {
+            "label": "2026-01-15_20-07-02",
+            "content": "@@ -468,72 +468,8 @@\n f):%0A\n-        if self.__pessoa == None:%0A            return f%22(empty)%22%0A\n     \n",
+            "lines": "69"
+        },
+        {
+            "label": "2026-01-15_20-08-21",
+            "content": "@@ -829,137 +829,23 @@\n self\n-, pessoa:Pessoa %7C None) -%3E bool:%0A        if self.__pessoa is not None:%0A            print(%22fail%22)%0A            %0A        return True\n+):%0A        pass\n %0A%0A  \n@@ -1350,184 +1350,4 @@\n r()%0A\n-    %0A    elif c == %22init%22:%0A        moto = Moto()%0A        pessoa = Pessoa(0, %22%22)%0A    %0A    elif c == %22leave%22:%0A        moto.remover()%0A%0A    elif c == %22buy%22:%0A        moto.comprartempo()\n",
+            "lines": "71"
+        },
+        {
+            "label": "2026-01-15_20-30-16",
+            "content": "@@ -923,71 +923,24 @@\n fail\n-: busy motorcycle%22)%0A            return False%0A        else:%0A    \n+%22)%0A            %0A\n     \n",
+            "lines": "84"
+        },
+        {
+            "label": "2026-01-15_20-32-09",
+            "content": "@@ -1360,18 +1360,16 @@\n     %0A   \n- #\n  elif c \n@@ -1387,10 +1387,8 @@\n %0A   \n- #\n     \n",
+            "lines": "85"
+        },
+        {
+            "label": "2026-01-15_20-32-55",
+            "content": "@@ -33,17 +33,8 @@\n elf,\n-nome:str,\n  ida\n@@ -39,16 +39,26 @@\n dade:int\n+, nome:str\n ):%0A     \n@@ -1189,14 +1189,13 @@\n soa(\n-'%22', 0\n+0, %22%22\n )%0A%0Aw\n@@ -1588,13 +1588,13 @@\n soa(\n-%22%22, 0\n+0, %22%22\n )%0A  \n@@ -1664,16 +1664,16 @@\n  %22buy%22:%0A\n+\n         \n@@ -1695,115 +1695,4 @@\n po()\n-%0A    %0A    elif c == %22enter%22:%0A        nome = b%5B1%5D%0A        idade = int(b%5B2%5D)%0A        pessoa = Pessoa(nome, idade)\n",
+            "lines": "85"
+        },
+        {
+            "label": "2026-01-15_20-34-56",
+            "content": "@@ -527,34 +527,16 @@\n empty)%22%0A\n-        else:%0A    \n         \n",
+            "lines": "90"
+        },
+        {
+            "label": "2026-01-15_20-36-13",
+            "content": "@@ -1185,16 +1185,40 @@\n = Moto()\n+%0Apessoa = Pessoa('%22', 0)\n %0A%0Awhile \n",
+            "lines": "91"
+        },
+        {
+            "label": "2026-01-15_21-38-47",
+            "content": "@@ -1800,29 +1800,4 @@\n ade)\n-%0A        moto.getpessoa()\n",
+            "lines": "90"
+        },
+        {
+            "label": "2026-01-15_21-39-36",
+            "content": "@@ -1796,8 +1796,33 @@\n , idade)\n+%0A        moto.getpessoa()\n",
+            "lines": "91"
+        },
+        {
+            "label": "2026-01-15_21-42-06",
+            "content": "@@ -1800,33 +1800,4 @@\n ade)\n-%0A        moto.inserir(pessoa)\n",
+            "lines": "90"
+        },
+        {
+            "label": "2026-01-15_21-44-18",
+            "content": "@@ -999,43 +999,8 @@\n se:%0A\n-            self.__pessoa = pessoa%0A\n     \n",
+            "lines": "91"
+        },
+        {
+            "label": "2026-01-15_21-44-53",
+            "content": "@@ -865,16 +865,24 @@\n  %7C None)\n+ -%3E bool\n :%0A      \n@@ -1053,37 +1053,13 @@\n urn \n-f%22(%7Bself.__pessoa%7D)%22%0A        \n+True%0A\n %0A   \n",
+            "lines": "92"
+        },
+        {
+            "label": "2026-01-15_21-46-39",
+            "content": "@@ -1880,29 +1880,4 @@\n soa)\n-%0A        moto.getpessoa()\n",
+            "lines": "92"
+        },
+        {
+            "label": "2026-01-15_21-46-54",
+            "content": "@@ -801,17 +801,16 @@\n  person:\n-(\n %7Bself.ge\n@@ -819,17 +819,16 @@\n essoa()%7D\n-)\n %22%0A%0A    d\n@@ -869,16 +869,8 @@\n one)\n- -%3E bool\n :%0A  \n@@ -1041,20 +1041,45 @@\n  return \n-True\n+f%22(%7Bself.__pessoa%7D)%22%0A        \n %0A    def\n@@ -1876,8 +1876,33 @@\n (pessoa)\n+%0A        moto.getpessoa()\n",
+            "lines": "93"
+        },
+        {
+            "label": "2026-01-15_21-47-27",
+            "content": "@@ -522,13 +522,15 @@\n n f%22\n+(\n empty\n+)\n %22%0A  \n",
+            "lines": "91"
+        },
+        {
+            "label": "2026-01-15_21-47-37",
+            "content": "@@ -337,19 +337,8 @@\n self\n-, power:int\n ):%0A \n@@ -1218,17 +1218,16 @@\n  = Moto(\n-0\n )%0A%0Awhile\n@@ -1578,51 +1578,51 @@\n     \n-power = int(b%5B1%5D)%0A        moto = Moto(power\n+moto = Moto()%0A        pessoa = Pessoa(%22%22, 0\n )%0A  \n",
+            "lines": "91"
+        },
+        {
+            "label": "2026-01-15_21-49-23",
+            "content": "@@ -417,21 +417,17 @@\n encia = \n-power\n+1\n %0A       \n@@ -1229,17 +1229,17 @@\n  = Moto(\n-1\n+0\n )%0A%0Awhile\n",
+            "lines": "91"
+        },
+        {
+            "label": "2026-01-15_21-57-04",
+            "content": "@@ -1104,166 +1104,13 @@\n     \n-if self.__pessoa is not None:%0A            print(%22fail: empty motorcycle%22)%0A            return%0A        else:%0A            self.__pessoa = None%0A            return\n+pass%0A\n %0A   \n",
+            "lines": "91"
+        },
+        {
+            "label": "2026-01-15_21-59-56",
+            "content": "@@ -1120,16 +1120,20 @@\n ssoa is \n+not \n None:%0A  \n",
+            "lines": "95"
+        },
+        {
+            "label": "2026-01-15_22-00-28",
+            "content": "@@ -1184,38 +1184,24 @@\n       return\n- self.__pessoa\n %0A        els\n",
+            "lines": "95"
+        },
+        {
+            "label": "2026-01-15_22-01-01",
+            "content": "@@ -1184,24 +1184,38 @@\n       return\n+ self.__pessoa\n %0A        els\n@@ -1852,30 +1852,8 @@\n er()\n-%0A        print(pessoa)\n %0A%0A  \n",
+            "lines": "95"
+        },
+        {
+            "label": "2026-01-15_22-02-31",
+            "content": "@@ -1834,16 +1834,38 @@\n emover()\n+%0A        print(pessoa)\n %0A%0A    el\n",
+            "lines": "96"
+        },
+        {
+            "label": "2026-01-15_22-03-08",
+            "content": "@@ -1188,21 +1188,16 @@\n   return\n- None\n %0A       \n@@ -1250,38 +1250,24 @@\n       return\n- self.__pessoa\n %0A    def com\n",
+            "lines": "95"
+        },
+        {
+            "label": "2026-01-15_22-04-03",
+            "content": "@@ -1256,27 +1256,24 @@\n      return \n-f%22%7B\n self.__pesso\n@@ -1273,18 +1273,16 @@\n __pessoa\n-%7D%22\n %0A    def\n",
+            "lines": "95"
+        },
+        {
+            "label": "2026-01-15_22-04-20",
+            "content": "@@ -1069,25 +1069,16 @@\n rn True%0A\n-        %0A\n     def \n@@ -1189,16 +1189,20 @@\n  return \n+None\n %0A       \n@@ -1252,32 +1252,35 @@\n          return \n+f%22%7B\n self.__pessoa%0A  \n@@ -1276,25 +1276,18 @@\n __pessoa\n-%0A        \n+%7D%22\n %0A    def\n",
+            "lines": "95"
+        },
+        {
+            "label": "2026-01-15_22-07-10",
+            "content": "@@ -1217,41 +1217,8 @@\n se:%0A\n-            print(self.__pessoa)%0A\n     \n@@ -1264,16 +1264,30 @@\n   return\n+ self.__pessoa\n %0A       \n",
+            "lines": "97"
+        },
+        {
+            "label": "2026-01-15_22-07-41",
+            "content": "@@ -1336,51 +1336,23 @@\n self\n-, tempo:int):%0A        self.__tempo += tempo\n+):%0A        pass\n %0A%0A  \n",
+            "lines": "98"
+        },
+        {
+            "label": "2026-01-15_22-08-46",
+            "content": "@@ -1941,33 +1941,8 @@\n y%22:%0A\n-        tempo = int(b%5B1%5D%0A\n     \n@@ -1963,21 +1963,16 @@\n artempo(\n-tempo\n )%0A    %0A \n",
+            "lines": "98"
+        },
+        {
+            "label": "2026-01-15_22-09-11",
+            "content": "@@ -1953,33 +1953,32 @@\n tempo = int(b%5B1%5D\n-)\n %0A        moto.co\n",
+            "lines": "99"
+        },
+        {
+            "label": "2026-01-15_22-09-16",
+            "content": "@@ -1401,297 +1401,23 @@\n self\n-, dirigir:int):%0A        if self.__tempo == 0:%0A            print(%22fail: buy time first%22)%0A            return%0A        if self.__pessoa == None:%0A            print(%22fail: empty motorcycle%22)%0A            return%0A        if self.__pessoa.getidade() %3C=10:%0A            print(%22fail: too old to drive%22)\n+):%0A        pass\n %0A%0A  \n",
+            "lines": "99"
+        },
+        {
+            "label": "2026-01-15_22-15-47",
+            "content": "@@ -1986,36 +1986,8 @@\n e%22:%0A\n-        dirigir = int(b%5B1%5D)%0A\n     \n@@ -2003,23 +2003,16 @@\n dirigir(\n-dirigir\n )%0A    %0A \n",
+            "lines": "106"
+        },
+        {
+            "label": "2026-01-15_22-23-25",
+            "content": "@@ -1637,17 +1637,18 @@\n idade() \n-%3E\n+%3C=\n 10:%0A    \n",
+            "lines": "107"
+        },
+        {
+            "label": "2026-01-15_22-24-20",
+            "content": "@@ -1689,59 +1689,8 @@\n ve%22)\n-%0A            return%0A        self.__tempo -= dirigir\n %0A%0A  \n",
+            "lines": "107"
+        },
+        {
+            "label": "2026-01-15_22-25-49",
+            "content": "@@ -1741,108 +1741,8 @@\n gir%0A\n-        if self.__tempo %3C= 0:%0A            print(f%22fail: time finished after %7Bself.__tempo%7D minutes%22)\n %0A   \n",
+            "lines": "109"
+        },
+        {
+            "label": "2026-01-15_22-27-43",
+            "content": "@@ -1771,42 +1771,8 @@\n  0:%0A\n-            x = abs(self.__tempo)%0A\n     \n@@ -1818,9 +1818,20 @@\n er %7B\n-x\n+self.__tempo\n %7D mi\n",
+            "lines": "110"
+        },
+        {
+            "label": "2026-01-15_22-29-17",
+            "content": "@@ -1865,26 +1865,8 @@\n s%22)%0A\n-            self.%0A\n     \n",
+            "lines": "111"
+        },
+        {
+            "label": "2026-01-15_22-29-36",
+            "content": "@@ -1882,38 +1882,8 @@\n elf.\n-__tempo = 0%0A            return\n %0A   \n",
+            "lines": "112"
+        },
+        {
+            "label": "2026-01-15_22-29-48",
+            "content": "@@ -1905,33 +1905,24 @@\n      return%0A\n-        %0A\n     def buzi\n@@ -1944,53 +1944,12 @@\n     \n-f = %22e%22%0A        return f%22P%7Bf * self.__tempo%7D%22\n+pass\n %0Amot\n",
+            "lines": "113"
+        },
+        {
+            "label": "2026-01-15_22-32-23",
+            "content": "@@ -2167,32 +2167,87 @@\n rint(moto)%0A    %0A\n+    # elif c == %22enter%22:%0A    #     moto.inserir()%0A    %0A\n     elif c == %22d\n@@ -2719,54 +2719,4 @@\n soa)\n-%0A    %0A    elif c == %22honk%22:%0A        moto.buzinar()\n",
+            "lines": "115"
+        },
+        {
+            "label": "2026-01-15_22-33-50",
+            "content": "@@ -1997,20 +1997,9 @@\n mpo%7D\n-m%22%0A    %0A    \n+%22\n %0Amot\n",
+            "lines": "115"
+        },
+        {
+            "label": "2026-01-15_22-34-23",
+            "content": "@@ -1965,22 +1965,23 @@\n         \n-print(\n+return \n f%22P%7Bf * \n@@ -1999,32 +1999,19 @@\n o%7Dm%22\n-)%0A \n+%0A\n     \n-   return \n %0A    %0A\n-%0A\n moto\n",
+            "lines": "117"
+        },
+        {
+            "label": "2026-01-15_22-34-43",
+            "content": "@@ -1978,31 +1978,29 @@\n (f%22P%7Bf *\n+ \n self.__\n-potencia\n+tempo\n %7Dm%22)%0A   \n",
+            "lines": "118"
+        },
+        {
+            "label": "2026-01-15_22-35-12",
+            "content": "class Pessoa:\n    def __init__(self,nome:str, idade:int):\n        self.__idade = idade\n        self.__nome = nome\n    \n    def getidade(self):\n        return self.__idade\n\n    def getnome(self):\n        return self.__nome\n\n    def __str__(self) -> str:\n        return f\"{self.getnome()}:{self.getidade()}\"\n\nclass Moto:\n    def __init__(self, power:int):\n        self.__pessoa: Pessoa | None = None\n        self.__potencia = power\n        self.__tempo = 0\n    \n    def getpessoa(self):\n        if self.__pessoa == None:\n            return f\"empty\"\n        else:\n            return self.__pessoa\n    \n    def getpotencia(self):\n        return self.__potencia\n    \n    def gettempo(self):\n        return self.__tempo\n\n    def __str__(self) -> str:\n        return f\"power:{self.getpotencia()}, time:{self.gettempo()}, person:({self.getpessoa()})\"\n\n    def inserir(self, pessoa:Pessoa | None) -> bool:\n        if self.__pessoa is not None:\n            print(\"fail: busy motorcycle\")\n            return False\n        else:\n            self.__pessoa = pessoa\n            return True\n        \n    def remover(self):\n        if self.__pessoa is None:\n            print(\"fail: empty motorcycle\")\n            return \n        else:\n            print(self.__pessoa)\n            self.__pessoa = None\n            return\n        \n    def comprartempo(self, tempo:int):\n        self.__tempo += tempo\n\n    def dirigir(self, dirigir:int):\n        if self.__tempo == 0:\n            print(\"fail: buy time first\")\n            return\n        if self.__pessoa == None:\n            print(\"fail: empty motorcycle\")\n            return\n        if self.__pessoa.getidade() >10:\n            print(\"fail: too old to drive\")\n            return\n        self.__tempo -= dirigir\n        if self.__tempo <= 0:\n            x = abs(self.__tempo)\n            print(f\"fail: time finished after {x} minutes\")\n            self.__tempo = 0\n            return\n        \n    def buzinar(self):\n        f = \"e\"\n        print(f\"P{f *self.__potencia}m\")\n        return \n    \n\nmoto = Moto(1)\n\nwhile True:\n    a = input()\n    print(\"$\" + a)\n    b = a.split(\" \")\n    c = b[0]\n\n    if  c == \"end\":\n        break\n\n    elif c == \"show\":\n        print(moto)\n    \n    elif c == \"drive\":\n        dirigir = int(b[1])\n        moto.dirigir(dirigir)\n    \n    elif c == \"remover\":\n        moto.remover()\n    \n    elif c == \"init\":\n        power = int(b[1])\n        moto = Moto(power)\n    \n    elif c == \"leave\":\n        moto.remover()\n\n    elif c == \"buy\":\n        tempo = int(b[1])\n        moto.comprartempo(tempo)\n    \n    elif c == \"enter\":\n        nome = b[1]\n        idade = int(b[2])\n        pessoa = Pessoa(nome, idade)\n        moto.inserir(pessoa)\n    \n    elif c == \"honk\":\n        moto.buzinar()",
+            "lines": "118"
+        }
+    ]
+}

@@ -1,0 +1,234 @@
+2026-01-17 00:29:40, MOVE, v:1, k:poo@motouber, mode:DOWN
+2026-01-17 00:30:31, MOVE, v:1, k:poo@motouber, mode:PICK
+2026-01-17 00:30:31, EXEC, v:1, k:poo@motouber, mode:FULL, rate:0, size:0
+2026-01-17 00:30:33, MOVE, v:1, k:poo@motouber, mode:BACK
+2026-01-17 00:41:03, MOVE, v:1, k:poo@motouber, mode:PICK
+2026-01-17 00:41:04, EXEC, v:1, k:poo@motouber, mode:FULL, rate:12, size:34
+2026-01-17 00:44:08, EXEC, v:1, k:poo@motouber, mode:FULL, rate:12, size:42
+2026-01-17 00:44:26, EXEC, v:1, k:poo@motouber, mode:FULL, rate:0, size:42
+2026-01-17 00:44:34, EXEC, v:1, k:poo@motouber, mode:FULL, rate:0
+2026-01-17 00:44:55, EXEC, v:1, k:poo@motouber, mode:FULL, rate:0, size:42
+2026-01-17 00:45:06, EXEC, v:1, k:poo@motouber, mode:FULL, rate:12, size:42
+2026-01-17 00:45:24, EXEC, v:1, k:poo@motouber, mode:FULL, rate:0, size:42
+2026-01-17 00:45:32, EXEC, v:1, k:poo@motouber, mode:FULL, rate:12, size:42
+2026-01-17 00:47:19, EXEC, v:1, k:poo@motouber, mode:FULL, rate:12, size:46
+2026-01-17 00:47:32, EXEC, v:1, k:poo@motouber, mode:FULL, rate:12, size:46
+2026-01-17 00:48:02, EXEC, v:1, k:poo@motouber, mode:FULL, rate:25, size:42
+2026-01-17 00:49:22, EXEC, v:1, k:poo@motouber, mode:FULL, rate:25, size:52
+2026-01-17 00:49:44, EXEC, v:1, k:poo@motouber, mode:FULL, rate:25
+2026-01-17 00:49:45, EXEC, v:1, k:poo@motouber, mode:FULL, rate:25
+2026-01-17 00:50:00, EXEC, v:1, k:poo@motouber, mode:FULL, rate:50, size:52
+2026-01-17 00:55:30, EXEC, v:1, k:poo@motouber, mode:FULL, rate:50, size:64
+2026-01-17 00:57:13, EXEC, v:1, k:poo@motouber, mode:FULL, rate:50, size:67
+2026-01-17 00:58:32, EXEC, v:1, k:poo@motouber, mode:FULL, rate:75, size:66
+2026-01-17 01:01:32, EXEC, v:1, k:poo@motouber, mode:FULL, rate:0, size:71
+2026-01-17 01:01:46, EXEC, v:1, k:poo@motouber, mode:FULL, rate:75, size:72
+2026-01-17 01:04:00, EXEC, v:1, k:poo@motouber, mode:FULL, rate:75, size:73
+2026-01-17 01:04:22, EXEC, v:1, k:poo@motouber, mode:FULL, rate:75, size:73
+2026-01-17 01:05:28, EXEC, v:1, k:poo@motouber, mode:FULL, rate:75, size:74
+2026-01-17 01:07:14, EXEC, v:1, k:poo@motouber, mode:FULL, rate:87, size:75
+2026-01-17 01:10:37, EXEC, v:1, k:poo@motouber, mode:FULL, rate:87, size:84
+2026-01-17 01:11:13, EXEC, v:1, k:poo@motouber, mode:FULL, rate:87, size:86
+2026-01-17 01:12:03, EXEC, v:1, k:poo@motouber, mode:FULL, rate:87, size:86
+2026-01-17 01:12:45, EXEC, v:1, k:poo@motouber, mode:FULL, rate:87, size:86
+2026-01-17 01:13:35, EXEC, v:1, k:poo@motouber, mode:FULL, rate:87, size:86
+2026-01-17 01:13:47, EXEC, v:1, k:poo@motouber, mode:FULL, rate:0, size:86
+2026-01-17 01:13:50, EXEC, v:1, k:poo@motouber, mode:FULL, rate:87, size:86
+2026-01-17 01:14:02, EXEC, v:1, k:poo@motouber, mode:FULL, rate:100, size:87
+2026-01-17 01:14:07, MOVE, v:1, k:poo@motouber, mode:BACK
+2026-01-17 01:14:15, SELF, v:1, k:poo@motouber, rate:100, study:45
+2026-01-17 01:14:19, SELF, v:1, k:poo@motouber, rate:100, alone:10, study:45
+2026-01-17 01:19:09, MOVE, v:1, k:poo@motouber, mode:PICK
+2026-01-17 01:19:09, EXEC, v:1, k:poo@motouber, mode:FULL, rate:100
+2026-01-17 01:19:10, MOVE, v:1, k:poo@motouber, mode:BACK
+2026-01-17 01:20:51, MOVE, v:1, k:poo@charger, mode:DOWN
+2026-01-17 02:17:52, MOVE, v:1, k:poo@notebook, mode:DOWN
+2026-01-17 03:17:46, MOVE, v:1, k:poo@charger, mode:PICK
+2026-01-17 03:17:47, EXEC, v:1, k:poo@charger, mode:FULL, rate:0, size:9
+2026-01-17 03:20:39, EXEC, v:1, k:poo@charger, mode:FULL, rate:0, size:19
+2026-01-17 03:20:50, EXEC, v:1, k:poo@charger, mode:FULL, rate:5, size:19
+2026-01-17 03:29:04, MOVE, v:1, k:poo@charger, mode:BACK
+2026-01-17 03:29:08, MOVE, v:1, k:poo@charger, mode:PICK
+2026-01-17 03:29:09, EXEC, v:1, k:poo@charger, mode:FULL, rate:5, size:38
+2026-01-17 03:29:09, MOVE, v:1, k:poo@charger, mode:BACK
+2026-01-17 03:33:27, MOVE, v:1, k:poo@charger, mode:PICK
+2026-01-17 03:33:28, EXEC, v:1, k:poo@charger, mode:FULL, rate:5, size:47
+2026-01-17 03:36:16, EXEC, v:1, k:poo@charger, mode:FULL, rate:10, size:50
+2026-01-17 03:37:19, MOVE, v:1, k:poo@charger, mode:BACK
+2026-01-17 03:37:22, MOVE, v:1, k:poo@charger, mode:PICK
+2026-01-17 03:37:22, EXEC, v:1, k:poo@charger, mode:FULL, rate:10, size:53
+2026-01-17 03:37:56, EXEC, v:1, k:poo@charger, mode:FULL, rate:10, size:53
+2026-01-17 03:38:47, EXEC, v:1, k:poo@charger, mode:FULL, rate:15, size:57
+2026-01-17 03:43:02, EXEC, v:1, k:poo@charger, mode:FULL, rate:15, size:62
+2026-01-17 03:44:46, EXEC, v:1, k:poo@charger, mode:FULL, rate:15, size:64
+2026-01-17 03:45:09, EXEC, v:1, k:poo@charger, mode:FULL, rate:15, size:67
+2026-01-17 03:46:50, EXEC, v:1, k:poo@charger, mode:FULL, rate:15, size:71
+2026-01-17 03:47:56, EXEC, v:1, k:poo@charger, mode:FULL, rate:15, size:71
+2026-01-17 03:49:19, EXEC, v:1, k:poo@charger, mode:FULL, rate:15, size:72
+2026-01-17 03:50:50, EXEC, v:1, k:poo@charger, mode:FULL, rate:15, size:72
+2026-01-17 03:51:32, EXEC, v:1, k:poo@charger, mode:FULL, rate:15
+2026-01-17 03:56:40, EXEC, v:1, k:poo@charger, mode:FULL, rate:15, size:73
+2026-01-17 03:59:16, EXEC, v:1, k:poo@charger, mode:FULL, rate:20, size:80
+2026-01-17 04:00:09, EXEC, v:1, k:poo@charger, mode:FULL, rate:5, size:80
+2026-01-17 04:01:17, EXEC, v:1, k:poo@charger, mode:FULL, rate:25, size:78
+2026-01-17 04:01:18, EXEC, v:1, k:poo@charger, mode:FULL, rate:25
+2026-01-17 04:01:43, EXEC, v:1, k:poo@charger, mode:FULL, rate:25, size:77
+2026-01-17 04:04:20, EXEC, v:1, k:poo@charger, mode:FULL, rate:0, size:82
+2026-01-17 04:04:53, EXEC, v:1, k:poo@charger, mode:FULL, rate:0, size:82
+2026-01-17 04:04:54, EXEC, v:1, k:poo@charger, mode:FULL, rate:0
+2026-01-17 04:05:13, EXEC, v:1, k:poo@charger, mode:FULL, rate:25, size:83
+2026-01-17 04:07:26, EXEC, v:1, k:poo@charger, mode:FULL, rate:25, size:85
+2026-01-17 04:07:59, EXEC, v:1, k:poo@charger, mode:FULL, rate:30, size:85
+2026-01-17 04:08:32, EXEC, v:1, k:poo@charger, mode:FULL, rate:30, size:86
+2026-01-17 04:08:55, MOVE, v:1, k:poo@charger, mode:BACK
+2026-01-17 04:11:32, MOVE, v:1, k:poo@charger, mode:PICK
+2026-01-17 04:11:33, EXEC, v:1, k:poo@charger, mode:FULL, rate:0, size:87
+2026-01-17 04:11:34, EXEC, v:1, k:poo@charger, mode:FULL, rate:0
+2026-01-17 04:11:46, EXEC, v:1, k:poo@charger, mode:FULL, rate:30, size:86
+2026-01-17 04:13:27, EXEC, v:1, k:poo@charger, mode:FULL, rate:20, size:87
+2026-01-17 04:13:58, EXEC, v:1, k:poo@charger, mode:FULL, rate:20, size:85
+2026-01-17 04:14:13, EXEC, v:1, k:poo@charger, mode:FULL, rate:30, size:85
+2026-01-17 04:14:43, EXEC, v:1, k:poo@charger, mode:FULL, rate:35, size:88
+2026-01-17 04:16:07, EXEC, v:1, k:poo@charger, mode:FULL, rate:40, size:91
+2026-01-17 04:33:09, EXEC, v:1, k:poo@charger, mode:FULL, rate:40
+2026-01-17 04:35:47, EXEC, v:1, k:poo@charger, mode:FULL, rate:0, size:96
+2026-01-17 04:36:02, EXEC, v:1, k:poo@charger, mode:FULL, rate:40, size:97
+2026-01-17 04:36:24, EXEC, v:1, k:poo@charger, mode:FULL, rate:40
+2026-01-17 04:36:40, EXEC, v:1, k:poo@charger, mode:FULL, rate:40, size:97
+2026-01-17 04:36:48, EXEC, v:1, k:poo@charger, mode:FULL, rate:40, size:97
+2026-01-17 04:37:00, EXEC, v:1, k:poo@charger, mode:FULL, rate:40, size:97
+2026-01-17 04:37:42, EXEC, v:1, k:poo@charger, mode:FULL, rate:40, size:101
+2026-01-17 04:38:01, EXEC, v:1, k:poo@charger, mode:FULL, rate:40, size:101
+2026-01-17 04:39:27, EXEC, v:1, k:poo@charger, mode:FULL, rate:40, size:105
+2026-01-17 04:39:39, EXEC, v:1, k:poo@charger, mode:FULL, rate:45, size:106
+2026-01-17 04:41:39, EXEC, v:1, k:poo@charger, mode:FULL, rate:45, size:109
+2026-01-17 04:44:17, EXEC, v:1, k:poo@charger, mode:FULL, rate:45, size:114
+2026-01-17 04:44:58, EXEC, v:1, k:poo@charger, mode:FULL, rate:45, size:115
+2026-01-17 04:45:29, EXEC, v:1, k:poo@charger, mode:FULL, rate:60, size:115
+2026-01-17 04:46:23, EXEC, v:1, k:poo@charger, mode:FULL, rate:70, size:115
+2026-01-17 04:46:35, MOVE, v:1, k:poo@charger, mode:BACK
+2026-01-17 04:48:16, MOVE, v:1, k:poo@charger, mode:PICK
+2026-01-17 04:48:16, EXEC, v:1, k:poo@charger, mode:FULL, rate:70
+2026-01-17 04:49:57, EXEC, v:1, k:poo@charger, mode:FULL, rate:65, size:122
+2026-01-17 04:50:08, EXEC, v:1, k:poo@charger, mode:FULL, rate:70, size:122
+2026-01-17 04:51:27, EXEC, v:1, k:poo@charger, mode:FULL, rate:70, size:122
+2026-01-17 04:51:55, EXEC, v:1, k:poo@charger, mode:FULL, rate:70, size:122
+2026-01-17 04:53:33, EXEC, v:1, k:poo@charger, mode:FULL, rate:65, size:124
+2026-01-17 04:54:18, EXEC, v:1, k:poo@charger, mode:FULL, rate:65
+2026-01-17 04:54:34, EXEC, v:1, k:poo@charger, mode:FULL, rate:65, size:125
+2026-01-17 04:55:12, EXEC, v:1, k:poo@charger, mode:FULL, rate:70, size:126
+2026-01-17 04:55:48, EXEC, v:1, k:poo@charger, mode:FULL, rate:70, size:127
+2026-01-17 04:56:00, EXEC, v:1, k:poo@charger, mode:FULL, rate:70, size:127
+2026-01-17 04:59:21, EXEC, v:1, k:poo@charger, mode:FULL, rate:75, size:130
+2026-01-17 04:59:45, MOVE, v:1, k:poo@charger, mode:BACK
+2026-01-17 05:01:06, MOVE, v:1, k:poo@charger, mode:PICK
+2026-01-17 05:01:07, EXEC, v:1, k:poo@charger, mode:FULL, rate:75
+2026-01-17 05:03:09, EXEC, v:1, k:poo@charger, mode:FULL, rate:10, size:134
+2026-01-17 05:03:46, EXEC, v:1, k:poo@charger, mode:FULL, rate:10, size:134
+2026-01-17 05:04:08, EXEC, v:1, k:poo@charger, mode:FULL, rate:75, size:131
+2026-01-17 05:05:27, EXEC, v:1, k:poo@charger, mode:FULL, rate:75, size:134
+2026-01-17 05:05:48, EXEC, v:1, k:poo@charger, mode:FULL, rate:80, size:135
+2026-01-17 05:06:09, EXEC, v:1, k:poo@charger, mode:FULL, rate:85, size:136
+2026-01-17 05:13:03, EXEC, v:1, k:poo@charger, mode:FULL, rate:85, size:148
+2026-01-17 05:16:23, EXEC, v:1, k:poo@charger, mode:FULL, rate:85, size:149
+2026-01-17 05:18:50, EXEC, v:1, k:poo@charger, mode:FULL, rate:85, size:148
+2026-01-17 05:19:58, EXEC, v:1, k:poo@charger, mode:FULL, rate:85, size:148
+2026-01-17 06:08:48, MOVE, v:1, k:poo@charger, mode:PICK
+2026-01-17 06:08:49, EXEC, v:1, k:poo@charger, mode:FULL, rate:85, size:148
+2026-01-17 06:09:44, MOVE, v:1, k:poo@charger, mode:PICK
+2026-01-17 06:09:45, EXEC, v:1, k:poo@charger, mode:FULL, rate:85
+2026-01-17 06:11:34, EXEC, v:1, k:poo@charger, mode:FULL, rate:85, size:148
+2026-01-17 06:11:48, EXEC, v:1, k:poo@charger, mode:FULL, rate:85, size:148
+2026-01-17 06:12:39, EXEC, v:1, k:poo@charger, mode:FULL, rate:85, size:150
+2026-01-17 06:12:54, EXEC, v:1, k:poo@charger, mode:FULL, rate:95, size:150
+2026-01-17 06:13:22, EXEC, v:1, k:poo@charger, mode:FULL, rate:95, size:150
+2026-01-17 06:14:48, EXEC, v:1, k:poo@charger, mode:FULL, rate:100, size:153
+2026-01-17 06:14:57, MOVE, v:1, k:poo@charger, mode:BACK
+2026-01-17 06:17:06, SELF, v:1, k:poo@charger, rate:100, alone:10, study:185
+2026-01-17 06:20:25, MOVE, v:1, k:poo@notebook, mode:PICK
+2026-01-17 06:20:25, EXEC, v:1, k:poo@notebook, mode:LOCK, rate:100, size:0
+2026-01-17 06:20:27, MOVE, v:1, k:poo@notebook, mode:BACK
+2026-01-17 06:22:31, MOVE, v:1, k:poo@notebook, mode:PICK
+2026-01-17 06:22:31, EXEC, v:1, k:poo@notebook, mode:LOCK, rate:0, size:121
+2026-01-17 06:24:37, EXEC, v:1, k:poo@notebook, mode:LOCK, rate:0, size:139
+2026-01-17 06:25:30, MOVE, v:1, k:poo@notebook, mode:BACK
+2026-01-17 06:25:39, SELF, v:1, k:poo@notebook, rate:100, alone:10, study:10
+2026-01-17 06:27:29, MOVE, v:1, k:poo@tamagotchi, mode:DOWN
+2026-01-17 16:56:24, MOVE, v:1, k:poo@tamagotchi, mode:PICK
+2026-01-17 16:56:24, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:0, size:36
+2026-01-17 16:56:25, MOVE, v:1, k:poo@tamagotchi, mode:BACK
+2026-01-17 16:56:26, MOVE, v:1, k:poo@tamagotchi, mode:PICK
+2026-01-17 16:56:27, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:0
+2026-01-17 16:59:18, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:12, size:36
+2026-01-17 17:01:27, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:12, size:41
+2026-01-17 17:01:50, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:12, size:44
+2026-01-17 17:01:52, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:25, size:44
+2026-01-17 17:04:18, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:25, size:51
+2026-01-17 17:04:39, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:37, size:51
+2026-01-17 17:12:27, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:37, size:56
+2026-01-17 17:13:03, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:0, size:59
+2026-01-17 17:13:05, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:50, size:59
+2026-01-17 17:15:22, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:62, size:63
+2026-01-17 17:19:19, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:62, size:81
+2026-01-17 17:24:30, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:62, size:84
+2026-01-17 17:25:24, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:62, size:83
+2026-01-17 17:27:35, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:62, size:88
+2026-01-17 17:28:58, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:62, size:93
+2026-01-17 17:29:39, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:75, size:98
+2026-01-17 17:31:04, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:75, size:100
+2026-01-17 17:32:13, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:75, size:98
+2026-01-17 17:32:32, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:75, size:98
+2026-01-17 17:32:43, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:87, size:98
+2026-01-17 17:33:13, EXEC, v:1, k:poo@tamagotchi, mode:FULL, rate:100, size:100
+2026-01-17 17:33:14, MOVE, v:1, k:poo@tamagotchi, mode:BACK
+2026-01-17 17:33:25, SELF, v:1, k:poo@tamagotchi, rate:100, alone:10, study:45
+2026-01-17 18:03:31, MOVE, v:1, k:poo@budega, mode:DOWN
+2026-01-17 18:23:08, MOVE, v:1, k:poo@budega, mode:PICK
+2026-01-17 18:23:09, EXEC, v:1, k:poo@budega, mode:FULL, rate:0, size:11
+2026-01-17 18:23:09, MOVE, v:1, k:poo@budega, mode:BACK
+2026-01-17 18:23:19, MOVE, v:1, k:poo@budega, mode:PICK
+2026-01-17 18:23:19, EXEC, v:1, k:poo@budega, mode:FULL, rate:0
+2026-01-17 18:23:19, MOVE, v:1, k:poo@budega, mode:BACK
+2026-01-17 21:23:21, MOVE, v:1, k:poo@budega, mode:PICK
+2026-01-17 21:23:22, EXEC, v:1, k:poo@budega, mode:FULL, rate:0, size:21
+2026-01-17 21:32:51, EXEC, v:1, k:poo@budega, mode:FULL, rate:10, size:34
+2026-01-17 21:59:04, EXEC, v:1, k:poo@budega, mode:FULL, rate:0, size:43
+2026-01-17 21:59:05, EXEC, v:1, k:poo@budega, mode:FULL, rate:0
+2026-01-17 21:59:22, EXEC, v:1, k:poo@budega, mode:FULL, rate:0, size:43
+2026-01-17 21:59:23, EXEC, v:1, k:poo@budega, mode:FULL, rate:0
+2026-01-17 21:59:45, EXEC, v:1, k:poo@budega, mode:FULL, rate:0, size:43
+2026-01-17 22:00:27, EXEC, v:1, k:poo@budega, mode:FULL, rate:10, size:45
+2026-01-17 22:01:47, EXEC, v:1, k:poo@budega, mode:FULL, rate:10
+2026-01-17 22:01:48, EXEC, v:1, k:poo@budega, mode:FULL, rate:10
+2026-01-17 22:03:15, EXEC, v:1, k:poo@budega, mode:FULL, rate:10
+2026-01-17 22:03:33, EXEC, v:1, k:poo@budega, mode:FULL, rate:30, size:45
+2026-01-17 22:03:39, MOVE, v:1, k:poo@budega, mode:BACK
+2026-01-17 22:03:46, MOVE, v:1, k:poo@budega, mode:PICK
+2026-01-17 22:03:47, EXEC, v:1, k:poo@budega, mode:FULL, rate:30
+2026-01-17 22:30:49, EXEC, v:1, k:poo@budega, mode:FULL, rate:30, size:51
+2026-01-17 22:34:23, EXEC, v:1, k:poo@budega, mode:FULL, rate:30, size:51
+2026-01-17 22:34:58, EXEC, v:1, k:poo@budega, mode:FULL, rate:30, size:52
+2026-01-17 22:36:29, EXEC, v:1, k:poo@budega, mode:FULL, rate:40, size:52
+2026-01-17 22:43:11, EXEC, v:1, k:poo@budega, mode:FULL, rate:40, size:59
+2026-01-17 22:43:56, EXEC, v:1, k:poo@budega, mode:FULL, rate:40
+2026-01-17 22:45:01, EXEC, v:1, k:poo@budega, mode:FULL, rate:50, size:62
+2026-01-17 22:45:42, EXEC, v:1, k:poo@budega, mode:FULL, rate:70, size:66
+2026-01-17 22:48:33, EXEC, v:1, k:poo@budega, mode:FULL, rate:80, size:70
+2026-01-17 22:53:01, EXEC, v:1, k:poo@budega, mode:FULL, rate:90, size:70
+2026-01-17 22:54:09, EXEC, v:1, k:poo@budega, mode:FULL, rate:90, size:74
+2026-01-17 23:02:22, EXEC, v:1, k:poo@budega, mode:FULL, rate:90, size:71
+2026-01-17 23:05:08, EXEC, v:1, k:poo@budega, mode:FULL, rate:90, size:73
+2026-01-17 23:05:31, EXEC, v:1, k:poo@budega, mode:FULL, rate:90, size:75
+2026-01-17 23:07:12, EXEC, v:1, k:poo@budega, mode:FULL, rate:80, size:75
+2026-01-17 23:07:34, EXEC, v:1, k:poo@budega, mode:FULL, rate:80, size:73
+2026-01-17 23:07:39, EXEC, v:1, k:poo@budega, mode:FULL, rate:80
+2026-01-17 23:08:53, EXEC, v:1, k:poo@budega, mode:FULL, rate:80
+2026-01-17 23:08:59, EXEC, v:1, k:poo@budega, mode:FULL, rate:80
+2026-01-17 23:10:00, EXEC, v:1, k:poo@budega, mode:FULL, rate:80, size:73
+2026-01-17 23:10:43, EXEC, v:1, k:poo@budega, mode:FULL, rate:90, size:72
+2026-01-17 23:11:00, EXEC, v:1, k:poo@budega, mode:FULL, rate:90, size:72
+2026-01-17 23:11:56, EXEC, v:1, k:poo@budega, mode:FULL, rate:30, size:74
+2026-01-17 23:12:05, EXEC, v:1, k:poo@budega, mode:FULL, rate:100, size:74
+2026-01-17 23:12:16, MOVE, v:1, k:poo@budega, mode:BACK
+2026-01-17 23:12:33, SELF, v:1, k:poo@budega, rate:100, alone:10, study:130
+2026-01-17 23:13:13, SELF, v:1, k:poo@budega, rate:100, alone:10, study:130

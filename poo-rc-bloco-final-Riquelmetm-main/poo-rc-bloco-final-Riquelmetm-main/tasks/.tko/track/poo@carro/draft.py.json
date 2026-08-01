@@ -1,0 +1,69 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-08_03-53-08",
+            "content": "@@ -159,1633 +159,4 @@\n  = 0\n-%0A    %0A    def __str__(self) -%3E str:%0A        return f%22pass:%7Bself.passageiro%7D, gas:%7Bself.gas%7D, km:%7Bself.km%7D%22%0A%0A%0A    def entrar(self):%0A        if self.passageiro %3E= self.passageiromax:%0A            print(%22fail: limite de pessoas atingido%22)%0A            return%0A        self.passageiro += 1%0A        return%0A%0A%0A    def sair(self):%0A        if self.passageiro %3C= 0:%0A            print(%22fail: nao ha ninguem no carro%22)%0A            return%0A        %0A        self.passageiro -= 1%0A        return%0A%0A%0A    def gasolina(self, gasosa:int):%0A        self.gas += gasosa%0A        if self.gas %3E self.gasmax:%0A            self.gas = self.gasmax%0A            return%0A    %0A    def dirigir (self, viajar:int):%0A        if self.gas %3C 0:%0A            print(%22fail: tanque vazio%22)%0A            return%0A        elif self.passageiro %3C 0:%0A            print(%22fail: n%C3%A3o h%C3%A1 ningu%C3%A9m no carro%22)%0A            return%0A        %0A        elif viajar %3E self.gas:%0A            self.km += self.gas%0A            print(f%22fail: tanque vazio ap%C3%B3s andar %7Bself.gas%7D km%22)%0A            self.gas = 0%0A            return%0A        %0A        self.km += viajar%0A        self.gas -= viajar%0A%0A%0Adef main():%0A    carro = Carro()%0A    while True:%0A        z = input()%0A        print(%22$%22 + z)%0A        a = z.split(%22 %22)%0A%0A        if a%5B0%5D == %22end%22:%0A            break%0A%0A        elif a%5B0%5D == %22enter%22:%0A            carro.entrar%0A        elif a%5B0%5D == %22leave%22:%0A            carro.sair()%0A        elif a%5B0%5D == %22show%22:%0A            print(carro)%0A        elif a%5B0%5D == %22drive%22:%0A            viajar = int(a%5B1%5D)%0A            carro.dirigir(viajar)%0A        elif a%5B0%5D == %22fuel%22:%0A            gasosa = int(a%5B1%5D)%0A            carro.gasolina(gasosa)%0A%0Amain()\n",
+            "lines": "7"
+        },
+        {
+            "label": "2026-01-08_15-09-32",
+            "content": "@@ -213,17 +213,16 @@\n  f%22pass:\n- \n %7Bself.pa\n@@ -236,17 +236,16 @@\n o%7D, gas:\n- \n %7Bself.ga\n@@ -251,17 +251,16 @@\n as%7D, km:\n- \n %7Bself.km\n",
+            "lines": "77"
+        },
+        {
+            "label": "2026-01-08_15-14-02",
+            "content": "@@ -1480,18 +1480,16 @@\n o.entrar\n-()\n %0A       \n",
+            "lines": "77"
+        },
+        {
+            "label": "2026-01-08_15-14-41",
+            "content": "@@ -913,32 +913,34 @@\n  return%0A        \n+el\n if self.passagei\n@@ -1034,16 +1034,18 @@\n         \n+el\n if viaja\n",
+            "lines": "77"
+        },
+        {
+            "label": "2026-01-08_15-15-16",
+            "content": "@@ -933,33 +933,32 @@\n elf.passageiro %3C\n-=\n  0:%0A            \n",
+            "lines": "77"
+        },
+        {
+            "label": "2026-01-08_15-15-36",
+            "content": "@@ -972,17 +972,17 @@\n %22fail: n\n-a\n+%C3%A3\n o h%C3%A1 nin\n",
+            "lines": "77"
+        },
+        {
+            "label": "2026-01-08_15-15-42",
+            "content": "@@ -972,25 +972,25 @@\n %22fail: nao h\n-a\n+%C3%A1\n  ningu%C3%A9m no \n",
+            "lines": "77"
+        },
+        {
+            "label": "2026-01-08_15-15-50",
+            "content": "@@ -975,33 +975,33 @@\n il: nao ha ningu\n-e\n+%C3%A9\n m no carro%22)%0A   \n",
+            "lines": "77"
+        },
+        {
+            "label": "2026-01-08_15-15-57",
+            "content": "@@ -1128,17 +1128,17 @@\n vazio ap\n-o\n+%C3%B3\n s andar \n",
+            "lines": "77"
+        },
+        {
+            "label": "2026-01-08_15-16-15",
+            "content": "@@ -1033,18 +1033,16 @@\n         \n-el\n if viaja\n",
+            "lines": "77"
+        },
+        {
+            "label": "2026-01-08_15-17-36",
+            "content": "@@ -921,18 +921,16 @@\n         \n-el\n if self.\n",
+            "lines": "77"
+        },
+        {
+            "label": "2026-01-08_15-17-51",
+            "content": "@@ -850,17 +850,16 @@\n lf.gas %3C\n-=\n  0:%0A    \n",
+            "lines": "77"
+        },
+        {
+            "label": "2026-01-08_15-18-06",
+            "content": "class Carro:\n    def __init__(self):\n        self.passageiro = 0\n        self.passageiromax = 2\n        self.gas = 0\n        self.gasmax = 100\n        self.km = 0\n    \n    def __str__(self) -> str:\n        return f\"pass: {self.passageiro}, gas: {self.gas}, km: {self.km}\"\n\n\n    def entrar(self):\n        if self.passageiro >= self.passageiromax:\n            print(\"fail: limite de pessoas atingido\")\n            return\n        self.passageiro += 1\n        return\n\n\n    def sair(self):\n        if self.passageiro <= 0:\n            print(\"fail: nao ha ninguem no carro\")\n            return\n        \n        self.passageiro -= 1\n        return\n\n\n    def gasolina(self, gasosa:int):\n        self.gas += gasosa\n        if self.gas > self.gasmax:\n            self.gas = self.gasmax\n            return\n    \n    def dirigir (self, viajar:int):\n        if self.gas <= 0:\n            print(\"fail: tanque vazio\")\n            return\n        elif self.passageiro <= 0:\n            print(\"fail: nao ha ninguem no carro\")\n            return\n        \n        elif viajar > self.gas:\n            self.km += self.gas\n            print(f\"fail: tanque vazio apos andar {self.gas} km\")\n            self.gas = 0\n            return\n        \n        self.km += viajar\n        self.gas -= viajar\n\n\ndef main():\n    carro = Carro()\n    while True:\n        z = input()\n        print(\"$\" + z)\n        a = z.split(\" \")\n\n        if a[0] == \"end\":\n            break\n\n        elif a[0] == \"enter\":\n            carro.entrar()\n        elif a[0] == \"leave\":\n            carro.sair()\n        elif a[0] == \"show\":\n            print(carro)\n        elif a[0] == \"drive\":\n            viajar = int(a[1])\n            carro.dirigir(viajar)\n        elif a[0] == \"fuel\":\n            gasosa = int(a[1])\n            carro.gasolina(gasosa)\n\nmain()",
+            "lines": "77"
+        }
+    ]
+}

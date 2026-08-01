@@ -1,0 +1,24 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-14_21-58-55",
+            "content": "@@ -1,175 +0,0 @@\n-class Chinelo:%0A    def __init__(self):%0A        self.__tamanho = 0%0A    %0A    def gettamanho(self):%0A        pass%0A    %0A    def settamanho(self):%0A        pass%0A%0Achinela = Chinelo()%0A\n",
+            "lines": "0"
+        },
+        {
+            "label": "2026-01-14_22-40-38",
+            "content": "@@ -102,29 +102,12 @@\n     \n-return self.__tamanho\n+pass\n %0A   \n@@ -135,334 +135,41 @@\n self\n-, tamanho:int):%0A        self.__tamanho = tamanho%0A%0Achinela = Chinelo()%0A%0Awhile chinela.gettamanho() == 0:%0A    print(%22Digite sue tamanho de chinela%22)%0A    tamanho = int(input())%0A    if tamanho %3E 20 and tamanho %3C= 50:%0A        chinela.settamanho(tamanho)%0A        print(%22Parabens, voce comprou uma chinela tamanho%22, chinela.gettamanho())\n+):%0A        pass%0A%0Achinela = Chinelo()%0A\n",
+            "lines": "11"
+        },
+        {
+            "label": "2026-01-14_22-45-01",
+            "content": "@@ -338,17 +338,16 @@\n amanho %3E\n-=\n  20 and \n@@ -481,30 +481,5 @@\n ho()\n- - 1,chinela.gettamanho()\n )\n",
+            "lines": "18"
+        },
+        {
+            "label": "2026-01-14_22-47-09",
+            "content": "class Chinelo:\n    def __init__(self):\n        self.__tamanho = 0\n    \n    def gettamanho(self):\n        return self.__tamanho\n    \n    def settamanho(self, tamanho:int):\n        self.__tamanho = tamanho\n\nchinela = Chinelo()\n\nwhile chinela.gettamanho() == 0:\n    print(\"Digite sue tamanho de chinela\")\n    tamanho = int(input())\n    if tamanho >= 20 and tamanho <= 50:\n        chinela.settamanho(tamanho)\n        print(\"Parabens, voce comprou uma chinela tamanho\", chinela.gettamanho() - 1,chinela.gettamanho())",
+            "lines": "18"
+        }
+    ]
+}

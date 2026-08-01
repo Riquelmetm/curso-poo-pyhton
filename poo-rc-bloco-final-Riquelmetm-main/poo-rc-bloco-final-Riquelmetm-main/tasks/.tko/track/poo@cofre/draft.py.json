@@ -1,0 +1,24 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-24_16-48-07",
+            "content": "@@ -1,154 +0,0 @@\n-class Item:%0A    def __init__(self, label:str, value:float, volume:int):%0A        self.label = label%0A        self.value = value%0A        self.volume = volume\n",
+            "lines": "0"
+        },
+        {
+            "label": "2026-01-25_13-44-29",
+            "content": "@@ -151,14 +151,4 @@\n lume\n-%0A%0A        \n",
+            "lines": "5"
+        },
+        {
+            "label": "2026-01-25_13-46-33",
+            "content": "@@ -157,107 +157,8 @@\n     \n-%0A    def __str__(self):%0A        return f%22%7Bself.label%7D:%7Bself.value:.2f%7D:%7Bself.volume%7D%22%0A%0A%0Aclass Pig:%0A\n     \n",
+            "lines": "7"
+        },
+        {
+            "label": "2026-01-25_14-12-26",
+            "content": "class Item:\n    def __init__(self, label:str, value:float, volume:int):\n        self.label = label\n        self.value = value\n        self.volume = volume\n\n    \n    def __str__(self):\n        return f\"{self.label}:{self.value:.2f}:{self.volume}\"\n\n\nclass Pig:\n    ",
+            "lines": "13"
+        }
+    ]
+}

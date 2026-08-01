@@ -1,0 +1,79 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-15_05-10-35",
+            "content": "@@ -118,64 +118,8 @@\n    %0A\n-    def gethora (self):%0A        return self.__hora%0A    %0A\n     \n@@ -123,32 +123,33 @@\n    def getminuto\n+ \n (self):%0A        \n@@ -173,106 +173,12 @@\n uto%0A\n-%0A\n     \n-def getsegundo(self):%0A        return self.__segundo%0A    %0A    def sethora(self):%0A        pass%0A\n %0A   \n@@ -186,17 +186,17 @@\n def \n-s\n+g\n etminuto\n (sel\n@@ -195,165 +195,16 @@\n nuto\n-(self):%0A        pass%0A%0A    def setsegundo(self):%0A        pass%0A%0A    def __str__(self) -%3E str:%0A        return f%22%7Bself.__hora%7D:%7Bself.__minuto%7D:%7Bself.__segundo%7D%22%0A\n+ ()%0A    \n     \n",
+            "lines": "11"
+        },
+        {
+            "label": "2026-01-15_05-15-23",
+            "content": "@@ -310,18 +310,8 @@\n self\n-, hora:int\n ):%0A \n@@ -321,27 +321,12 @@\n     \n-self.__hora += hora\n+pass\n %0A%0A  \n@@ -349,129 +349,63 @@\n self\n-, minuto: int):%0A        self.__minuto += minuto%0A%0A    def setsegundo(self, segundo:int):%0A        self.__segundo += segundo\n+):%0A        pass%0A%0A    def setsegundo(self):%0A        pass\n %0A%0A  \n",
+            "lines": "27"
+        },
+        {
+            "label": "2026-01-15_05-22-29",
+            "content": "@@ -592,496 +592,8 @@\n o%7D%22%0A\n-relogio = Relogio()%0Awhile True:%0A    a = input()%0A    print(%22$%22 + a)%0A    b = a.split(%22 %22)%0A%0A    if b%5B0%5D == %22show%22:%0A        print(relogio)%0A    %0A    elif b%5B0%5D == %22end%22:%0A        break%0A%0A    elif b%5B0%5D == %22set%22:%0A        hora = int(b%5B1%5D)%0A        minuto = int(b%5B2%5D)%0A        segundo = int(b%5B3%5D)%0A%0A        if hora %3E 23:%0A            print(%22fail: hora invalida%22)%0A        if minuto %3E 59:%0A            print(%22fail: minuto invalido%22)%0A        if segundo %3E 59:%0A            print(%22fail: segundo invalido%22)%0A%0A    \n     \n",
+            "lines": "27"
+        },
+        {
+            "label": "2026-01-15_05-27-49",
+            "content": "@@ -552,19 +552,16 @@\n f.__hora\n-:02\n %7D:%7Bself.\n@@ -568,19 +568,16 @@\n __minuto\n-:02\n %7D:%7Bself.\n@@ -589,11 +589,8 @@\n undo\n-:02\n %7D%22%0Ar\n",
+            "lines": "51"
+        },
+        {
+            "label": "2026-01-15_05-33-35",
+            "content": "@@ -1083,26 +1083,8 @@\n do%22)\n-%0A        %0A        \n %0A%0A  \n",
+            "lines": "51"
+        },
+        {
+            "label": "2026-01-15_05-34-07",
+            "content": "@@ -1101,125 +1101,8 @@\n     \n-else:%0A            relogio.sethora(hora)%0A            relogio.setminuto(minuto)%0A            relogio.setsegundo(segundo)\n %0A%0A  \n",
+            "lines": "53"
+        },
+        {
+            "label": "2026-01-15_05-35-01",
+            "content": "@@ -339,16 +339,17 @@\n .__hora \n++\n = hora%0A%0A\n@@ -408,16 +408,17 @@\n _minuto \n++\n = minuto\n@@ -481,16 +481,17 @@\n segundo \n++\n = segund\n",
+            "lines": "56"
+        },
+        {
+            "label": "2026-01-15_05-35-50",
+            "content": "@@ -953,46 +953,65 @@\n     \n-else:%0A            relogio.sethora(hora\n+if minuto %3E 59:%0A            print(%22fail: minuto invalido%22\n )%0A  \n@@ -1011,37 +1011,38 @@\n do%22)%0A        if \n-minut\n+segund\n o %3E 59:%0A        \n@@ -1050,37 +1050,38 @@\n    print(%22fail: \n-minut\n+segund\n o invalido%22)%0A   \n@@ -1069,32 +1069,41 @@\n undo invalido%22)%0A\n+        %0A\n         else:%0A  \n@@ -1127,105 +1127,56 @@\n .set\n-minuto(minuto)%0A        if segundo %3E 59:%0A            print(%22fail: segundo invalido%22)%0A        else:\n+hora(hora)%0A            relogio.setminuto(minuto)\n %0A   \n",
+            "lines": "56"
+        },
+        {
+            "label": "2026-01-15_05-39-07",
+            "content": "@@ -494,315 +494,8 @@\n do%0A%0A\n-%0A    def nextsecond(self):%0A        self.__segundo += 1%0A        if self.__segundo %3E 59:%0A            self.__segundo = 0%0A            self.__minuto += 1%0A%0A        if self.__minuto %3E 59:%0A            self.__minuto = 0%0A            self.__hora += 1%0A        %0A        if self.__hora %3E 23:%0A            self.__hora = 0%0A%0A\n     \n@@ -1235,39 +1235,8 @@\n do)%0A\n-    %0A    elif b%5B0%5D == %22next%22:%0A%0A\n %0A   \n",
+            "lines": "57"
+        },
+        {
+            "label": "2026-01-15_05-42-07",
+            "content": "@@ -1572,37 +1572,8 @@\n t%22:%0A\n-        relogio.nextsecond()%0A\n %0A%0A  \n",
+            "lines": "74"
+        },
+        {
+            "label": "2026-01-15_05-42-22",
+            "content": "@@ -323,115 +323,8 @@\n t):%0A\n-        if hora %3E 23:%0A            print(%22fail: hora invalida%22)     %0A            return  %0A        else:%0A    \n     \n@@ -345,31 +345,16 @@\n a = hora\n-%0A        return\n %0A%0A    de\n@@ -389,112 +389,8 @@\n t):%0A\n-        if minuto %3E 59:%0A            print(%22fail: minuto invalido%22)%0A            return%0A        else:%0A    \n     \n@@ -416,35 +416,16 @@\n  minuto%0A\n-        return%0A    \n %0A    def\n@@ -460,114 +460,8 @@\n t):%0A\n-        if segundo %3E 59:%0A            print(%22fail: segundo invalido%22)%0A            return%0A        else:%0A    \n     \n@@ -489,30 +489,16 @@\n segundo%0A\n-        return\n %0A%0A    de\n@@ -1188,178 +1188,8 @@\n 3%5D)%0A\n-    %0A    elif b%5B0%5D == %22next%22:%0A        relogio.nextsecond()%0A    %0A    elif b%5B0%5D == %22init%22:%0A        hora = int(b%5B1%5D)%0A        minuto = int(b%5B2%5D)%0A        segundo = int(b%5B3%5D)%0A%0A\n %0A   \n@@ -1248,16 +1248,30 @@\n alida%22)%0A\n+        else:%0A\n         \n@@ -1290,19 +1290,21 @@\n sethora(\n-0)%0A\n+hora)\n %0A       \n@@ -1367,41 +1367,8 @@\n o%22)%0A\n-            relogio.setminuto(0)%0A\n     \n@@ -1415,17 +1415,16 @@\n minuto)%0A\n-%0A\n         \n@@ -1488,42 +1488,8 @@\n o%22)%0A\n-            relogio.setsegundo(0)%0A\n     \n@@ -1538,16 +1538,75 @@\n egundo)%0A\n+    %0A    elif b%5B0%5D == %22next%22:%0A        relogio.nextsecond()%0A\n %0A%0A      \n",
+            "lines": "75"
+        },
+        {
+            "label": "2026-01-15_05-50-19",
+            "content": "@@ -1552,109 +1552,8 @@\n %5B3%5D)\n-%0A%0A        relogio.sethora(hora)%0A        relogio.setminuto(minuto)%0A        relogio.setsegundo(segundo)\n %0A   \n",
+            "lines": "98"
+        },
+        {
+            "label": "2026-01-15_05-51-08",
+            "content": "@@ -1918,56 +1918,8 @@\n a(0)\n-%0A        else:%0A            relogio.sethora(hora)\n %0A%0A  \n",
+            "lines": "102"
+        },
+        {
+            "label": "2026-01-15_05-51-50",
+            "content": "@@ -1469,25 +1469,16 @@\n  %22set%22:%0A\n-        %0A\n         \n",
+            "lines": "104"
+        },
+        {
+            "label": "2026-01-15_06-14-46",
+            "content": "class Relogio:\n    def __init__(self):\n        self.__hora = 0\n        self.__minuto = 0\n        self.__segundo = 0\n    \n    def gethora (self):\n        return self.__hora\n    \n    def getminuto(self):\n        return self.__minuto\n\n    def getsegundo(self):\n        return self.__segundo\n    \n    def sethora(self, hora:int):\n        if hora > 23:\n            print(\"fail: hora invalida\")     \n            return  \n        else:\n            self.__hora = hora\n        return\n\n    def setminuto(self, minuto: int):\n        if minuto > 59:\n            print(\"fail: minuto invalido\")\n            return\n        else:\n            self.__minuto = minuto\n        return\n    \n    def setsegundo(self, segundo:int):\n        if segundo > 59:\n            print(\"fail: segundo invalido\")\n            return\n        else:\n            self.__segundo = segundo\n        return\n\n    def nextsecond(self):\n        self.__segundo += 1\n        if self.__segundo > 59:\n            self.__segundo = 0\n            self.__minuto += 1\n\n        if self.__minuto > 59:\n            self.__minuto = 0\n            self.__hora += 1\n        \n        if self.__hora > 23:\n            self.__hora = 0\n\n    def __str__(self) -> str:\n        return f\"{self.__hora:02}:{self.__minuto:02}:{self.__segundo:02}\"\nrelogio = Relogio()\nwhile True:\n    a = input()\n    print(\"$\" + a)\n    b = a.split(\" \")\n\n    if b[0] == \"show\":\n        print(relogio)\n    \n    elif b[0] == \"end\":\n        break\n\n    elif b[0] == \"set\":\n        \n        hora = int(b[1])\n        minuto = int(b[2])\n        segundo = int(b[3])\n\n        relogio.sethora(hora)\n        relogio.setminuto(minuto)\n        relogio.setsegundo(segundo)\n    \n    elif b[0] == \"next\":\n        relogio.nextsecond()\n    \n    elif b[0] == \"init\":\n        hora = int(b[1])\n        minuto = int(b[2])\n        segundo = int(b[3])\n\n\n        if hora > 23:\n            print(\"fail: hora invalida\")\n            relogio.sethora(0)\n        else:\n            relogio.sethora(hora)\n\n        if minuto > 59:\n            print(\"fail: minuto invalido\")\n            relogio.setminuto(0)\n        else:\n            relogio.setminuto(minuto)\n\n        if segundo > 59:\n            print(\"fail: segundo invalido\")\n            relogio.setsegundo(0)\n        else:\n            relogio.setsegundo(segundo)\n\n\n        ",
+            "lines": "105"
+        }
+    ]
+}

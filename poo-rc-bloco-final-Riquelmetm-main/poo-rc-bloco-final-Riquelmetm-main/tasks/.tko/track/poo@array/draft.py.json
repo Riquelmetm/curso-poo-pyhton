@@ -1,0 +1,49 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-24_01-31-28",
+            "content": "@@ -1,325 +0,0 @@\n-class Foo:%0A    def __init__(self, x: int):%0A        self.x = x%0A%0A    def __str__(self):%0A        return f'Foo(%7Bself.x%7D)'%0A%0Alista_vazia: list%5Bint%5D = %5B%5D%0Alista_preenchida: list%5Bint%5D = %5B1, 2, 3, 4, 5%5D%0Alista_preencida_objetos: list%5BFoo%5D = %5BFoo(1), Foo(2), Foo(3), Foo(4), Foo(5)%5D%0A%0Alista_vazia.append(1)%0Alista_preenchida.append(Foo(6))\n",
+            "lines": "0"
+        },
+        {
+            "label": "2026-01-24_01-38-43",
+            "content": "@@ -29,16 +29,17 @@\n self, x:\n+ \n int):%0A  \n@@ -49,21 +49,17 @@\n    self.\n-lista\n+x\n  = x%0A%0A  \n@@ -99,17 +99,21 @@\n rn f\n-%22\n+'Foo(\n %7Bself.x%7D\n %22%0A  \n@@ -112,14 +112,11 @@\n f.x%7D\n-%22%0A    \n+)'%0A\n %0Alis\n@@ -264,39 +264,16 @@\n Foo(5)%5D%0A\n-print(lista_preenchida)\n %0Alista_v\n@@ -322,180 +322,4 @@\n (6))\n-%0Alista_preencida_objetos.pop(0)%0A%0Aprint(lista_vazia)%0Aprint(lista_preenchida)%0Aprint(lista_preencida_objetos)%0A%0Alista_preenchida.remove(3)%0Aprint(lista_preenchida)%0A%0Alista_preenchida\n",
+            "lines": "13"
+        },
+        {
+            "label": "2026-01-29_23-45-37",
+            "content": "@@ -277,35 +277,250 @@\n nt(l\n-en(lista_preencida_objetos))%0A%0A%0A\n+ista_preenchida)%0Alista_vazia.append(1)%0Alista_preenchida.append(Foo(6))%0Alista_preencida_objetos.pop(0)%0A%0Aprint(lista_vazia)%0Aprint(lista_preenchida)%0Aprint(lista_preencida_objetos)%0A%0Alista_preenchida.remove(3)%0Aprint(lista_preenchida)%0A%0Alista_preenchida\n",
+            "lines": "23"
+        },
+        {
+            "label": "2026-01-29_23-49-36",
+            "content": "@@ -306,143 +306,6 @@\n s))%0A\n-lista_preenchida.append(10)%0Afor i in lista_preenchida:%0A    print(i)%0A    %0Alista_preenchida.pop(0)%0A%0Afor i in lista_preenchida:%0A    print(i)\n %0A%0A\n",
+            "lines": "13"
+        },
+        {
+            "label": "2026-01-29_23-50-50",
+            "content": "@@ -370,16 +370,20 @@\n rint(i)%0A\n+    \n %0Alista_p\n@@ -400,10 +400,9 @@\n pop(\n--1\n+0\n )%0A%0Af\n",
+            "lines": "20"
+        },
+        {
+            "label": "2026-01-29_23-51-04",
+            "content": "@@ -374,19 +374,8 @@\n (i)%0A\n-print(%22%5Cn%22)\n %0Alis\n",
+            "lines": "20"
+        },
+        {
+            "label": "2026-01-29_23-51-25",
+            "content": "@@ -453,88 +453,4 @@\n i)%0A%0A\n-print(%22%5Cn%22)%0Alista_preenchida.insert(0, 21)%0A%0Afor i in lista_preenchida:%0A    print(i)%0A\n",
+            "lines": "20"
+        },
+        {
+            "label": "2026-01-29_23-52-20",
+            "content": "@@ -537,149 +537,4 @@\n (i)%0A\n-%0Alista_preenchida.pop(0)%0A%0Afor i in lista_preenchida:%0A    print(i)%0A%0Aprint(%22%5Cn%22)%0A%0A%0Alista_preenchida.pop(2)%0A%0Afor i in lista_preenchida:%0A    print(i)\n",
+            "lines": "25"
+        },
+        {
+            "label": "2026-01-29_23-53-28",
+            "content": "class Foo:\n    def __init__(self, x:int):\n        self.lista = x\n\n    def __str__(self):\n        return f\"{self.x}\"\n    \nlista_vazia: list[int] = []\nlista_preenchida: list[int] = [1, 2, 3, 4, 5]\nlista_preencida_objetos: list[Foo] = [Foo(1), Foo(2), Foo(3), Foo(4), Foo(5)]\nprint(len(lista_preencida_objetos))\nlista_preenchida.append(10)\nfor i in lista_preenchida:\n    print(i)\nprint(\"\\n\")\nlista_preenchida.pop(-1)\n\nfor i in lista_preenchida:\n    print(i)\n\nprint(\"\\n\")\nlista_preenchida.insert(0, 21)\n\nfor i in lista_preenchida:\n    print(i)\n\nlista_preenchida.pop(0)\n\nfor i in lista_preenchida:\n    print(i)\n\nprint(\"\\n\")\n\n\nlista_preenchida.pop(2)\n\nfor i in lista_preenchida:\n    print(i)",
+            "lines": "38"
+        }
+    ]
+}

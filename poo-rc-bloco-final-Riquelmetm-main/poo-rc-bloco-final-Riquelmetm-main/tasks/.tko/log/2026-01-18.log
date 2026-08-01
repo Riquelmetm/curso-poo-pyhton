@@ -1,0 +1,30 @@
+2026-01-18 03:40:32, MOVE, v:1, k:poo@budega, mode:PICK
+2026-01-18 03:40:46, MOVE, v:1, k:poo@budega, mode:BACK
+2026-01-18 03:40:52, MOVE, v:1, k:poo@lapiseira, mode:DOWN
+2026-01-18 03:42:22, MOVE, v:1, k:poo@lapiseira, mode:PICK
+2026-01-18 03:42:22, EXEC, v:1, k:poo@lapiseira, mode:FULL, rate:0, size:0
+2026-01-18 03:42:23, MOVE, v:1, k:poo@lapiseira, mode:BACK
+2026-01-18 03:55:27, MOVE, v:1, k:poo@lapiseira, mode:PICK
+2026-01-18 03:55:28, EXEC, v:1, k:poo@lapiseira, mode:FULL, rate:0, size:67
+2026-01-18 03:55:28, MOVE, v:1, k:poo@lapiseira, mode:BACK
+2026-01-18 03:56:04, MOVE, v:1, k:poo@lapiseira, mode:PICK
+2026-01-18 03:56:04, EXEC, v:1, k:poo@lapiseira, mode:FULL, rate:0, size:113
+2026-01-18 03:56:05, EXEC, v:1, k:poo@lapiseira, mode:FULL, rate:0
+2026-01-18 04:08:43, EXEC, v:1, k:poo@lapiseira, mode:FULL, rate:7, size:115
+2026-01-18 04:09:25, EXEC, v:1, k:poo@lapiseira, mode:FULL, rate:7
+2026-01-18 04:10:49, EXEC, v:1, k:poo@lapiseira, mode:FULL, rate:7, size:115
+2026-01-18 04:11:07, EXEC, v:1, k:poo@lapiseira, mode:FULL, rate:14, size:115
+2026-01-18 04:12:35, EXEC, v:1, k:poo@lapiseira, mode:FULL, rate:0, size:114
+2026-01-18 04:13:06, EXEC, v:1, k:poo@lapiseira, mode:FULL, rate:14, size:115
+2026-01-18 04:14:04, EXEC, v:1, k:poo@lapiseira, mode:FULL, rate:14
+2026-01-18 04:15:11, EXEC, v:1, k:poo@lapiseira, mode:FULL, rate:35, size:115
+2026-01-18 04:18:10, EXEC, v:1, k:poo@lapiseira, mode:FULL, rate:42, size:120
+2026-01-18 04:18:58, EXEC, v:1, k:poo@lapiseira, mode:FULL, rate:42, size:123
+2026-01-18 04:19:21, EXEC, v:1, k:poo@lapiseira, mode:FULL, rate:42, size:124
+2026-01-18 04:19:36, EXEC, v:1, k:poo@lapiseira, mode:FULL, rate:57, size:124
+2026-01-18 04:20:02, EXEC, v:1, k:poo@lapiseira, mode:FULL, rate:100, size:125
+2026-01-18 04:20:08, MOVE, v:1, k:poo@lapiseira, mode:BACK
+2026-01-18 04:20:16, SELF, v:1, k:poo@lapiseira, rate:100, alone:10, study:40
+2026-01-18 04:21:52, MOVE, v:1, k:poo@lapiseira, mode:PICK
+2026-01-18 04:21:53, EXEC, v:1, k:poo@lapiseira, mode:FULL, rate:100
+2026-01-18 04:21:55, MOVE, v:1, k:poo@lapiseira, mode:BACK

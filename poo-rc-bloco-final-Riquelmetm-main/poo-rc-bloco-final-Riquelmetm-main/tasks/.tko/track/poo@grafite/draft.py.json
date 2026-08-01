@@ -1,0 +1,124 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-16_17-57-54",
+            "content": "@@ -1,979 +0,0 @@\n-class Grafite:%0A    def __init__(self, thick: int, hard:str, size:int):%0A        self.__thickness: int = thick%0A        self.__hardness: str = hard%0A        self.__size:int = size%0A    %0A    def getsize(self):%0A        return self.__size%0A    %0A    def gethard(self):%0A        return self.__hardness%0A    %0A    def getthick(self):%0A        return self.__thickness%0A    %0A    def usagepersheet(self):%0A        pass%0A%0A    def __str__(self) -%3E str:%0A        return f%22%22%0A%0Aclass Pencil:%0A    def __init__(self, thick:int):%0A        self.thickness = thick%0A        self.tip: Grafite %7C None = None%0A    %0A    def hasgrafite(self):%0A        pass%0A%0A    def insert(self, lead: Grafite):%0A        pass%0A%0A    def remover(self):%0A        pass%0A%0A    def writepage(self):%0A        pass%0A%0A    def __str__(self) -%3E str:%0A        return f%22%22%0A%0A%0A%0Agrafite = Grafite(1, %22a%22, 4)%0Awhile True:%0A    a = input()%0A    print(%22$%22 + a)%0A    b = a.split(%22 %22)%0A%0A    if b%5B0%5D== %22end%22:%0A        break%0A%0A    elif b%5B0%5D == %22show%22:%0A        print(grafite)%0A    \n",
+            "lines": "0"
+        },
+        {
+            "label": "2026-01-16_18-14-37",
+            "content": "@@ -819,30 +819,8 @@\n  4)%0A\n-lapiseira = Pencil(0)%0A\n whil\n@@ -976,89 +976,4 @@\n     \n-%0A    elif b%5B0%5D == %22init%22:%0A        thick = int(b%5B1%5D)%0A        lapiseira = Pencil(thick)\n",
+            "lines": "55"
+        },
+        {
+            "label": "2026-01-16_18-16-44",
+            "content": "@@ -1040,12 +1040,10 @@\n k = \n-floa\n+in\n t(b%5B\n",
+            "lines": "59"
+        },
+        {
+            "label": "2026-01-16_18-17-23",
+            "content": "@@ -485,20 +485,18 @@\n , thick:\n-floa\n+in\n t):%0A    \n@@ -785,53 +785,8 @@\n n f%22\n-calibre: %7Bself.thickness%7D, grafite:%7Bself.tip%7D\n %22%0A%0A%0A\n",
+            "lines": "59"
+        },
+        {
+            "label": "2026-01-16_18-18-18",
+            "content": "@@ -443,59 +443,9 @@\n n f%22\n-%7Bself.getthick()%7D, %7Bself.gethard%7D, %7Bself.getsize%7D%22%0A\n+%22\n %0A%0Acl\n@@ -1028,25 +1028,23 @@\n   print(\n-lapiseira\n+grafite\n )%0A    %0A \n",
+            "lines": "59"
+        },
+        {
+            "label": "2026-01-16_18-22-17",
+            "content": "@@ -820,118 +820,8 @@\n tr:%0A\n-        if self.tip is None:%0A            return f%22calibre: %7Bself.thickness%7D, grafite: null%22%0A        else:%0A    \n     \n",
+            "lines": "60"
+        },
+        {
+            "label": "2026-01-16_18-23-26",
+            "content": "@@ -38,20 +38,18 @@\n  thick: \n-floa\n+in\n t, hard:\n@@ -90,20 +90,18 @@\n ckness: \n-floa\n+in\n t = thic\n@@ -1294,178 +1294,4 @@\n ick)\n-%0A%0A    elif b%5B0%5D == %22insert%22:%0A        thick = float(b%5B1%5D)%0A        hard = b%5B2%5D%0A        size = int(b%5B3%5D)%0A        lead = Grafite(thick, hard, size)%0A        lapiseira.insert(lead)\n",
+            "lines": "63"
+        },
+        {
+            "label": "2026-01-16_18-44-29",
+            "content": "@@ -394,260 +394,12 @@\n     \n-if self.__hardness == %22HB%22:%0A            return 1%0A        %0A        elif self.__hardness == %222B%22:%0A            return 2%0A        %0A        elif self.__hardness == %224B%22:%0A            return 4%0A        %0A        elif self.__hardness == %226B%22:%0A            return 6\n+pass\n %0A%0A  \n@@ -708,28 +708,20 @@\n         \n-if self.tip \n+pass\n %0A%0A    de\n",
+            "lines": "70"
+        },
+        {
+            "label": "2026-01-16_18-50-21",
+            "content": "@@ -971,87 +971,9 @@\n .tip\n-.getthick() != self.thickness:%0A            print(%22fail: calibre incompativel%22)%0A\n+ \n %0A%0A  \n",
+            "lines": "80"
+        },
+        {
+            "label": "2026-01-16_18-53-07",
+            "content": "@@ -723,18 +723,16 @@\n .gethard\n-()\n %7D, %7Bself\n@@ -739,18 +739,16 @@\n .getsize\n-()\n %7D%22%0A%0A%0Acla\n@@ -959,20 +959,24 @@\n      if \n-lead\n+self.tip\n .getthic\n@@ -1050,51 +1050,8 @@\n l%22)%0A\n-            return%0A        self.tip = lead%0A\n %0A%0A  \n",
+            "lines": "82"
+        },
+        {
+            "label": "2026-01-16_18-57-58",
+            "content": "@@ -691,17 +691,16 @@\n eturn f%22\n-%5B\n %7Bself.ge\n@@ -708,17 +708,18 @@\n thick()%7D\n-:\n+, \n %7Bself.ge\n@@ -726,17 +726,18 @@\n thard()%7D\n-:\n+, \n %7Bself.ge\n@@ -744,17 +744,16 @@\n tsize()%7D\n-%5D\n %22%0A%0A%0Aclas\n",
+            "lines": "84"
+        },
+        {
+            "label": "2026-01-16_18-58-30",
+            "content": "@@ -691,17 +691,16 @@\n eturn f%22\n- \n %5B%7Bself.g\n",
+            "lines": "84"
+        },
+        {
+            "label": "2026-01-16_18-58-43",
+            "content": "@@ -1069,89 +1069,8 @@\n turn\n-%0A%0A        elif self.tip is not None:%0A            print(%22fail: ja existe grafite%22)\n %0A   \n",
+            "lines": "84"
+        },
+        {
+            "label": "2026-01-16_18-59-41",
+            "content": "@@ -1147,35 +1147,16 @@\n afite%22)%0A\n-            return%0A\n         \n",
+            "lines": "87"
+        },
+        {
+            "label": "2026-01-16_19-00-21",
+            "content": "@@ -1227,23 +1227,12 @@\n     \n-self.tip = None\n+pass\n %0A%0A  \n",
+            "lines": "88"
+        },
+        {
+            "label": "2026-01-16_19-03-09",
+            "content": "@@ -1238,31 +1238,16 @@\n p = None\n-%0A        return\n %0A%0A    de\n",
+            "lines": "88"
+        },
+        {
+            "label": "2026-01-16_19-03-26",
+            "content": "@@ -1253,25 +1253,16 @@\n   return\n- self.tip\n %0A%0A    de\n",
+            "lines": "89"
+        },
+        {
+            "label": "2026-01-16_19-03-51",
+            "content": "@@ -1215,35 +1215,32 @@\n (self):%0A        \n-if \n self.tip is None\n@@ -1232,35 +1232,31 @@\n elf.tip \n-is\n+=\n  None\n-:%0A  \n+%0A\n         \n   print(\n@@ -1251,82 +1251,23 @@\n     \n-  print(%22fail: nao existe grafite%22)%0A        self.tip = None%0A        return\n+return self.tip\n %0A%0A  \n",
+            "lines": "89"
+        },
+        {
+            "label": "2026-01-16_19-05-15",
+            "content": "@@ -2051,60 +2051,4 @@\n ead)\n-%0A%0A    elif b%5B0%5D == %22remove%22:%0A        lapiseira.remover()\n",
+            "lines": "91"
+        },
+        {
+            "label": "2026-01-16_19-05-43",
+            "content": "@@ -1367,74 +1367,12 @@\n     \n-if self.tip is None:%0A            print(%22fail: nao existe grafite%22)\n+pass\n %0A%0A  \n",
+            "lines": "94"
+        },
+        {
+            "label": "2026-01-16_19-15-16",
+            "content": "@@ -2169,65 +2169,4 @@\n er()\n-%0A    %0A    elif b%5B0%5D == %22write%22:%0A        lapiseira.writepage()\n",
+            "lines": "95"
+        },
+        {
+            "label": "2026-01-16_19-15-52",
+            "content": "@@ -352,72 +352,8 @@\n ess%0A\n-%0A    def setsize(self, valor:int):%0A        self.__size = valor%0A%0A\n     \n@@ -1433,387 +1433,8 @@\n te%22)\n-%0A            return%0A%0A        if self.tip.getsize() %3C= 10:%0A            print(%22fail: tamanho insuficiente%22)%0A            return%0A%0A        gasto = self.tip.usagepersheet()%0A%0A        tamanho = self.tip.getsize() - gasto%0A%0A        if tamanho %3E= 10:%0A            self.tip.setsize(tamanho)%0A            return%0A        %0A        else:%0A            self.tip.setsize(10)%0A            print(%22fail:%22)\n %0A%0A  \n",
+            "lines": "98"
+        },
+        {
+            "label": "2026-01-16_19-39-50",
+            "content": "@@ -1874,25 +1874,8 @@\n ail:\n- folha incompleta\n %22)%0A%0A\n",
+            "lines": "119"
+        },
+        {
+            "label": "2026-01-16_19-40-02",
+            "content": "class Grafite:\n    def __init__(self, thick: float, hard:str, size:int):\n        self.__thickness: float = thick\n        self.__hardness: str = hard\n        self.__size:int = size\n    \n    def getsize(self):\n        return self.__size\n    \n    def gethard(self):\n        return self.__hardness\n    \n    def getthick(self):\n        return self.__thickness\n\n    def setsize(self, valor:int):\n        self.__size = valor\n\n    \n    def usagepersheet(self):\n        if self.__hardness == \"HB\":\n            return 1\n        \n        elif self.__hardness == \"2B\":\n            return 2\n        \n        elif self.__hardness == \"4B\":\n            return 4\n        \n        elif self.__hardness == \"6B\":\n            return 6\n\n    def __str__(self) -> str:\n        return f\" [{self.getthick()}:{self.gethard()}:{self.getsize()}]\"\n\n\nclass Pencil:\n    def __init__(self, thick:float):\n        self.thickness = thick\n        self.tip: Grafite | None = None\n    \n    def hasgrafite(self):\n        pass\n\n    def insert(self, lead: Grafite):\n        if lead.getthick() != self.thickness:\n            print(\"fail: calibre incompativel\")\n            return\n\n        elif self.tip is not None:\n            print(\"fail: ja existe grafite\")\n            return\n        self.tip = lead\n\n\n    def remover(self):\n        if self.tip is None:\n            print(\"fail: nao existe grafite\")\n        self.tip = None\n        return\n\n    def writepage(self):\n        if self.tip is None:\n            print(\"fail: nao existe grafite\")\n            return\n\n        if self.tip.getsize() <= 10:\n            print(\"fail: tamanho insuficiente\")\n            return\n\n        gasto = self.tip.usagepersheet()\n\n        tamanho = self.tip.getsize() - gasto\n\n        if tamanho >= 10:\n            self.tip.setsize(tamanho)\n            return\n        \n        else:\n            self.tip.setsize(10)\n            print(\"fail: folha incompleta\")\n\n    def __str__(self) -> str:\n        if self.tip is None:\n            return f\"calibre: {self.thickness}, grafite: null\"\n        else:\n            return f\"calibre: {self.thickness}, grafite:{self.tip}\"\n\n\n\ngrafite = Grafite(1, \"a\", 4)\nlapiseira = Pencil(0)\nwhile True:\n    a = input()\n    print(\"$\" + a)\n    b = a.split(\" \")\n\n    if b[0]== \"end\":\n        break\n\n    elif b[0] == \"show\":\n        print(lapiseira)\n    \n    elif b[0] == \"init\":\n        thick = float(b[1])\n        lapiseira = Pencil(thick)\n\n    elif b[0] == \"insert\":\n        thick = float(b[1])\n        hard = b[2]\n        size = int(b[3])\n        lead = Grafite(thick, hard, size)\n        lapiseira.insert(lead)\n\n    elif b[0] == \"remove\":\n        lapiseira.remover()\n    \n    elif b[0] == \"write\":\n        lapiseira.writepage()",
+            "lines": "119"
+        }
+    ]
+}

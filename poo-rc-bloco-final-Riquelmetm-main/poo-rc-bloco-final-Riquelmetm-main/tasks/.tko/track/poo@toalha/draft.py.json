@@ -1,0 +1,54 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-08_01-14-55",
+            "content": "@@ -1,934 +0,0 @@\n-%0Aclass Towel:%0A    def __init__(self, color: str, size: str):%0A        self.color: str = color%0A        self.size: str = size%0A        self.wetness: int = 0%0A    %0A    def getMaxWetness(self) -%3E int:%0A        if self.size == %22P%22:%0A            return 10%0A        if self.size == %22M%22:%0A            return 20%0A        if self.size == %22G%22:%0A            return 30%0A        return 0%0A%0A    def dry(self, amount: int) -%3E None:%0A        self.wetness += amount%0A        if self.wetness %3E self.getMaxWetness():%0A            print(%22toalha encharcada%22)%0A            self.wetness = self.getMaxWetness()%0A    %0A    def wringOut(self) -%3E None:%0A        self.wetness = 0%0A    %0A    def isDry(self) -%3E bool:%0A        return self.wetness == 0%0A%0A%0A    def show(self) -%3E None:%0A        print(self)%0A%0A    def __str__(self) -%3E str:%0A        return f%22%7Bself.color%7D %7Bself.size%7D %7Bself.wetness%7D%22%0A%0A# Testes%0Atoalha = Towel(%22Verde%22, %22G%22)%0Atoalha.dry(2)%0Aprint(toalha)%0Atoalha.dry(40)%0Aprint(toalha)\n",
+            "lines": "0"
+        },
+        {
+            "label": "2026-01-08_01-23-34",
+            "content": "@@ -914,10 +914,10 @@\n dry(\n-28\n+40\n )%0Apr\n",
+            "lines": "41"
+        },
+        {
+            "label": "2026-01-08_01-23-48",
+            "content": "@@ -931,33 +931,4 @@\n lha)\n-%0Atoalha.dry(60)%0Aprint(toalha)\n",
+            "lines": "41"
+        },
+        {
+            "label": "2026-01-08_01-24-08",
+            "content": "@@ -960,18 +960,4 @@\n lha)\n-%0Atoalha.show()\n",
+            "lines": "43"
+        },
+        {
+            "label": "2026-01-08_01-24-37",
+            "content": "@@ -970,15 +970,8 @@\n a.show()\n-%0Atoalha\n",
+            "lines": "44"
+        },
+        {
+            "label": "2026-01-08_01-25-10",
+            "content": "@@ -981,12 +981,4 @@\n alha\n-.isDry()\n",
+            "lines": "45"
+        },
+        {
+            "label": "2026-01-08_01-25-12",
+            "content": "@@ -985,22 +985,8 @@\n .isDry()\n-%0Aprint(toalha)\n",
+            "lines": "45"
+        },
+        {
+            "label": "2026-01-08_01-25-25",
+            "content": "@@ -1003,36 +1003,4 @@\n lha)\n-%0Atoalha.wringOut()%0Aprint(toalha)\n",
+            "lines": "46"
+        },
+        {
+            "label": "2026-01-08_01-26-09",
+            "content": "@@ -1035,47 +1035,4 @@\n lha)\n-%0A%0Atoalha = Towel(%22Rosa%22, %22P%22)%0Aprint(toalha)\n",
+            "lines": "48"
+        },
+        {
+            "label": "2026-01-08_01-28-53",
+            "content": "\nclass Towel:\n    def __init__(self, color: str, size: str):\n        self.color: str = color\n        self.size: str = size\n        self.wetness: int = 0\n    \n    def getMaxWetness(self) -> int:\n        if self.size == \"P\":\n            return 10\n        if self.size == \"M\":\n            return 20\n        if self.size == \"G\":\n            return 30\n        return 0\n\n    def dry(self, amount: int) -> None:\n        self.wetness += amount\n        if self.wetness > self.getMaxWetness():\n            print(\"toalha encharcada\")\n            self.wetness = self.getMaxWetness()\n    \n    def wringOut(self) -> None:\n        self.wetness = 0\n    \n    def isDry(self) -> bool:\n        return self.wetness == 0\n\n\n    def show(self) -> None:\n        print(self)\n\n    def __str__(self) -> str:\n        return f\"{self.color} {self.size} {self.wetness}\"\n\n# Testes\ntoalha = Towel(\"Verde\", \"G\")\ntoalha.dry(2)\nprint(toalha)\ntoalha.dry(28)\nprint(toalha)\ntoalha.dry(60)\nprint(toalha)\ntoalha.show()\ntoalha.isDry()\nprint(toalha)\ntoalha.wringOut()\nprint(toalha)\n\ntoalha = Towel(\"Rosa\", \"P\")\nprint(toalha)",
+            "lines": "51"
+        }
+    ]
+}

@@ -1,0 +1,74 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-18_03-42-22",
+            "content": "@@ -1,1700 +0,0 @@\n-class Grafite:%0A    def __init__(self, thick:float, hard:str, size:int):%0A        self.__thickness: float %0A        self.__hardness:str = hard%0A        self.__size:int = size%0A%0A    def getsize(self):%0A        return self.__size%0A    def gethard(self):%0A        return self.__thickness%0A    def getthick(self):%0A        return self.__thickness%0A    %0A    def setsize(self, valor:int):%0A        self.__size = valor%0A        return%0A    %0A    def usagepersheet(self):%0A        if self.__hardness == %22HB%22:%0A            return 1%0A        elif self.__hardness == %222B%22:%0A            return 2%0A        elif self.__hardness == %224B%22:%0A            return 4%0A        elif self.__hardness == %226B%22:%0A            return 6%0A    %0A    def __str__(self) -%3E str:%0A        return f%22%5B%7Bself.getthick%7D:%7Bself.gethard%7D:%7Bself.getsize%7D%5D%22%0A    %0A%0Aclass Pencil:%0A    def __init__(self, thick:float) -%3E None:%0A        self.thickness = thick%0A        self.tip: Grafite %7C None = None%0A    %0A    def insert(self, lead: Grafite):%0A        if lead.getthick() != self.thickness:%0A            print(%22fail: calibre incompativel%22)%0A            return%0A        %0A        elif self.tip is not None:%0A            print(%22fail: ja existe grafite%22)%0A            return%0A        self.tip = lead%0A    %0A    def remover(self):%0A        if self.tip is None:%0A            print(%22fail: nao existe grafite%22)%0A        self.tip = None%0A        return%0A    %0A    def writepage(self):%0A        if self.tip is None:%0A            print(%22fail: nao existe grafite%22)%0A            return%0A        %0A        if self.tip.getsize() %3C= 10:%0A            print(%22fail: tamanho insuficiente%22)%0A            return%0A        %0A        gasto = self.tip.usagepersheet()%0A%0A        tamanho = self.tip.getsize() - gasto%0A%0A        %0A        \n",
+            "lines": "0"
+        },
+        {
+            "label": "2026-01-18_03-55-28",
+            "content": "@@ -1688,981 +1688,8 @@\n     \n-if tamanho %3E= 10:%0A            self.tip.setsize(tamanho)%0A            return%0A        %0A        else:%0A            self.tip.setsize(10)%0A            print(%22fail: folha incompleta%22)%0A%0A    def __str__(self) -%3E str:%0A        if self.tip is None:%0A            return f%22calibre: %7Bself.thickness%7D, grafite: null%22%0A        else:%0A            return f%22calibre: %7Bself.thickness%7D, grafite:%7Bself.tip%7D%22%0A%0A%0A%0Agrafite = Grafite(1, %22a%22, 4)%0Alapiseira = Pencil(0)%0Awhile True:%0A    a = input()%0A    print(%22$%22 + a)%0A    b = a.split(%22 %22)%0A%0A    if b%5B0%5D== %22end%22:%0A        break%0A%0A    elif b%5B0%5D == %22show%22:%0A        print(lapiseira)%0A    %0A    elif b%5B0%5D == %22init%22:%0A        thick = float(b%5B1%5D)%0A        lapiseira = Pencil(thick)%0A%0A    elif b%5B0%5D == %22insert%22:%0A        thick = float(b%5B1%5D)%0A        hard = b%5B2%5D%0A        size = int(b%5B3%5D)%0A        lead = Grafite(thick, hard, size)%0A        lapiseira.insert(lead)%0A%0A    elif b%5B0%5D == %22remove%22:%0A        lapiseira.remover()%0A    %0A    elif b%5B0%5D == %22write%22:%0A        lapiseira.writepage()%0A%0A\n %0A   \n",
+            "lines": "67"
+        },
+        {
+            "label": "2026-01-18_03-56-04",
+            "content": "@@ -917,55 +917,8 @@\n one%0A\n-        self.barrel: list%5BGrafite %7C None%5D = %5B%5D%0A\n     \n@@ -1894,28 +1894,8 @@\n tr:%0A\n-        bico = %22%5B%5D%22%0A\n     \n@@ -1905,36 +1905,32 @@\n  if self.tip is \n-not \n None:%0A          \n@@ -1935,89 +1935,77 @@\n     \n-bico = str(self.tip)%0A        tambor_str = %22%22.join(%5Bstr(g) for g in self.barrel%5D)%0A\n+return f%22calibre: %7Bself.thickness%7D, grafite: null%22%0A        else:%0A    \n     \n@@ -2048,44 +2048,26 @@\n s%7D, \n-bico: %7Bbico%7D, tambor: %3C%7Btambor_str%7D%3E\n+grafite:%7Bself.tip%7D\n %22%0A%0A%0A\n",
+            "lines": "113"
+        },
+        {
+            "label": "2026-01-18_04-08-43",
+            "content": "@@ -97,23 +97,16 @@\n : float \n-= thick\n %0A       \n",
+            "lines": "115"
+        },
+        {
+            "label": "2026-01-18_04-10-49",
+            "content": "@@ -1100,9 +1100,9 @@\n mpat\n-%C3%AD\n+i\n vel%22\n",
+            "lines": "115"
+        },
+        {
+            "label": "2026-01-18_04-11-07",
+            "content": "@@ -263,28 +263,29 @@\n turn self.__\n-hard\n+thick\n ness%0A    def\n@@ -750,18 +750,16 @@\n getthick\n-()\n %7D:%7Bself.\n@@ -765,18 +765,16 @@\n .gethard\n-()\n %7D:%7Bself.\n@@ -780,18 +780,16 @@\n .getsize\n-()\n %7D%5D%22%0A    \n@@ -803,18 +803,16 @@\n  Pencil:\n-()\n %0A    def\n@@ -1993,32 +1993,61 @@\n s not None:%0A    \n+        bico = str(self.tip)%0A\n         tambor_s\n",
+            "lines": "115"
+        },
+        {
+            "label": "2026-01-18_04-12-35",
+            "content": "@@ -808,16 +808,18 @@\n  Pencil:\n+()\n %0A    def\n@@ -2012,37 +2012,8 @@\n     \n-        bico = str(self.tip)%0A\n     \n",
+            "lines": "114"
+        },
+        {
+            "label": "2026-01-18_04-13-06",
+            "content": "@@ -1252,28 +1252,18 @@\n elf.\n-barrel.append(\n+tip = \n lead\n-) \n %0A   \n",
+            "lines": "115"
+        },
+        {
+            "label": "2026-01-18_04-15-11",
+            "content": "@@ -1931,98 +1931,8 @@\n ta%22)\n-%0A        %0A    def pull(self):%0A        self.tip = self.barrel%5B0%5D%0A        self.barrel.pop(0)\n %0A%0A  \n@@ -2784,57 +2784,8 @@\n ()%0A%0A\n-    elif b%5B0%5D == %22pull%22:%0A        lapiseira.pull()\n %0A   \n",
+            "lines": "115"
+        },
+        {
+            "label": "2026-01-18_04-18-10",
+            "content": "@@ -1961,89 +1961,8 @@\n f):%0A\n-        if self.tip is not None:%0A            return f%22Ja existe grafite no bico%22%0A\n     \n@@ -2017,31 +2017,16 @@\n l.pop(0)\n-%0A        return\n %0A%0A    de\n",
+            "lines": "120"
+        },
+        {
+            "label": "2026-01-18_04-18-58",
+            "content": "@@ -2002,22 +2002,24 @@\n         \n-print(\n+return f\n %22Ja exis\n@@ -2037,36 +2037,16 @@\n no bico%22\n-)%0A            return\n %0A       \n",
+            "lines": "123"
+        },
+        {
+            "label": "2026-01-18_04-19-21",
+            "content": "@@ -2001,39 +2001,33 @@\n          print(%22\n-fail: j\n+J\n a existe grafite\n",
+            "lines": "124"
+        },
+        {
+            "label": "2026-01-18_04-19-35",
+            "content": "@@ -1441,17 +1441,16 @@\n (self):%0A\n-%0A\n         \n@@ -1509,32 +1509,24 @@\n iste grafite\n- no bico\n %22)%0A         \n",
+            "lines": "124"
+        },
+        {
+            "label": "2026-01-18_04-20-02",
+            "content": "class Grafite:\n    def __init__(self, thick:float, hard:str, size:int):\n        self.__thickness: float = thick\n        self.__hardness:str = hard\n        self.__size:int = size\n\n    def getsize(self):\n        return self.__size\n    def gethard(self):\n        return self.__hardness\n    def getthick(self):\n        return self.__thickness\n    \n    def setsize(self, valor:int):\n        self.__size = valor\n        return\n    \n    def usagepersheet(self):\n        if self.__hardness == \"HB\":\n            return 1\n        elif self.__hardness == \"2B\":\n            return 2\n        elif self.__hardness == \"4B\":\n            return 4\n        elif self.__hardness == \"6B\":\n            return 6\n    \n    def __str__(self) -> str:\n        return f\"[{self.getthick()}:{self.gethard()}:{self.getsize()}]\"\n    \n\nclass Pencil:\n    def __init__(self, thick:float) -> None:\n        self.thickness = thick\n        self.tip: Grafite | None = None\n        self.barrel: list[Grafite | None] = []\n    \n    def insert(self, lead: Grafite):\n        if lead.getthick() != self.thickness:\n            print(\"fail: calibre incompat\u00edvel\")\n            return\n        \n        elif self.tip is not None:\n            print(\"fail: ja existe grafite\")\n            return\n        self.barrel.append(lead) \n    \n    def remover(self):\n        if self.tip is None:\n            print(\"fail: nao existe grafite\")\n        self.tip = None\n        return\n    \n    def writepage(self):\n\n        if self.tip is None:\n            print(\"fail: nao existe grafite no bico\")\n            return\n        \n        if self.tip.getsize() <= 10:\n            print(\"fail: tamanho insuficiente\")\n            return\n        \n        gasto = self.tip.usagepersheet()\n\n        tamanho = self.tip.getsize() - gasto\n\n        if tamanho >= 10:\n            self.tip.setsize(tamanho)\n            return\n        \n        else:\n            self.tip.setsize(10)\n            print(\"fail: folha incompleta\")\n        \n    def pull(self):\n        if self.tip is not None:\n            print(\"fail: ja existe grafite no bico\")\n            return\n        self.tip = self.barrel[0]\n        self.barrel.pop(0)\n        return\n\n    def __str__(self) -> str:\n        bico = \"[]\"\n        if self.tip is not None:\n            bico = str(self.tip)\n        tambor_str = \"\".join([str(g) for g in self.barrel])\n        return f\"calibre: {self.thickness}, bico: {bico}, tambor: <{tambor_str}>\"\n\n\n\ngrafite = Grafite(1, \"a\", 4)\nlapiseira = Pencil(0)\nwhile True:\n    a = input()\n    print(\"$\" + a)\n    b = a.split(\" \")\n\n    if b[0]== \"end\":\n        break\n\n    elif b[0] == \"show\":\n        print(lapiseira)\n    \n    elif b[0] == \"init\":\n        thick = float(b[1])\n        lapiseira = Pencil(thick)\n\n    elif b[0] == \"insert\":\n        thick = float(b[1])\n        hard = b[2]\n        size = int(b[3])\n        lead = Grafite(thick, hard, size)\n        lapiseira.insert(lead)\n\n    elif b[0] == \"remove\":\n        lapiseira.remover()\n    \n    elif b[0] == \"write\":\n        lapiseira.writepage()\n\n    elif b[0] == \"pull\":\n        lapiseira.pull()\n        ",
+            "lines": "125"
+        }
+    ]
+}

@@ -1,0 +1,379 @@
+{
+    "patches": [
+        {
+            "label": "2026-01-17_03-17-47",
+            "content": "@@ -139,34 +139,23 @@\n     \n-return f%22Notebook: \n+print(%22\n Ligado%22\n+)\n %0A   \n@@ -181,217 +181,18 @@\n     \n-return f%22Notebook: Desligado%22%0Anotebook = Notebook()        %0Awhile True:%0A    a = input()%0A    print(%22$%22 + a)%0A    b = a.split(%22 %22)%0A%0A    if b%5B0%5D == %22end%22:%0A        break%0A    elif b%5B0%5D == %22show%22:%0A        print(notebook\n+print(%22Desli%22\n )\n",
+            "lines": "9"
+        },
+        {
+            "label": "2026-01-17_03-20-39",
+            "content": "@@ -154,17 +154,17 @@\n tebook: \n-l\n+L\n igado%22%0A \n@@ -207,17 +207,17 @@\n tebook: \n-d\n+D\n esligado\n",
+            "lines": "19"
+        },
+        {
+            "label": "2026-01-17_03-20-50",
+            "content": "@@ -72,518 +72,157 @@\n se %0A\n-        self.bateria: Bateria %7C None = None%0A        self.carregaor: Carregador %7C None = None%0A%0A    %0A    def usar(self):%0A        if self.ligado:%0A            return%0A        else:%0A            print(%22%22)%0A%0A    def __str__(self) -%3E str:%0A        if self.ligado:%0A            return f%22Notebook: ligado%22%0A        else:%0A            return f%22Notebook: desligado%22%0A%0Aclass Bateria:%0A    def __init__(self):%0A        self.bateria = 0%0A        self.capacidade = 0%0A%0Aclass Carregador:%0A    def __init__(self):%0A        self.potencia = 0%0A\n+%0A    def __str__(self) -%3E str:%0A        if self.ligado:%0A            return f%22Notebook: ligado%22%0A        else:%0A            return f%22Notebook: desligado%22\n %0Anot\n",
+            "lines": "19"
+        },
+        {
+            "label": "2026-01-17_03-29-09",
+            "content": "@@ -171,230 +171,8 @@\n    %0A\n-    def ligar(self):%0A        if self.bateria is None or self.bateria.bateria == 0 or self.carregaor is None:%0A            print(%22fail: n%C3%A3o foi poss%C3%ADvel ligar%22)%0A            return%0A        %0A        else:%0A            return%0A%0A%0A\n     \n",
+            "lines": "38"
+        },
+        {
+            "label": "2026-01-17_03-33-28",
+            "content": "@@ -679,24 +679,8 @@\n self\n-, capacidade:int\n ):%0A \n@@ -701,26 +701,17 @@\n teria = \n-capacidade\n+0\n %0A       \n@@ -729,26 +729,17 @@\n idade = \n-capacidade\n+0\n %0A%0Aclass \n@@ -775,22 +775,8 @@\n self\n-, potencia:int\n ):%0A \n@@ -798,24 +798,17 @@\n encia = \n-potencia\n+0\n %0A%0Anotebo\n@@ -988,58 +988,4 @@\n ook)\n-%0A%0A    elif b%5B0%5D == %22turn_on%22:%0A        notebook.ligar()\n",
+            "lines": "47"
+        },
+        {
+            "label": "2026-01-17_03-36-16",
+            "content": "@@ -391,79 +391,8 @@\n urn%0A\n-    %0A    def desligar(self):%0A        self.ligado = False%0A        return\n %0A%0A  \n",
+            "lines": "50"
+        },
+        {
+            "label": "2026-01-17_03-37-22",
+            "content": "@@ -560,23 +560,8 @@\n nt(%22\n-fail: desligado\n %22)%0A%0A\n",
+            "lines": "53"
+        },
+        {
+            "label": "2026-01-17_03-37-56",
+            "content": "@@ -481,17 +481,8 @@\n self\n-, num:int\n ):%0A \n@@ -1183,84 +1183,4 @@\n ar()\n-%0A    %0A    elif b%5B0%5D == %22use%22:%0A        num = int(b%5B1%5D)%0A        notebook.usar(num)\n",
+            "lines": "53"
+        },
+        {
+            "label": "2026-01-17_03-38-47",
+            "content": "@@ -517,48 +517,8 @@\n do:%0A\n-            self.bateria.bateria -= num%0A\n     \n@@ -582,35 +582,16 @@\n ligado%22)\n-%0A            return\n %0A%0A    de\n@@ -955,56 +955,8 @@\n ia%0A%0A\n-bateria = Bateria(0)%0Acarregador = Carregador(0)%0A\n note\n@@ -972,17 +972,24 @@\n tebook()\n-%0A\n+        \n %0Awhile T\n",
+            "lines": "57"
+        },
+        {
+            "label": "2026-01-17_03-43-02",
+            "content": "@@ -132,17 +132,16 @@\n .carrega\n-d\n or: Carr\n@@ -264,17 +264,16 @@\n .carrega\n-d\n or is No\n@@ -754,114 +754,8 @@\n se:%0A\n-            if self.bateria is not None:%0A                return f%22Notebook: desligado, %7Bself.carregador%7D%22%0A\n     \n",
+            "lines": "62"
+        },
+        {
+            "label": "2026-01-17_03-44-46",
+            "content": "@@ -1120,77 +1120,8 @@\n ncia\n-%0A    %0A    def __str__(self) -%3E str:%0A        return f%22%7Bself.potencia%7D%22\n %0A%0Aba\n",
+            "lines": "64"
+        },
+        {
+            "label": "2026-01-17_03-45-09",
+            "content": "@@ -1549,102 +1549,4 @@\n num)\n-%0A    %0A    elif b%5B0%5D == %22set_charger%22:%0A        num = int(b%5B1%5D)%0A        carregador = Carregador(num)\n",
+            "lines": "67"
+        },
+        {
+            "label": "2026-01-17_03-46-50",
+            "content": "@@ -838,28 +838,16 @@\n sligado,\n- Carregador:\n  %7Bself.c\n",
+            "lines": "71"
+        },
+        {
+            "label": "2026-01-17_03-47-56",
+            "content": "@@ -748,16 +748,32 @@\n       el\n+se:%0A            \n if self.\n@@ -870,39 +870,16 @@\n gador%7D%22%0A\n-        %0A        else:%0A\n         \n",
+            "lines": "71"
+        },
+        {
+            "label": "2026-01-17_03-49-19",
+            "content": "@@ -781,32 +781,36 @@\n ne:%0A            \n+    \n return f%22Noteboo\n",
+            "lines": "72"
+        },
+        {
+            "label": "2026-01-17_03-50-49",
+            "content": "@@ -1598,17 +1598,16 @@\n arger%22:%0A\n-%0A\n         \n@@ -1630,25 +1630,16 @@\n         \n-notebook.\n carregad\n",
+            "lines": "72"
+        },
+        {
+            "label": "2026-01-17_03-56-40",
+            "content": "@@ -687,58 +687,28 @@\n     \n-status = %22ligado%22 if self.ligado else %22desligado%22%0A\n+if self.ligado:%0A    \n     \n@@ -717,14 +717,12 @@\n   re\n-sult =\n+turn\n  f%22N\n@@ -734,52 +734,24 @@\n ok: \n-%7Bstatus%7D%22%0A%0A        if self.\n ligado\n-:%0A \n+%22%0A\n         \n    r\n@@ -750,62 +750,25 @@\n     \n-   result += %22 por 0 min%22 %0A%0A        if self.carregador\n+elif self.bateria\n  is \n@@ -791,26 +791,42 @@\n       re\n-sult += f%22\n+turn f%22Notebook: desligado\n , Carreg\n@@ -829,16 +829,17 @@\n rregador\n+:\n  %7Bself.c\n@@ -850,25 +850,24 @@\n gador%7D%22%0A\n-%0A\n         \n if self.\n@@ -862,109 +862,64 @@\n     \n-if self.bateria is not None:%0A            result += f%22, Bateria %7Bself.bateria%7D%22%0A%0A        return result\n+%0A        else:%0A            return f%22Notebook: desligado%22\n %0A%0Acl\n@@ -1045,94 +1045,8 @@\n dade\n-%0A    %0A    def __str__(self) -%3E str:%0A        return f%22%7Bself.bateria%7D/%7Bself.capacidade%7D%22\n %0A%0Acl\n@@ -1203,9 +1203,8 @@\n cia%7D\n-W\n %22%0A%0Ab\n@@ -1597,16 +1597,41 @@\n harger%22:\n+%0A%0A        num = int(b%5B1%5D)\n %0A       \n@@ -1664,18 +1664,12 @@\n regador(\n-int(b%5B1%5D)\n+num\n )\n",
+            "lines": "73"
+        },
+        {
+            "label": "2026-01-17_03-59-16",
+            "content": "@@ -221,19 +221,18 @@\n is None \n-and\n+or\n  self.ba\n@@ -254,11 +254,10 @@\n = 0 \n-and\n+or\n  sel\n",
+            "lines": "80"
+        },
+        {
+            "label": "2026-01-17_04-00-09",
+            "content": "@@ -200,17 +200,16 @@\n      if \n-(\n self.bat\n@@ -221,18 +221,19 @@\n is None \n-or\n+and\n  self.ba\n@@ -250,17 +250,16 @@\n ria == 0\n-)\n  and sel\n@@ -361,26 +361,41 @@\n     \n-self.ligado = True\n+%0A        else:%0A            return\n %0A   \n",
+            "lines": "80"
+        },
+        {
+            "label": "2026-01-17_04-01-17",
+            "content": "@@ -495,32 +495,72 @@\n if self.ligado:%0A\n+            self.bateria.bateria -= num%0A\n             retu\n",
+            "lines": "78"
+        },
+        {
+            "label": "2026-01-17_04-01-43",
+            "content": "@@ -165,29 +165,8 @@\n None\n-%0A        self.uso = 0\n %0A%0A  \n@@ -507,81 +507,8 @@\n do:%0A\n-            self.uso += num%0A            self.bateria.bateria -= self.uso%0A\n     \n@@ -1814,34 +1814,4 @@\n 1%5D))\n-%0A    %0A    elif b%5B0%5D == %22use%22:%0A\n",
+            "lines": "77"
+        },
+        {
+            "label": "2026-01-17_04-04-20",
+            "content": "@@ -526,37 +526,8 @@\n gado\n- and self.bateria is not None\n :%0A  \n",
+            "lines": "82"
+        },
+        {
+            "label": "2026-01-17_04-04-53",
+            "content": "@@ -1967,37 +1967,4 @@\n e%22:%0A\n-        notebook.usar(int(b%5B1%5D))%0A\n",
+            "lines": "82"
+        },
+        {
+            "label": "2026-01-17_04-05-13",
+            "content": "@@ -649,94 +649,8 @@\n urn%0A\n-        elif self.ligado and self.carregador is not None:%0A            self.uso += num%0A\n     \n",
+            "lines": "83"
+        },
+        {
+            "label": "2026-01-17_04-07-26",
+            "content": "@@ -980,25 +980,15 @@\n  += \n-f\n %22 por \n-%7Bself.uso%7D\n+0\n  min\n",
+            "lines": "85"
+        },
+        {
+            "label": "2026-01-17_04-07-59",
+            "content": "@@ -455,37 +455,16 @@\n = False%0A\n-        self.uso = 0%0A\n         \n",
+            "lines": "85"
+        },
+        {
+            "label": "2026-01-17_04-08-32",
+            "content": "@@ -455,16 +455,37 @@\n = False%0A\n+        self.uso = 0%0A\n         \n@@ -1209,50 +1209,8 @@\n ia%7D%22\n-%0A        %0A        if self.ligado and self.\n %0A%0A  \n",
+            "lines": "86"
+        },
+        {
+            "label": "2026-01-17_04-11-33",
+            "content": "@@ -1193,16 +1193,49 @@\n         \n+%0A        if self.ligado and self.\n %0A%0A      \n",
+            "lines": "87"
+        },
+        {
+            "label": "2026-01-17_04-11-46",
+            "content": "@@ -1001,34 +1001,32 @@\n  min%22 %0A%0A        \n-el\n if self.carregad\n@@ -1033,32 +1033,32 @@\n or is not None:%0A\n+\n             resu\n@@ -1098,34 +1098,32 @@\n ador%7D%22%0A%0A        \n-el\n if self.bateria \n@@ -1198,59 +1198,8 @@\n    %0A\n-        elif self.ligado:%0A            return result\n %0A   \n",
+            "lines": "86"
+        },
+        {
+            "label": "2026-01-17_04-13-27",
+            "content": "@@ -1197,20 +1197,68 @@\n         \n+%0A\n     \n+    elif self.ligado:%0A            return result\n %0A       \n",
+            "lines": "87"
+        },
+        {
+            "label": "2026-01-17_04-13-58",
+            "content": "@@ -1001,32 +1001,34 @@\n  min%22 %0A%0A        \n+el\n if self.carregad\n@@ -1100,32 +1100,34 @@\n ador%7D%22%0A%0A        \n+el\n if self.bateria \n@@ -1189,16 +1189,28 @@\n teria%7D%22%0A\n+            \n %0A       \n",
+            "lines": "85"
+        },
+        {
+            "label": "2026-01-17_04-14-13",
+            "content": "@@ -2096,61 +2096,4 @@\n %5D))%0A\n-%0A    elif b%5B0%5D == %22turn_off%22:%0A        notebook.desligar()\n",
+            "lines": "85"
+        },
+        {
+            "label": "2026-01-17_04-14-43",
+            "content": "@@ -1982,124 +1982,8 @@\n r%22:%0A\n-        if notebook.carregador is not None:%0A            print(%22fail: carregador j%C3%A1 conectado%22)%0A            continue%0A\n     \n",
+            "lines": "88"
+        },
+        {
+            "label": "2026-01-17_04-16-07",
+            "content": "@@ -188,107 +188,8 @@\n  0%0A%0A\n-    def removercarr(self):%0A        print(f%22Removido%7Bself.carregador%7D%22)%0A        self.bateria = None%0A\n     \n@@ -2269,37 +2269,4 @@\n ar()\n-%0A%0A    elif b%5B0%5D == %22rm_charger%22:%0A\n",
+            "lines": "91"
+        },
+        {
+            "label": "2026-01-17_04-35-47",
+            "content": "@@ -2401,34 +2401,4 @@\n r%22:%0A\n-        notebook.removercarr()\n",
+            "lines": "96"
+        },
+        {
+            "label": "2026-01-17_04-36-02",
+            "content": "@@ -251,25 +251,16 @@\n rregador\n-.potencia\n %7D%22)%0A    \n",
+            "lines": "97"
+        },
+        {
+            "label": "2026-01-17_04-36-40",
+            "content": "@@ -261,17 +261,16 @@\n otencia%7D\n-W\n %22)%0A     \n",
+            "lines": "97"
+        },
+        {
+            "label": "2026-01-17_04-36-48",
+            "content": "@@ -235,17 +235,16 @@\n Removido\n- \n %7Bself.ca\n",
+            "lines": "97"
+        },
+        {
+            "label": "2026-01-17_04-37-00",
+            "content": "@@ -215,105 +215,8 @@\n f):%0A\n-        if self.carregador is None:%0A            print(%22fail: Sem carregador%22)%0A            return%0A\n     \n@@ -294,31 +294,16 @@\n  = None%0A\n-        return%0A\n     %0A   \n",
+            "lines": "97"
+        },
+        {
+            "label": "2026-01-17_04-37-42",
+            "content": "@@ -376,26 +376,23 @@\n    self.\n-carregador\n+bateria\n  = None%0A\n",
+            "lines": "101"
+        },
+        {
+            "label": "2026-01-17_04-38-01",
+            "content": "@@ -215,153 +215,8 @@\n f):%0A\n-        if self.carregador is None and self.bateria is None:%0A            print(%22fail: Sem carregador%22)%0A            self.ligado = False          %0A\n     \n@@ -304,25 +304,24 @@\n      return%0A\n-%0A\n         prin\n",
+            "lines": "101"
+        },
+        {
+            "label": "2026-01-17_04-39-27",
+            "content": "@@ -345,35 +345,16 @@\n  = False\n-%0A            return\n         \n",
+            "lines": "105"
+        },
+        {
+            "label": "2026-01-17_04-39-39",
+            "content": "@@ -356,32 +356,42 @@\n           return\n+          \n %0A        if self\n@@ -2722,74 +2722,4 @@\n rr()\n-%0A%0A    elif b%5B0%5D == %22set_battery%22:%0A        bateria = Bateria(int(b%5B1%5D))\n",
+            "lines": "106"
+        },
+        {
+            "label": "2026-01-17_04-41-39",
+            "content": "@@ -573,134 +573,8 @@\n    %0A\n-    def addbate(self, capa:int):%0A        if self.bateria is not None:%0A            return f%22fail: ja existe bateria%22%0A        %0A%0A\n     \n@@ -2754,24 +2754,25 @@\n     \n-notebook.addbate\n+bateria = Bateria\n (int\n@@ -2770,17 +2770,16 @@\n teria(int(b%5B1%5D))\n-%0A\n",
+            "lines": "109"
+        },
+        {
+            "label": "2026-01-17_04-44-17",
+            "content": "@@ -689,40 +689,8 @@\n ia%22%0A\n-        bateria = Bateria(capa)%0A\n     \n",
+            "lines": "114"
+        },
+        {
+            "label": "2026-01-17_04-44-58",
+            "content": "@@ -693,25 +693,16 @@\n         \n-notebook.\n bateria \n",
+            "lines": "115"
+        },
+        {
+            "label": "2026-01-17_04-45-29",
+            "content": "@@ -1164,19 +1164,24 @@\n eria -= \n-num\n+self.uso\n %0A       \n",
+            "lines": "115"
+        },
+        {
+            "label": "2026-01-17_04-46-23",
+            "content": "@@ -188,64 +188,8 @@\n  0%0A%0A\n-%0A    def removebatt(self):%0A        print(self.bateria)%0A%0A\n     \n@@ -2944,59 +2944,4 @@\n %5D))%0A\n-    %0A    elif b%5B0%5D == %22rm_battery%22:%0A        notebook.r%0A\n",
+            "lines": "115"
+        },
+        {
+            "label": "2026-01-17_04-49-57",
+            "content": "@@ -3054,16 +3054,5 @@\n ok.r\n-emovebatt()\n %0A\n",
+            "lines": "122"
+        },
+        {
+            "label": "2026-01-17_04-50-08",
+            "content": "@@ -223,28 +223,14 @@\n     \n-return f%22Removido: %7B\n+print(\n self\n@@ -233,26 +233,25 @@\n self.bateria\n-%7D%22\n+)\n %0A%0A    def re\n",
+            "lines": "122"
+        },
+        {
+            "label": "2026-01-17_04-51-27",
+            "content": "@@ -237,16 +237,31 @@\n emovido:\n+ %7Bself.bateria%7D\n %22%0A%0A    d\n",
+            "lines": "122"
+        },
+        {
+            "label": "2026-01-17_04-51-54",
+            "content": "@@ -211,38 +211,39 @@\n (self):%0A        \n-print(\n+return \n f%22Removido: %7Bsel\n@@ -241,103 +241,9 @@\n ido:\n- %7Bself.bateria.bateria%7D/%7Bself.bateria.capacidade%7D%22)%0A        self.bateria = None%0A        return \n+%22\n %0A%0A  \n",
+            "lines": "122"
+        },
+        {
+            "label": "2026-01-17_04-53-33",
+            "content": "@@ -231,24 +231,25 @@\n t(f%22Removido\n+:\n  %7Bself.bater\n@@ -316,25 +316,16 @@\n  = None%0A\n-        %0A\n         \n",
+            "lines": "124"
+        },
+        {
+            "label": "2026-01-17_04-54-34",
+            "content": "@@ -215,81 +215,8 @@\n f):%0A\n-        if self.bateria is None:%0A            return f%22fail: sem bateria%22%0A\n     \n@@ -307,32 +307,41 @@\n .bateria = None%0A\n+        %0A\n         return %0A\n",
+            "lines": "125"
+        },
+        {
+            "label": "2026-01-17_04-55-12",
+            "content": "@@ -252,30 +252,32 @@\n             \n-print(\n+return f\n %22fail: sem b\n@@ -283,36 +283,16 @@\n bateria%22\n-)%0A            return\n %0A       \n",
+            "lines": "126"
+        },
+        {
+            "label": "2026-01-17_04-55-48",
+            "content": "@@ -269,17 +269,17 @@\n (%22fail: \n-S\n+s\n em bater\n",
+            "lines": "127"
+        },
+        {
+            "label": "2026-01-17_04-56-00",
+            "content": "@@ -294,33 +294,32 @@\n          return%0A\n-%0A\n         print(f%22\n@@ -3219,113 +3219,8 @@\n y%22:%0A\n-        if notebook.bateria is None and notebook.carregador is None:%0A            notebook.ligado = False%0A\n     \n",
+            "lines": "127"
+        },
+        {
+            "label": "2026-01-17_04-59-21",
+            "content": "@@ -1517,81 +1517,8 @@\n num%0A\n-        %0A        elif num %3E self.bateria.bateria:%0A            print(%22%22)%0A%0A\n     \n",
+            "lines": "130"
+        },
+        {
+            "label": "2026-01-17_05-03-09",
+            "content": "@@ -1538,38 +1538,14 @@\n elif\n- self.bateria.bateria %3C\n  num \n-or\n+%3E\n  sel\n@@ -1561,21 +1561,16 @@\n .bateria\n- == 0\n :%0A      \n@@ -1586,25 +1586,8 @@\n nt(%22\n-fail: descarregou\n %22)%0A%0A\n",
+            "lines": "134"
+        },
+        {
+            "label": "2026-01-17_05-03-46",
+            "content": "@@ -1518,24 +1518,134 @@\n um%0A        %0A\n+        elif self.bateria.bateria %3C num or self.bateria.bateria == 0:%0A            print(%22fail: descarregou%22)%0A%0A\n         else\n",
+            "lines": "134"
+        },
+        {
+            "label": "2026-01-17_05-04-08",
+            "content": "@@ -1412,116 +1412,8 @@\n num%0A\n-            if self.bateria.bateria %3C= 0:%0A                print(%22fail: descarregou%22)%0A                return%0A\n     \n",
+            "lines": "131"
+        },
+        {
+            "label": "2026-01-17_05-05-27",
+            "content": "@@ -1497,44 +1497,8 @@\n u%22)%0A\n-                self.ligado = False%0A\n     \n",
+            "lines": "134"
+        },
+        {
+            "label": "2026-01-17_05-05-48",
+            "content": "@@ -1454,49 +1454,8 @@\n  0:%0A\n-                self.bateria.bateria = 0%0A\n     \n",
+            "lines": "135"
+        },
+        {
+            "label": "2026-01-17_05-06-09",
+            "content": "@@ -1616,444 +1616,8 @@\n urn%0A\n-        %0A        elif self.ligado and self.bateria is not None and self.carregador is not None:%0A            self.uso += num%0A            self.bateria.bateria += self.carregador.potencia * num%0A            self.bateria.bateria -= num%0A            if self.bateria.bateria %3C= 0:%0A                self.bateria.bateria = 0%0A                print(%22fail: descarregou%22)%0A                self.ligado = False%0A                return%0A            return%0A%0A\n     \n",
+            "lines": "136"
+        },
+        {
+            "label": "2026-01-17_05-13-03",
+            "content": "@@ -1318,122 +1318,8 @@\n and \n-self.carregador is not None:%0A            self.uso += num%0A            return%0A        %0A        elif self.ligado and \n self\n@@ -2038,32 +2038,119 @@\n           return\n+%0A%0A        elif self.ligado and self.carregador is not None:%0A            self.uso += num\n %0A        %0A      \n",
+            "lines": "148"
+        },
+        {
+            "label": "2026-01-17_05-16-23",
+            "content": "@@ -1911,17 +1911,57 @@\n otencia \n-+\n+* num%0A            self.bateria.bateria -=\n  num%0A   \n",
+            "lines": "149"
+        },
+        {
+            "label": "2026-01-17_05-18-50",
+            "content": "@@ -1452,40 +1452,8 @@\n not \n-None and self.carregador is not \n None\n@@ -1519,37 +1519,10 @@\n ria \n-+= self.carregador.potencia +\n+-=\n  num\n@@ -1776,32 +1776,64 @@\n .bateria is not \n+None and self.carregador is not \n None:%0A          \n@@ -1875,34 +1875,61 @@\n bateria.bateria \n--=\n++= self.carregador.potencia +\n  num%0A           \n",
+            "lines": "148"
+        },
+        {
+            "label": "2026-01-17_05-19-58",
+            "content": "@@ -1394,25 +1394,24 @@\n urn%0A        \n- \n %0A        eli\n",
+            "lines": "148"
+        },
+        {
+            "label": "2026-01-17_06-08-49",
+            "content": "@@ -1390,32 +1390,33 @@\n  return%0A        \n+ \n %0A        if self\n@@ -1400,32 +1400,34 @@\n        %0A        \n+el\n if self.ligado a\n",
+            "lines": "148"
+        },
+        {
+            "label": "2026-01-17_06-11-34",
+            "content": "@@ -1792,32 +1792,34 @@\n        %0A        \n+el\n if self.ligado a\n",
+            "lines": "148"
+        },
+        {
+            "label": "2026-01-17_06-11-48",
+            "content": "@@ -1283,24 +1283,136 @@\n , num:int):%0A\n+        if self.ligado and self.carregador is not None:%0A            self.uso += num%0A            return%0A        %0A\n         if s\n@@ -1787,122 +1787,8 @@\n urn%0A\n-%0A        if self.ligado and self.carregador is not None:%0A            self.uso += num%0A            return%0A        %0A%0A\n     \n",
+            "lines": "148"
+        },
+        {
+            "label": "2026-01-17_06-12-39",
+            "content": "@@ -1465,9 +1465,9 @@\n cia \n-*\n++\n  num\n",
+            "lines": "150"
+        },
+        {
+            "label": "2026-01-17_06-12-54",
+            "content": "@@ -1663,32 +1663,146 @@\n          return%0A\n+%0A        if self.ligado and self.carregador is not None:%0A            self.uso += num%0A            return%0A        %0A%0A\n         %0A       \n@@ -2115,33 +2115,32 @@\n      return%0A\n-%0A\n         \n if self.liga\n@@ -2131,113 +2131,8 @@\n     \n-if self.ligado and self.carregador is not None:%0A            self.uso += num%0A            return%0A        %0A%0A\n %0A   \n",
+            "lines": "150"
+        },
+        {
+            "label": "2026-01-17_06-13-22",
+            "content": "@@ -1471,114 +1471,8 @@\n num%0A\n-            if self.bateria.bateria %3E50:%0A                self.bateria.bateria = 50%0A                return%0A\n     \n",
+            "lines": "150"
+        },
+        {
+            "label": "2026-01-17_06-14-48",
+            "content": "class Notebook:\n    def __init__(self):\n        self.ligado: bool = False \n        self.bateria: Bateria | None = None\n        self.carregador: Carregador | None = None\n        self.uso = 0\n\n\n    def removebatt(self):\n        if self.bateria is None:\n            print(\"fail: Sem bateria\")\n            return\n\n        print(f\"Removido {self.bateria.bateria}/{self.bateria.capacidade}\")\n        self.bateria = None\n        return \n\n    def removercarr(self):\n        if self.carregador is None and self.bateria is None:\n            print(\"fail: Sem carregador\")\n            self.ligado = False\n            return\n        if self.carregador is None:\n            print(\"fail: Sem carregador\")\n            return\n\n        print(f\"Removido {self.carregador.potencia}W\")\n        self.carregador = None\n        return\n    \n    def addbate(self, capa:int):\n        if self.bateria is not None:\n            return f\"fail: ja existe bateria\"\n        notebook.bateria = Bateria(capa)\n        \n\n    def ligar(self):\n        if (self.bateria is None or self.bateria.bateria == 0) and self.carregador is None:\n            print(\"fail: n\u00e3o foi poss\u00edvel ligar\")\n            return\n        self.ligado = True\n    \n    def desligar(self):\n        self.ligado = False\n        return\n\n    def usar(self, num:int):\n        if self.ligado and self.bateria is not None and self.carregador is not None:\n            self.uso += num\n            self.bateria.bateria += self.carregador.potencia * num\n            if self.bateria.bateria >50:\n                self.bateria.bateria = 50\n                return\n            if self.bateria.bateria <= 0:\n                self.bateria.bateria = 0\n                print(\"fail: descarregou\")\n                self.ligado = False\n                return\n            return\n        \n        if self.ligado and self.bateria is not None:\n            self.uso += num\n            self.bateria.bateria -= num\n            if self.bateria.bateria <= 0:\n                self.bateria.bateria = 0\n                print(\"fail: descarregou\")\n                self.ligado = False\n                return\n            return\n\n        if self.ligado and self.carregador is not None:\n            self.uso += num\n            return\n        \n\n\n        else:\n            print(\"fail: desligado\")\n            return\n\n    def __str__(self) -> str:\n        status = \"ligado\" if self.ligado else \"desligado\"\n        result = f\"Notebook: {status}\"\n\n        if self.ligado:\n            result += f\" por {self.uso} min\" \n\n        if self.carregador is not None:\n            result += f\", Carregador {self.carregador}\"\n\n        if self.bateria is not None:\n            result += f\", Bateria {self.bateria}\"\n\n        return result\n\nclass Bateria:\n    def __init__(self, capacidade:int):\n        self.bateria = capacidade\n        self.capacidade = capacidade\n    \n    def __str__(self) -> str:\n        return f\"{self.bateria}/{self.capacidade}\"\n\nclass Carregador:\n    def __init__(self, potencia:int):\n        self.potencia = potencia\n    \n    def __str__(self) -> str:\n        return f\"{self.potencia}W\"\n\nbateria = Bateria(0)\ncarregador = Carregador(0)\nnotebook = Notebook()\n\nwhile True:\n    a = input()\n    print(\"$\" + a)\n    b = a.split(\" \")\n\n    if b[0] == \"end\":\n        break\n    elif b[0] == \"show\":\n        print(notebook)\n\n    elif b[0] == \"turn_on\":\n        notebook.ligar()\n    \n    elif b[0] == \"use\":\n        num = int(b[1])\n        notebook.usar(num)\n    \n    elif b[0] == \"set_charger\":\n        if notebook.carregador is not None:\n            print(\"fail: carregador j\u00e1 conectado\")\n            continue\n        notebook.carregador = Carregador(int(b[1]))\n    \n    elif b[0] == \"use\":\n        notebook.usar(int(b[1]))\n\n    elif b[0] == \"turn_off\":\n        notebook.desligar()\n\n    elif b[0] == \"rm_charger\":\n        notebook.removercarr()\n\n    elif b[0] == \"set_battery\":\n        notebook.addbate(int(b[1]))\n    \n    elif b[0] == \"rm_battery\":\n        if notebook.bateria is None and notebook.carregador is None:\n            notebook.ligado = False\n        notebook.removebatt()\n",
+            "lines": "153"
+        }
+    ]
+}
